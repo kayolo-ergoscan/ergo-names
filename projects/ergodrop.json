@@ -1,0 +1,20 @@
+{
+  "$schema": "../schema/project.schema.json",
+  "id": "ergodrop",
+  "name": "ErgoDrop",
+  "category": "other",
+  "by": "ergoscan",
+  "contracts": [
+    {
+      "name": "ErgoDrop faucet",
+      "kind": "wallet",
+      "match": {
+        "address": "9iFDtbAGJV55rvAerd1bKgNSEsHRFwcqGG226JRjzshi5GDE2qD"
+      },
+      "source": "https://ergodrop.org/about",
+      "note": "Wallet. The faucet's own key wallet, shown on its site: one drop is one transaction of 0.01 ERG to a wallet address (now and then 0.05 or 0.1), miner fee 0.0011 ERG. 80 drops by 13 Dec 2026."
+    }
+  ],
+  "url": "https://ergodrop.org",
+  "repo": "https://github.com/dungvn3000/ergodrop"
+}
