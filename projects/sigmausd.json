@@ -17,6 +17,15 @@
       "note": "bankAddress in sigma-usd consts.js (AgeUSD v2). 992 chars - may be missing from address_summary until the long-P2S path indexes it."
     },
     {
+      "name": "SigmaUSD Bank v1",
+      "kind": "contract",
+      "match": {
+        "token": "027e094309e6a3055a7ddfe49238ac9d99c4fd1edaaea33d4c47f86becd1f08f"
+      },
+      "source": "https://github.com/glasgowm148/ergonaut-handbook/blob/800247d3ca46a11fdc5d5c33247cc6259fa4c4ef/SigmaUSD/Trading.md#L42-L43",
+      "note": "First SigmaUSD bank: AgeUSD v1 without the update path, deployed 25 Feb 2021 at block 432917 (tx cfa7a453...). Holds SigUSDBankNFT 027e0943... and the v1 SigUSD 22c6cc34... / SigRSV 5c6d8c6e.... The V2 bank above replaced it in March 2021."
+    },
+    {
       "name": "SigmaUSD Implementor",
       "kind": "wallet",
       "match": {
