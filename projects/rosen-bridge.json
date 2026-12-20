@@ -105,6 +105,168 @@
       },
       "source": "https://github.com/rosen-bridge/contract/releases/download/7.0.0/contracts-public-launch-7.0.0.json",
       "note": "Ergo-chain watcher permit. ergo.addresses.WatcherPermit in public-launch 7.0.0."
+    },
+    {
+      "name": "Rosen Watcher Collateral (3.0-6.0)",
+      "kind": "contract",
+      "match": {
+        "template": "1151628ab5a44210c85118643c1d4f7b4bb769cebf4cad5dbe85ac6570497e69"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/3.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Minimum Fee (3.1)",
+      "kind": "contract",
+      "match": {
+        "template": "99e4c3b0abc871feba1a565bcbfa9d841af730d01c2a73c42787bb206ebce32f"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/3.1.0-098aa83",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Watcher Permit (2.0)",
+      "kind": "contract",
+      "match": {
+        "template": "7798086d00a37a3a692644f1bc71cc21dda58fcc5a099714e416ba2dd0d3ab52"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/2.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Commitment (2.0)",
+      "kind": "contract",
+      "match": {
+        "template": "8f0d9177a18e16412f20b91da6a781242ac4527e8c7d7d1015b33b6f1b16f87b"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/2.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Event Trigger (2.0)",
+      "kind": "contract",
+      "match": {
+        "template": "d66b182ceb06a821f72c05eb7d943a80072553b4c8fd22f109bb6f32ed16a300"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/2.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Fraud (2.0)",
+      "kind": "contract",
+      "match": {
+        "template": "5eb230e399ff4f0b3b1c9d1b46dd90e3d39c0c335a84427b97f61c5242c42534"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/2.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen RWT Repo (2.0)",
+      "kind": "contract",
+      "match": {
+        "template": "1275148a91228809d84bc77806905cf2a9a33a212c3c02bf252db107d82aa091"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/2.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Watcher Collateral (2.0)",
+      "kind": "contract",
+      "match": {
+        "template": "98d2bb7e8f85906aaf02ea91587d2803b195f76643517a2c0bebd3749736d3ca"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/2.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Watcher Permit (2.0 soft launch)",
+      "kind": "contract",
+      "match": {
+        "template": "c68026533a26c8b3486cff41e2b8066cdb5cd5b8e6a5e9448aa6cf41e207911e"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/2.0.0-4663b84",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Watcher Permit (2.0 soft launch, build 2)",
+      "kind": "contract",
+      "match": {
+        "template": "3665e2698f4461f5db2b17317432c37d8b828a8651e9e9fc211e3d8be84cd03c"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/2.0.0-27dc1ac",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Commitment (2.0 soft launch)",
+      "kind": "contract",
+      "match": {
+        "template": "a752427526b9aa8a3e6b292d95055ad40a226799d352b8b0d4bc1bf88c26e28a"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/2.0.0-4663b84",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen RWT Repo (2.0 soft launch)",
+      "kind": "contract",
+      "match": {
+        "template": "6bc70ff3b74801bfd94751b47368681e7201080e5a69d4cdf6e4914afc6b7bce"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/2.0.0-4663b84",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Watcher Permit (1.0)",
+      "kind": "contract",
+      "match": {
+        "template": "8f760fa57e184f225be58fe99f9c81e13a9a06b4bf1854d3e2d8b7e2c30cfaf8"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/1.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Commitment (1.0)",
+      "kind": "contract",
+      "match": {
+        "template": "030bce3983c7eb2baf45f99cf7f3cc3d45f1443954b7e11b9ee505132f6fbb88"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/1.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Event Trigger (1.0)",
+      "kind": "contract",
+      "match": {
+        "template": "147073b2aa501148536ad2126a90d011306211f0fae26473f08f70afce4e23d9"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/1.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Fraud (1.0)",
+      "kind": "contract",
+      "match": {
+        "template": "283ec87413ff6b6aa28794aac1d29aa74a741da2b7c8a8affb97310446fa8012"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/1.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen RWT Repo (1.0)",
+      "kind": "contract",
+      "match": {
+        "template": "ac01e3dce67774b6cb517c5493b4d70905bd9f5ad1cf7e08383c98fa93827316"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/1.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
+    },
+    {
+      "name": "Rosen Guard Sign (1.0)",
+      "kind": "contract",
+      "match": {
+        "template": "806ae225bda165c0e72f30304d3e84562c8e6c7f7f31c4a6b15bd4d10f5a1b3b"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/tag/1.0.0",
+      "note": "An earlier Rosen contract version: every address built from this template."
     }
   ]
 }

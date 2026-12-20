@@ -1,0 +1,275 @@
+{
+  "$schema": "../schema/project.schema.json",
+  "id": "mew-finance",
+  "name": "Mew Finance",
+  "url": "https://mewfinance.com",
+  "repo": "https://github.com/AcoSmrkas/mew-smart-contracts",
+  "category": "dex",
+  "by": "ergoscan",
+  "note": "Mew DEX pools and orders, Mart, Lend, Lock, MEOW staking, payments and Mew Names (names.mewfinance.com). Addresses from deployed.json at 766d9a1.",
+  "contracts": [
+    {
+      "name": "Mew Mart Sell v2",
+      "kind": "contract",
+      "match": {
+        "address": "H3AA3MD4J9fL4PBdAf9aUSyNjDFu18yRpu4ftQKTeB13uff8DBLGjF23ZcJwFfRVcT65BQsdPU5NpTdReubPUhsBGj29Q96xnGjUovuyJcxM1tNbpS9mqwoPZfd7y8k13u4imSABzCUQdrv4TKpH6UYfQZziw3oSpPEFmPP2zTRwexqHbTpJmvb8AX8jx8i3yVipjmFne5Mq5jR73mZRceuGz8VYQ93tfPK9WmXRUw84mfetHGnaByRkjor7riPuPC2SsVrw1z2Vxcyo55hctsZEoDNLCP8iWsM4HCJf96w8ACQbwrqozF7oPTwcawnpHCfZgWeMmnWiKDoRPMZdVSAfhD24GGrCueasMtKSfboT5VMhBFBnQBpW4EceQSYCMUyQ3CvaMisWMckZAnHXecBVzuuFLzRvWHmVR7ogDoDHC6MTqHskTWgfaAUF7tvKkeirDbp7HFgXayVt3ekHLiYP5ni4uPQPQN3JmcXdNMDCmvY5FCZ24Ww1UKZmUyUajnvuegnLKKA1zvVnU4UmukCfqKWGhQJcwyHGcUMdAo9vfAusk3bdC6syVtsbxiMRZH9pH"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/mart/sell.es"
+    },
+    {
+      "name": "Mew Mart Sell v1 (June 2026)",
+      "kind": "contract",
+      "match": {
+        "address": "2DnYaspUNUtsGfFELT8Bhvn1pGGmPsrgnz2WmbyLokDL7zSRQALQctRtqXwYiY9r2N5ei7kUQhHQjLgzVVtfkPKRtm5aDBryFjadJTP51N8UFsaEWMwKGi4yood3ANENsUG5pG6yqz7iiFta812t22vJvguQPqXA1tJVCTtmXwb3NHrERr5RvHK1oAEQvxoidzCtiBt7FoZ3UpdasSExhSSfMKoMhrrrBmsohLDmZA9iKLySGMT2kYfVyoXFx54DwYxh7WfCJqzZgR4cwdzqZ2avWVNc9DRb5VdV5CwuKyavWKkGrTonPvYQsu6ZcTU5NHVnShiwAyPXjXJNdBnfkh75orCH21TFxqoryKYiokmR9Z329BP9cJ6PZCLsxSp7ZxVs2CdKYYrG3MMBbdXBUYk5JHNN2CsoBYP3EUMDx9kJghHs3eBVA7yH6g2TuTZEgFJqm5zrxj5GtyiMG64fNh1uBNTrvVdpnfwhuDHnbEcrDGDLwQ6fratQfB67sWer3ixzxtdWw2iP5UN2whM1tPwYu594tUDoVRZVimcopXcgXngzeTiR9GQ24WdugUsSLZMyxKv"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/mart/sell-2026-06.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "Mew Mart Escrow sell v2",
+      "kind": "contract",
+      "match": {
+        "address": "3gb1RaJdbtE6M3xnapMRARg2ZDkVsBjomZmUp8qU8wk9AwfpXTwjiXoom3KtNNt8F8vH5jWCELS5R49HXfLnG6HFV1TLsMvJCgFD7hgk4YZ7VKhDgm1rk2KXZ7NzHb5e2iJVdFbXngxzZvCvNfuKRcsmAz59VD7sybKzDfWeAv6PihbbfPVjH5BX132G9ZAVwNKRPuHeCfHRkvweYTuDtCbJkMcoX5v7qpcYW39pQNdXsK4hMkFnu2CCTgJxbsf5Ur6GULX24Zt2KUzuqsyFB9yZQGkBg1G6ophQMdJgy3nBGmVVCiAsWRMJXjmwcXr1Z3Rw1zowW67ZGhKiwLAorZtJedcxwzKJoYGE2d28Wc4b4p11tVcC1ShruqNaQJx7MM3jArE6WmeZoE5Ya7LnqM1ctdVktLvq8t9EeG7vYEgUpmUwbFedhqQ5nPoEVGSRSee2rb2XNLGFwe4NP7k5f9b6RnbjRaSAGpKoMKFCRhBBcaUYuqkaARW4RQxVF5jCmpmyktRKREsqTjMDwRdkHHic1qJEGBNr8fD8ouqEmfJ2CosWQ2dEi75h12xDCqtAabRydJvRTLJJRHb"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/mart/escrow-sell.es"
+    },
+    {
+      "name": "Mew Mart Escrow sell v1 (June 2026)",
+      "kind": "contract",
+      "match": {
+        "address": "CqjJEtjMcqQhymSxgjbjkBpA9jSDXFj1EbTvLhmzKvHnavd47SXmaWekznyCvF4B2TpwJMQs9mh3BRJ4Wi6qnKbmn4EGPfEu5FsnnjWteFXLC5ZSAWwuSpYVQE3KAsAErd4TCSHastkMZi72hYmY2UZniw3UJ6KVpcFMtNLiBZFTM7YEfpcgTWgyuovjGau7Azyi7bX6fS2vpVFsyhdFy4mTqgLdcVZYf3Pm2KpXWc8zq6Hx9piRcgRwuBCAq42Xvu1NfqwZDJmmZNLew4MKxn1NjYkTENrYwXL9eS98cGSVYrfYmnSQ5Kt9uFPJfCzLc1FQGLEp2iyk8AdGBu5FcYg9BNERybdfmQeKMKBj6pm1u6GhmtW3iacqAXYFmJATjd9Z2f32HHou4x4wwjCjfJsxRdzcht5x6EdhkEsuhoyaByJXkG1jgMLzehe16bDS4geHpAQRrU72Yq2wHyLcX1SgobNEGZzhwTRnk5ic229QAGSa9wonrMEsZwvxyXjtgY7YHPWzM5km8AxR7Yqq7nx6aRa6rM7fdemELZ9pZG41JnCBTz61NCvwGB2xN5evsntvqndhyYtV5Pbp"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/mart/escrow-sell-2026-06.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "Mew Mart Offer v2",
+      "kind": "contract",
+      "match": {
+        "address": "GXZnpeud5KhhQMXZz9PAGkfjHccnUV4JEdbVbBLHZAQqk5VmMocrRZfa8nq53Bg4zWfsTgRULBCMGUrD6T3gEvDhaB4Cmt8J4eXsv43Ta1uwR23f4rKZzGrThyf9xwtNuokCZGP7fWY94SMEJYQgLK2BSGi7zkVm8wRaMa6Ki3DEpn6qTakqUDgCfuGbDqUgmR6YCmgc2jcRbAdt12A8U5M9v7iELnrzetC8KNSDZSC9UL1jk6LyLek2SXCY3XnFRKSWUBhwyosJ9A8ts453SYimEzyWBwUC87pA3oz7sRM3nCH3XYgmZn5JJovnsBGj2M6tdmq4Y36PuDzkDzf7EKrpSiMu7C6QBh7VptKjYwC8oeNGqar6cuh3paXAJcD4em5biEfSKXG5yS9kFn5DQN4VQAED4oTYPdZkJksuXym92Af2K6UCaC9FwTQZPznwjxi6iBaabAhwmnckmswF3M8eWuP3syXW7Re7c5LcBGcJrajNS894oByPk1Msx2yqj3HGmfnLy14LPwEnhNCHaZV6Hi1GjM1dHZfn94UXhHtbpkFrcYQQ33X7xoZNbxJ1AUeZHFHtHmyFspmTPqxcGZzH8MDR6SFifWNJSiKF4sSAjtX2Mi384QZpSQX7x"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/mart/offer.es"
+    },
+    {
+      "name": "Mew Mart Offer v1 (June 2026)",
+      "kind": "contract",
+      "match": {
+        "address": "Qn2EsTdde6bMH91AoCaTV2dLbxBbepqZpZurA17XNZSF8nNLMF9cWxJQ6uD9o7D3S94dLRhHYJ8F4JESkGHBxmfsoVfekSQZcCiCNSyh2UDUo7BATjinvh4roWqH8nLZmCPdMaucLjXFo5TX4Y6QVNkogmXmBmbxZ2T5heAWKkSnCd3i9oZRjGmByoQBP2dKJG4SvMhtVJ7x2aRiYzjW2oALqKZ7YGukJHy61FanVsE7ZYSXamzv37chXwtUm39kD287kHStcdg4QuNHWHmbtQF4zJF5VoJ7jzVBXpNCR7cVDwMSqMSTDzRRD4Mmf3ZvAV1EMUXpcXCfY9Pi9PE1KBXGYoJoU37aqS9YEeztdcdm9mpuj3AweLBT3eTLEaytyW1EkQ6ayFCup4DP5Czf3joZt7XwAa5uXnuENMLSkhfMFydeTfsAAHzi7bH5aEytrwsVdGtdyUYX7cExfVDnBGmnzwQtsDKgRW4pjMY5FXn6EiGFDUd6DJXvdwD6fdWwjz4yZHqj1pgaNq5RqD1oMakpeyui9RXsoDdgynddBmHjKWvjc2dHfD2VyzdeXM8Gm9CsmcDM1"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/mart/offer-2026-06.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "Mew Mart Escrow offer v2",
+      "kind": "contract",
+      "match": {
+        "address": "3bduwyQLGUn7aWdMoweWAZnFAYBmd8ZFAF5uaasrWntUTDtrABKJYPCQFD8kEFUhsYW3ZNEcPQ2DQwQ42trBfVTpsQ8LTtGWtSraqFqJJ4QBYKDUrNWoWu3poc6Eeg6cutCXzNJZSzsjBAa7QNr2mmQa5PyocKnfqpgVpugzhn1ZAfTq8586jga6VNEVSbFwf4xpiHasuxxZbAPutef594fa9KpkGv9Uu11LRojwrPBdTzzmMing1BQ7Y7pHd2ALdMzHTkz56Aw56ANAnNfZHaAZGKRbkpNq1jwdrGV6E2ZAnyZjSCL6z6zx6Mq7Hdq3ZWmzeKZ1KsrPWSXfXEBuR1CKPWGyS9e4VzMWY9QMa8p7JLMj4UKeVcLEKN6Z2tRYjXX7w6GS7AyqqYnoCXwnk4eG92AwVGw96wFxUuw5s1Vb2CUoxco7K4geJxUt9NX2gBhgv7weQweZa9XyjmffDGibc4Xyv3L9PfJVVV5TvMGvZkHAhqBm5c8Vtaz4Dox3xpVEnL44y6buUHP6AZaADFjzxJPcp2VqyPyPFrZ1djopbXaE3vrQjo4mB8TEg84xW6zmyLe9thL6G3J9yL8rLeGi3Dero1VUFnfNNZQs55Pnk2JPVBMvPHpr3JKT1nZRVGPSRSY"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/mart/escrow-offer.es"
+    },
+    {
+      "name": "Mew Mart Escrow offer v1 (June 2026)",
+      "kind": "contract",
+      "match": {
+        "address": "4yfhLyYtvMW6AaafPT5vqXTaDXDRRG9S8zcE35DQNqWxjW9ZY938RadqRAtzo1VRPhSHJLNxUq6VkpM3Mx3jWRkiHqqw6rr1HCghXN4ZSSa3odxyyhpeWAinEgFf2QZy2Zz5NpheBEjHZbgw3grFxxS1CJ4T6hgt2ngJTVsiwbr2BCY5DbGYdY6u9VHqvHkjJN25RgADQMWVKph9XuNd2y95zJRpoxKjLqC8szx2pi5dgioc51U4doVDiFbs6T9wmsjvvyTmkLQ1QYYgz61VPhFKsMYEXBBowNqx3k25Gum9iktkUMZoWV2LqG8hwG8LmBbaMqbpu6DCVx45fetkVd7MqdomCDsNpPFCi7YbKycwKUvqiPjDj9yp2A9Xxi9qWSN3Fg9HMxvjKExsi4CqWdQN8TG8QrrSxbj5ARPkthJbcu5nMg2kRwRc323Uem66d7ws4oPGgjLXQr1htDuzruotzAcFp3R6QpAdeQRKVrbXQcPN7LzAAKYRz3hzZi44eZrk8Pua3etbsuatArx61tYkMNftVjiJUNUzB3DL1PpMjCukv8W52qtPC5BdffEpWbCxwEgAXUZdXBCrogy"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/mart/escrow-offer-2026-06.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "Mew Mart Partial fill V3",
+      "kind": "contract",
+      "match": {
+        "address": "PxjYkwKG93sFFjkeTJGanPqCd5gFSC2hGpPLwUnFuh2iCnrTaNseSCgjqAWHs6ciZx2sFaqbzEABNXAuLxqkkw8T26W7qp9KGdRKD8BRzCiwmFC8XdMBvjcgYjVemg2jT6WSTyJMFR2YjezChfAirmAy13QMitR2LfhFSDTJqRWWrCBrAw3P9n9pVdCcJEEV3Szxs1cmmALLmqkqbQkhcbZ2KZ5QczjR2WeUQ5m3STKe63tFB9QUJKbmvQUn19pcJerfuZecs4cMTsRL63yqH6hKEBDrKyopShHTV1uCzag6m7TJNCAuKLu5XVMaYqfQ3veyq5nKZDpWLpkWhw3ELv9UMVTd9xVbwQk3ZmHybrb2tG5SkYhgzrambNAVCjbTEZZUGonG6f9wcsgN3HP3B3yjumvH7htjyhSHvwu9ppyWxjcPZb3V6XHwzry4oCJdFBqveEUPpoLqXbfLh3nnR5jkJeHnxCcbRP2jpfgaqoVgCwkFbd5K8o1aUyAGYouX9wWTwExctQSkMYTa4Td9kXFuMjwm6TxStCFJEC4SNCUxkd7trhR5KPM8JoCDsQyMv8Dgw1JjxARwZGLd8wFNM3kiedV5ScbiNNce9JRAcdzCbsAvuuWWVFcTh924upAW6s3yxGGXKB9oP36o6w8bFT2SAHbKRTatsKoGASoLHrJVrc49SRf9xSBMiJGh459RzaobwzW35mpqyRv3vxVZFZNaEjie1YQVSVCfyWAYH5PXvSmgNkuXHjxWVpG7Stpw6czWutZeScQYbLSTeFuyahdQAqGX1Qvh9mcZoBK61yrfTw46DZghpwrpiVDJkdqsCWWG825JsusC5cpk9ZSkg7kPgHcZ5kTgUZbwcQHSMSoGmbYUPqbLLp6hCjj8Fz7EEgC1JM9ed2SZt4Gqfe65KGMt5AbVZXz5YeUrsdxH8XpcbTrf75S1xYJ"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/mart/partial-fill-v3.es"
+    },
+    {
+      "name": "Mew Lend v2",
+      "kind": "contract",
+      "match": {
+        "address": "8cztyVEfvxD8mRUbMUztfDnVRGTybjUQ1iyjrVWgQsU94micHS1Zw4XzSeXnLyNdGEb9VfB8YDQtGHw4R3SPPuCFgp15D5yhgLq3gxna42h8x9J3mtAXGrvKQCsx3ikZ2VAiELRLohuGiz8oWR2L2xo4VAyMaGjhAYuHPNaDsokVX39xVdwR69Y7o2ttrVu2yXDQcLMwYDTbhThEarr9q7hs9ZDS1bWEnmjVWUfhQK2Br37RGK75HBXREzkiip7sZK63AyTRYNTTgSkcSdptwWCqdzEmuUHZ7WWXu2nKk6tQuSbfPeLgSySMsxCrvMubuSsXiz6Bx5BDJMZfFGs1gvQBcB5NTBr5Hwnpx9HNtvjKjSUF4vELAxLJn1Wu8kB6rw9SSvGd1wk49CpntcegbWkMtH1X6z9ouZeixo1Urp7uTJCGYnRrTCkTecpMpYUdeun8zW5juXaGBgP3cMRAYojyFpKynsbTJE89kHG6aakiWrKPVS5PkchemZRmiZiR5CG1x1erXeGzErbPXbY38RBVu8f4eSVfjXAMVoZkX2MDbTgtipTrWLnXeR21ZtwaPqKhvxASWPAUaD4kk5tiKVyACVppnWNCtfws7weQimouceAToHmzkX1i8cxggZSx986CiTbuNNaqc8Lm1qTAe7iWLv2HHXfW7a3bVQD73sMGmTAyo8UGUJZTNpuWw5Dpe6mzuRAgQg6Dj2CgPUaQ18jBS59GrKjPh9UNcqUy9K4arJB1sxFUsKT1w3cLnrcZD5bBzUTCNv2zmEwqhZVweUmwXBQev8pVyLmhAWfLwmGQ89hB7yruVfYaGVP1BRZGLAHZw2s7gs6ETMw7NUbkeNH5u49An83VCUHw6qFK5zwcg4Q1Dm623jmse9xz5syGJf14RVaqzbFYowdwxjoJ4BWeZhffviiSvK1kphb7iMX6mS6MqSXu7JNmwJHCrD8HYWcGfKdpHLBTnZx5yLgbocUhGgEdgWx6ELQDsZFoh1M6MfRapD"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/lend/lend.es"
+    },
+    {
+      "name": "Mew Lend v1 (June 2026)",
+      "kind": "contract",
+      "match": {
+        "address": "4vLjuLN1nYeFT6oWQbom1puQu6SW3nPCTPdVJSQUmePJwDrqAUjrQ1bRyu42Qujv3dbhdJgh1kK2qHhedEtJkBaUaHd8xvkXq4es3GD4TGtL67NznLtbPp9urVJVJnTfFCqXbfAudGhJZmJ1ofS2LPUWL395xNi3gKcuU5yjUSuHuZqVfaS99rFEwtBSQqQ1rgahdpdFubPDKLLgrEMo58D9WwmU3dNrD9GVRM4BMV8CGBrhTb5stuRgWAAKLR9eHtzWU5RRXcGMPbhx2X6bPj6XFXki8oV2JsAcQmZJukw5VPNLavfuNmckWFhAK3FQBPcb7ty4iXgxezVogk48cFXo7kAxhms6mCMf3E3zeYTAaGvMBFQduH2dbiGro3LmHYXmKNcEuDcD14ZGLVH8hVarSGxuHrmZBVW6uFAbsanB9bD74Ls6VbFmVb2so6WhBxpnKpHP8tZ5XApbp1781F9Dt3WBvhPTgraB9yLnWJESYRcMU2PmUNxCYDJdNPFDWhPqdw62V4R8MmH2UAp2oQrpMmmcNgsQ5ajbWZrgYY7NHu2ATGEi3YDcBg5r482rMmfoYXFPE5EAPFpSYBGtWb7im92hxdDRjKsoGNKXjUuppY4xyTYr1JgrccCRsYE7y295qiXWQCkcnbbjprRifxXzffsCcGyLea96JoJzTtLxefYyrpYoWEZ4L63ti2Yjy9dghuZedQgemsBHuXpLtee9dj7SavScNMfPya3yMWpEVG5PrzrUiWE8SDYzj2GTrsHnxSPyfSZwp1o4czXtrp7LZYR9Es2Pzgc2ZBFn64XvqzTbzhH7cYii9oCLgg6agZ8g8Ps1kod7gjD6CB3REvYEkiZH71jFYiGkctkZNwrskP4GKuxCYvX31uzhHP75pCvhEc1U6SFa2bF8PjKW6Nitd37L1FGhBYB8XkBS1LMvz8BxuPCQ6eZLsyQVS4cCF"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/lend/lend-2026-06.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "Mew Lock v2",
+      "kind": "contract",
+      "match": {
+        "address": "kcxXdmrwpV4HeLVbwiuVvmCtVuVQP19F6xE3NBze2ttRzanUcTyi43YCSPke48DZEescWk1r3PNn6PYMQnWuRgMmBcrVYzPqoAgmymQnhmv9WANAgH6keuGS6Vgg9hjzk2ZeGnrymq4AYoxDAcFo5kDgRC9BWYK5hQ1WreCDWQ5xHR16BYAC896Q2Xu3FkdTU7oKiBViPUgCGWCXr9NMuFeVQN5xoeZpA8NX5mmk7DCq4w5L3kRVTTwTX2Phma9ZZv8unkYchHC24vw1YB4iajNmzLNfZgQzbp6mC9EgZFq4cKK1Pbvjpm7fMU5TZSbEbWW35oufsAKmn7HZgpi9o9qvUT9TD1hc5GDBTuXBSTrRdRVFvqGGKm4Pm2ZqQjYU5WEK37k5MhtdoB9puQW7nWSdyHJZZTscE2sSrgpyXfBQsTUFoTJSbsvCA9xp5Fvxm2Rs694Vq4jevheykPhwvWpvHTdjFa6GaSBCKNHDn57JcUpPVUA9zNCu8Gr7gpiBCwVjbf42AeNijTDmEZPcYXAMXaCorKfgzpPuojTsUEf9t9sUAj4"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/mew-lock/lock.es"
+    },
+    {
+      "name": "Mew Lock v1 (June 2026)",
+      "kind": "contract",
+      "match": {
+        "address": "5adWKCNFaCzfHxRxzoFvAS7khVsqXqvKV6cejDimUXDUWJNJFhRaTmT65PRUPv2fGeXJQ2Yp9GqpiQayHqMRkySDMnWW7X3tBsjgwgTHyYBiqpnziCu8e2Fy9r9PCavASWuiFsfooJJbGSZFDdSLPLEgFWLKrFq1kksUhkKXWuhciQMP5W5akMYAWs4r5dPcaT8JhaaubtHtdKMgy6tZ3x9JRYdDbt9hSYq5Bg7vaBYqQTDcyTHJ6aXudhbnfbxJAbXzqjqqBkHhTt2wBBXXJzZKk7WN321fiL3kJQBrxPjk53u4aujWSAxJshKpHsNZdqqtif6AoLo81zWrQfPP6aBLu889zEbeMfL7RwbnMDE4K7mqX1wcv2N3Tw76tTm7MeXLVPs8Y9rATNVT5e2Em11L5JuPeJBZG6MNXJnWbtEWyc6PYji1C5JdYQjgzme6gZFpckU1NkiwtCUb8iMJXfx6NcMQnLNqLm8qcfR3uamQBmwEF3DXaTTvQD7opvtKxQJmdpDHKY6rZizwWk7uEWXWf946aSxPk7uv4jTnHod1rio5vuYACToJzmQLGYFA8SkjTtqED8wqyBfvFr63iu1CGtvMCi5E3SfMzjMYx7CstFgUeFMFKPAMLn3X8DGtc5H23JCVnAkwFrwzwXxC2NWzdsBbB4JVkBD783U6WNLPzhCykoP1QZBnc8nHiJpLzDpJuhwZp8DStumjMKRfEtNHp3QiUGW9tc94P49cLLu8VddmmMMwaZ769XSUTpcNi75sJRFUtHwKvyN4af7wjfmhCSkkReiUmb2ZmpJvw4FNs8An3xJSgEM5NX3zfz7Mr8PbtVfYjj35MiNSeEzRUKQH4qDpJX2R"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/mew-lock/lock-2026-06.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "MEOW staking",
+      "kind": "contract",
+      "match": {
+        "address": "2Czxg7U54ZzDcguzu4zt6SEfu9oUm4t5MH7Qsdt5pmVrbqqR9U1hwxSdpnzJ2Vo9EnSNtvVyYmcTzQWFtSVa8zh4Cp"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/meow-staking/stake.es"
+    },
+    {
+      "name": "Mew Lottery Prize redeem",
+      "kind": "contract",
+      "match": {
+        "address": "k8sGMfL3LjdnQpCat9jyThDJZ3aEniCD9y65779oEjV9375QFXHXUke3aQKRgZtGKgY5zp"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/lottery/prize-redeem.es"
+    },
+    {
+      "name": "Mew Burn Programmatic burn v2",
+      "kind": "contract",
+      "match": {
+        "address": "4HPn1j7Q26Y5Ppq7w2KYgznrBEWv7oN4HAWb5xSFqo1Qr9hWpd7u31zpJsUQPDnzc3Qhuw9s"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/burn/programmatic-burn.es"
+    },
+    {
+      "name": "Mew Mart Sell (legacy)",
+      "kind": "contract",
+      "match": {
+        "address": "2DnYaspUNUtsGfFELT8Bhvn1pGGE3nuHxyzxdDML4P31NgVPYZYwG2tsXJLsAWEvZRcKyBYXc6kUuoUpYVPHRpMQen36R2hFx4pBF6DmbeKWbXExsbXxyNaiQre58GUfwB2qktmaHETbgSSX64H2zFvCpPnLD8nPWAivN9zidxuWJyu1o8MxLf88bzJRBj8P3x75Qrd65KbfcWvFF9trYu6CyFc8M81DZ9GbPJVTNjvC9gdaRvkFBEWL8fM4xFTjZru3UT7NkbPy27RJwxgMNun7NQw3bhz3L5AGre4RXo8Ur4m3fJZjXK3GLUAGcTmV4VvjwF7WR3DDK2wiZGZnuWfkg8rXoyNBNf5NRe2FjoPWFU21R44ujLbnvsYRPZ5y24XzraKpLrYUhNDnMKHPqFo9CB6He8BnFWQzqQWJdWqYmdNgwbFC3yTuoyn1bNieRKPf2hXPMzQonRTcJBHLPXqgjhP39tbbc7fD83uDCxkyaT6TJzroCy7MU5TW159cDryPJQXwcbEir6EuACnqxs7e1BPzhFgDEdb3yw7m7rhvxYwcyk3mEamAdUJHxnnvi7M3uw8"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/mart/sell.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "Mew Mart Escrow sell (legacy)",
+      "kind": "contract",
+      "match": {
+        "address": "CqjJEtjMcqQhymSxgjbjkBpA9jLyRYmdCUDx7krYBCAeASqJE56im7pdxjsjQkDfb33rCtYvB64wFZiFT3yMDc7xQSfR1c9JJi2ePVqn8d2skSL3AGM8wusrMd23q9WHACHfjye3RiaPLrRFEwDp8u8E3QFM2KsxLn5LNmnTCPy8rfX47DVqZYpbK5462rbnRLdyjWSR3G6Sc6cJUWSBEnpmcBkDZjyNkwpDEBZ97rBswT5HZU4ryTJP4x2wtsqUP3teJM9Ru2GWmx2UZynmiJF8mEeED8ZGH6AHjCf2EjTnigtSvxeaR3JyzmANWWQTKAb9dfpH8FxdhUEgF9kCMbGLWXe5sDw7xDZxAsqEsQFk1dovru48dMcyGapFahDprdCeLeBcGsqx1LkL5oEtGQUdGwDam7PRyq1A6YfWDCoF4g6vGWHzxdYy7zNtBrCaC2YcouKSrDmjiSrqL8wTcrxoEmnneLhue1XJH8NqE3qx9N89NA5MaZZjdkr58memPmH2i4zPpsSsR32kZr7zvCfEn6QnXed9P1HSc5uHV9kuW5QJpSfsRRwHykLXDLsxpJ9JVYaW2v8xo9Gh"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/mart/escrow-sell.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "Mew Mart Offer (legacy)",
+      "kind": "contract",
+      "match": {
+        "address": "Qn2EsTdde6bMH91AoCaTV2dLbxBbepqZpZurA17XNZSF8nNLMF9cWxJQ6sDf9pNpeXiQ8T4Ay2G5xCiiz7u8CVNvJrxBSwpUDwPff3N2KJM1Bokazqqn2pVKNDbdRLc76L599kQxEBqGNcVeG9yMUGVLBeJNZyHsCRnCACKj9CPsGW63mtgUdzNTnLUhNYQETir8auYF2aQuAqzSGfFUuqqg89uXZBcXt4XVe49aoydo1ffjAmPH6g6NdErjB7FNmKEx3dxGGtgJSbniC1znoY2uvpyEZVorCobdQ9hy6uQG8Ho3VXftn324VdeLYi9jd23XuUKCsT4YPaVG6naH7N1WRuMMxyC3sRkX3qqp3DNgcGh1oxrUm9BGjJrTw2G3b9j4QV9XrXBPdNJAuzU5BVw5jwNLyGWsCp8Ap6666YDRX95wSxrwftZjo6PyfYHNra6D6LwtPKGJM2L5b5k1afidudtFjyJhnHyu5JgjX7JNV72QXhYM2TfngV77zGu6Pr8kSHutgJHFAU8jbVv9DPVSyLEXsUKvWYvHVB2BNVi7THmyeZnmsoXUv87fWLKpFDjmQeqFg"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/mart/offer.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "Mew Mart Escrow offer (legacy)",
+      "kind": "contract",
+      "match": {
+        "address": "4yfhLyYtvMW6AaafPT5vqXTaDXDRRG9S8zcE35DQNqWxjW9ZY938RadqRAZgMnJ2YdH2YLYV5UKoM8CyBJwCEK4jJq9arLXUKpySuvPBiur4Z6RiFZfPsxomXTJSif8xGNTdcR4CwHjFuVEAd7dMsjfaE44q24TgcRpVgcLScWGU9RNd6diFdYGXTUCdzvWKQkyrqMVCSmSkX2Rda7RVZyW9mK4fcbQiQUhspfsQihR7KUTSGms9WA96Zju1obeHue2wXgPf7kaBDZnbHgacEj7X3Gko6UTvjQHvtr3psWutF1TirS9NbwJYbRfceFqrY49ZTwaN48CdNEfxKPUJN4TUKHcjThcXFuJRjhyDMyVv54pQvnowJCoZzbdGu5KcYLXpLKQEJCytcrbtV5aCfbbahYbmqY2bsj1tdZXNeGyuySBsVfcmxW4g1dCtNqYsyXRHajGPd13cfGLtjEqtg6vkQEdzfSpuc3sVVmcmWEw6xeG9hYNyaqvyhgaaQEd7Z4uvibWgqD4pmrY2BB7yirZRAdn9ikL1xXEvD1WmCS3vMWbHUDKVdKnYxPFAGkHVHuJUt8F8z9WVtp1ep8U"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/mart/escrow-offer.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "Mew Lend (legacy)",
+      "kind": "contract",
+      "match": {
+        "address": "4vLjuLN1nYeFT6oWQbom1puQu6SW3nPCTPdVJSQUmePJwDrqAUjrQ1bRxT2GdYt7DwAeF5RZ52DnkCBHt631pEhBhS1BGXoAKEUTP5baxqsQWfonUPupk5EL8yCDsrUKPBo2oUuU2BSEZLtV72tvAZTLqR7vBAFwDvsQRRWbNfRi8yhQFepAWWks1p5xgpYUPRymwksB7cktMXXGkSt1QGb4wbhuqmVWEv2VzQtoz2QMDj4hpXk98SYK6pG5F6iofXiJJaYQz79U8P9e7piXRvc8HHK1NyV8ZBZfBm4ZrNZyg159gtmthNj1ptm9RqkcNVT24K7rU1mgPmicECKXTdY1CmZZW29tZJuwKXni9h93BQghEun4b63YSZqKDK1H1s5cjgWKBSotnswyxN5jqPWm7X2xdGZz4HuNdJttxWA7PegEzseeAC4SktPqUJ7UvkqA5iHYAR9qAnrawFZUjW1BZkzvTDd9y27X3uJxdSJFjqWzhGkGW5m87Gw3oufYBcvK1UzBdbAoC3duks3ooFq3BgisEbMV1N9WnjtRvxUvmsiHRD2Z4g8Px7Eu9hm6VnqzATT2oLnQBPZvAbQwo8rFV5wqCn4tcyxr1KjGMGwYHzVBFwfuBFnThkt2vQSUAmJFy9kzLxeFZDJQhWYXUPVekLqpKwts44moQe5f8B87734PVbZSdrC1h6pww6wUASp4GHUAegtWePytKFo8GC3q7Bkvev6nrvpU5PPSmEJ4H7b4QZNMkw7e6dZ4CHAVBn4KNc5HN9CcTjeP5B96JAfKuyBzmvhTEThxes9hN382YAMv8t9tQs9wE6o6Gccif3DmAVYjJMT7Rtbyz1aQkVsB5woqVWDXwgBuKC7T6gNe26aFTGud4Db1eQUKvsLQ7yU2GTJ5Bsdv5ja29d1S5Kx9yYcGrLVkyyjZJCSPFCCfY3Efz7MBc5u2vQri1vUWo"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/lend/lend.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "Mew Lock (legacy)",
+      "kind": "contract",
+      "match": {
+        "address": "5adWKCNFaCzfHxRxzoFvAS7khVsqXqvKV6cejDimUXDUWJNJFhRaTmT65PRUPv2fGeXJQ2Yp9GqpiQayHqMRkySDMnWW7X3tBsjgwgT11pa1NuJ3cxf4Xvxo81Vt4HmY3KCxkg1aptVZdCSDA7ASiYE6hRgN5XnyPsaAY2Xc7FUoWN1ndQRA7Km7rjcxr3NHFPirZvTbZfB298EYwDfEvrZmSZhU2FGpMUbmVpdQSbooh8dGMjCf4mXrP2N4FSkDaNVZZPcEPyDr4WM1WHrVtNAEAoWJUTXQKeLEj6srAsPw7PpXgKa74n3Xc7qiXEr2Tut7jJkFLeNqLouQN13kRwyyADQ5aXTCBuhqsucQvyqEEEk7ekPRnqk4LzRyVqCVsRZ7Y5Kk1r1jZjPeXSUCTQGnL1pdFfuJ1SfaYkbgebjnJT2KJWVRamQjztvrhwarcVHDXbUKNawznfJtPVm7abUv81mro23AKhhkPXkAweZ4jXdKwQxjiAqCCBNBMNDXk66AhdKCbK5jFqnZWPwKm6eZ1BXjr9Au8sjhi4HKhrxZWbvr4yi9bBFFKbzhhQm9dVcMpCB3S5Yj2m6XaHaivHN1DFCPBo6nQRV9sBMYZrP3tbCtgKgiTLZWLNNPLFPWhmoR1DABBGnVe5GYNwTxJZY2Mc2u8KZQC4pLqkHJmdq2hHSfaxzK77QXtzyyk59z4EBjyMWeVCtrcDg2jZBepPhoT6i5xUAkzBzhGK3SFor2v44yahHZiHNPj5W3LEU9mFCdiPwNCVd9S2a5MNZJHBukWKVjVF4s5bhXkCzW2MbXjAH1cue4APHYvobkPpn2zd9vnwLow8abjAdLBmTz2idAWchsavdU"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/mew-lock/lock.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "MEW staking (legacy)",
+      "kind": "contract",
+      "match": {
+        "address": "2Czxg7U54ZyGMzjt35EYX9g98H9UjFqteuYWX5CSgGCYWAjg1ng2jgm4BHjA6u1Azeo7EYQsBMVLbhRreNASJu54ho"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/legacy/meow-staking/mew-stake.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "MewPayments v2",
+      "kind": "contract",
+      "match": {
+        "address": "6i6n7QjctdRnVS8WsSCzTKBwPh9FuaKgeEWXHPXmetC31EhnwDxPrmSUVxrbnAVtpmkhQrWaCw4pmNjXnhBL8VETsCVe8tbL6hroSx3mzWUiwpVwvemewjtvG1FUrQkomBws3hsArCvot4XbrxwtQnh1G1KD7e6FP4uZXaRbJVaRKrHU9wFAJU2HJAuxdePaR2kWN4JMFwQ6w4TZLXZcNzz74xNCiQv3FNeHxPwnuGG31g9m1aaR316GHarhytLDBBXgQ1XX8c9FY5XRxv1sNTPLscZAUeBZ5bg6f15YWzNVv4qigJdj1a5VRkCLSZMcgj24523HczUuhPGQUrWy4WFqD1Ziie8wxb43waRSiQN52jfYm4yftZ3nsk2z2GHJsxhARzX4TNzT2WQMkF35nwDNwb5adntsi2G8TH91c34XHRDNh3CVb3zRp8BjBgf4BhYBF3yUcB1ygQoYhxwiBBSvzLtqAFh4jrjxdq7sNrxukPp99sK3xBiA59K7u1bs6BcGPBHA2AQPmKtsA7kzpR1vpaSoAYmprrEg8gduYeew7ncASENJuhxXhJMJYM5T1qynd4otyrYVSSbbRDfnP8PuQCbfwmxPcENCjQ514aU9VeMXjKX5DWhZyuirr64gQnE91JTNfpHAWo5"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/payments/mewpayments.es"
+    },
+    {
+      "name": "Mew Names Registrar V5",
+      "kind": "contract",
+      "match": {
+        "address": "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"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/ergo-names/registrar-v5.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "Mew Names Name Record V2",
+      "kind": "contract",
+      "match": {
+        "address": "M1yvQds3xbkiigZaiS5jBRZJYKTohizCHiPLwthefBQAMeEqhzzSUmQiyHgxz6RwNBrpw4YbMDcN9xD13xPriKQZKh7mp6vYd52JZgr3MjhTgQ7stpwDBeBaarBouzdD2ix896e7J7jBiMikQj6MccustFvn4WQamUbSvAmxG3Ajw1fQoTHQFx2Pv5HmQXsRmUYwka3Jjj4saGJxxmvg7N1bnn46bY5fRigz5eWQRaXUMZLSaXK41J3Nx2KgqhV8qcFDW2qxPFfgxSu1vR3GCQ8NAuBe4RLKgvzmgSxGWCP2vHVNcXxiKrxte8ZLfCrF47CPEXqpkqYfBi1obUGk72LnwCHWig5UBBvnpgxSE5HX6bkwbVRfyxLeysyGtf9bdJyM17G3Juph5F1ZkPEcS65R78ex6DEx64pxEbh1o8pbmz5HacfqvBNfccqcJzFn5XjdwZH1iM4HncT9zGH52cSdLQk2VbE93EfTErTnGzKyG4PveJtG4u5SJ9kocPvorbhMcxFxFYjHJk48gzCQymae9arwcnK8mkAjV4oePswswdjCxDpUGmRpVpgZePRvvuWfbS3Fz9LkUVKmvXMebZyumCa6U4F6KVriUgKuKog95Ze7ycogKD5Q12YhLWdeLQqZJdVWAH6VReobodXfceM2VH8Ci6asP5YjQhiDDzpwFCdKS13ho4vFK1kF4Kd95bvsQDbBeQxQLakWN92LCqr6wFCfARdtj347BtwPGgSAbeRDqmv7sRxGLkgp2k5gB1S4YDz6MuL5SC2WFWBzeQNo4ifoVyuiHVM8EkgY66jm11nLpJEBv57Q1v4HqQJvYxvby5R9M5VEAWNzpGR99xvX4fAvgz8ZGnEzmXowUTFMKZXWEaXVDP9idMmgYTcLX49E8w3Ke5Ac2ZNhge5Z4qquzvz35kK1z2sM2b2feRSzqcnZ1aV9tg5cYtPQAQvQFUha4unzrtCBm42he8F4afXy9TJLasgLKmb3f8nDznbyG5Lg7QZhcRGfurjCFPTtHFvCfwcG8fPrfURFLZTSinoc5KX8JL7d6hBzq6Skk5zTV7pfkoL2S8ReFErGjy7rPPznVtf5SxTdiAEcxYtqETizgEC6jzDFnknVZ6d37boFqAEBruyzpHdSZNxNbzMxzfouTCAkaoQ5sRHnPsQ4ZwyRJ7n455bFerVenXbmHJNdBpfhB88b11oCqmR23akQh7cPXUTBytJqMtkSpYmB5hhQy3rbygghH6awZvLBdHBZ1dkr1t36BXZ7Y4w5rgYuz5nAbArq2gcBddajstcMG1MnPoM6dpvS927FUvBeZLDStB9f5fuYf2ynM9KTwpvuSMVxzSJrJwUkVn"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/ergo-names/record-v2.es",
+      "note": "An earlier version, replaced by a newer contract."
+    },
+    {
+      "name": "Mew V2 pool, ERG/token",
+      "kind": "contract",
+      "match": {
+        "address": "Kbx9nExB6YLY9nPm63BnE4c8vbrfKSoeHuXjeVLwkHjB31Vmgh8HTDVm3yCBncvJmMbwhyng7zbbDSBvRUn3isfNs33smpnL7YnDwAiLizis3P8YTqsuqrsBAmy4SfbH72Mdz27zF8qqGyUrZRoEaSXUV2VULHG7ahPZ5aoDWqWv5WSqhdcg5sRNx3PYtp81QU36eLfWnpwbvk9qdRnwJn3gKKUHFN2muxHmsDGhzeHR6fAzRGNe5W2t29UpvcfDfthtpU8s7q5piJuVe5zUARXqC11xY1LiYf3JBV1rZtqczEsLix3C7eZS6S71tQKKjmiZ2Dw4BL4QBFt2V2waG3DgMW7MeUU5KJyaJPuUEWsYbepBs2garVfqyhzieiJvvV1CtmM9vGBeqraEczSAT8tJRh9shWTRQNNyBDAuHvRsgyUDGdLfw29ck21Wd59tGwzxvEYB8eUTyDQgeSTQdTpTLDKqoj3Zm4PCJmC5JJN7KzPtANv7sW3wNuj2EcS4RYNb26jxYFWKKMLhLhSofTtX8svfiKQZJo5DFGoXyt4upuS64M1pw6PjKUvN6vfCcm6EjvxG7PeBPGttcvYPCncgEs4wSqrdtY5AYD4muwecWQjiskWiS6G7aa1nHWjVGve6v17YNafepS4zf2dbqqX4VhS"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/dex/pool-n2t.es"
+    },
+    {
+      "name": "Mew V2 pool, token/token",
+      "kind": "contract",
+      "match": {
+        "address": "a3UNMCjJGBZ9PRyvgE4ALQxvGzFFP2qBi6VigCjgbtuSS4Sdcw7dyWcvdikYMkTepH5ZDun3CE3x5kxEnJUqTe1pZVph4DNK4rZCBbioXFB6TzhXdnj3Hb2cSvRdAXzg3BHvJchL3PVZLfrSF8uP4RUbvY6KBp25ktocijt3esUEHrtQcZGKAbLPMgnPs4RVPNFdZGhhQL1Wf6WeiGL6XVu7rMpndj6wrbisiHSMvVNwR7T65r1jzSqLCWBZ7oQSjDpCDTZXhYWSsnXQ8R5PvGx1ELjF7JxKFYmWDo1nvni7qYLxSRywExdee7yvB3tEFLA2BGArN7sYv4k5sRRVFSEnNN5HzrdPQxezRbbjFBt72GvsHyCMxvLFjNGTToAEk9HnmuiudQYSLz2Afvpiknikuf5mRzE4pNcqs5PyWwDiDNccWK13SsvteYUxHxawnq4GNNxQ2afiRmComyWqieQBNA5S8iwjuym4gqVc3svjxzi4cxRuwSneCM1fpghVJ7LJCxmTzcUuHtQRQDYJU7VtouNM2BGovQoHytHrWAWro5xrh3Yp68jFLLoB45iD65cGFFouZ2wTMQf1Xo5DQJ4jmg2vLCZrZ8wzt3b3E99YKtN5H9dzFdFngRAezfKcNYuk4ZPKqPiSvk4QcYu2LkmMMGKVFHakpnteamB2wnUPoBsBgaiT7Fd6LqESa"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/dex/pool-t2t.es"
+    },
+    {
+      "name": "Mew V2 swap order",
+      "kind": "contract",
+      "match": {
+        "address": "Wke4aWxQforMzSP67ijkbkFPjMgTDj5HhmJPpiPzfGL9ANYrhmgJrgq3DuJ59inApa81JNTW49ya4GtKQzhxkUdz8frVzj5DFj2cNLgdEcJjUwFFDpDs9PBexQbAnMWpDr6CUihDvDcYD2vwLSDF2WYzBw1DjV5dHBa7di68XnYKWYodBESvUKkzcBuJrv3iH7JvNaimjvQu3HSJQNM844etXSMDYgMNLf8DQLXTDeDT4mJ8cSNrmE8hoWNhMkbLd1kYzDKcF9KjCQDkeJM6Q8uxDsoYxTHzSoY9tbqvehq5kDp4bjQ6rgbGZZdyCguVGAx46zxzUVjPECU1YCMVEKzmE1ravTFBfCfmhusejF2cxFbrDpAdBbzJZ5SMYT7fFjx7hPZQhVizypzKyhEmcuZuZNBWr7kdCjceBGNXmeW16CTACsSgoPurEJDCS2gACduawsJ1T8RTFzhqPDdFmuNdbn8qMffhxhjT54jTRkpPHzW597zn7UYADikC3AdExLwaiHN67FiBPtizJeA61DtWdA6fJadAz181tW7tHsmDLbjJvacgWJcpkcMA15jAxVo8ShQ5bTZhQV4dqvRxUP2crf7RJBXYkZEjprsTUt3yqLZ71VsGh8QwHvJCzYrhnnkcj6knS7VQAAtx2TJaabyk9sweZxa1wh4TuS3dJ72Egh5uUNLpHTXguCzbM7JriBnpTwxAyHN2HijCjHFAr9Cv8hxBRj3LxgbkjP6qChNFeQgA8h2gQznpWUxUJsMGkJEvV2PoXFaUzpPzDq37aoGJNp6JU6RGqnbHpqpLZgqXzYXrL7i4AUC9etbYhQdktC9UQQufPfVymhQmbJ22g5iFqFG1HKZ3rQVsTsjQTfT775mpMPmxpGwP2aSkVk3Up84AY61bpx3WodVARPbe6sUc7oQjkGEXwWBFhEXDA8ELs59ZrNNqFfVDwhsiyLCiatt5AmoXNBXoNogJDsg1tnkfrmHwYU86vAqtPeYgv6TScucosAbhev6Szy2HU4qaKkehwiiUCB2YiAoScCEG57zgBQ33"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/dex/swap-order.es"
+    },
+    {
+      "name": "Mew Names Registrar V6",
+      "kind": "contract",
+      "match": {
+        "address": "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"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/ergo-names/registrar-v6.es"
+    },
+    {
+      "name": "Mew Names Name Record V3",
+      "kind": "contract",
+      "match": {
+        "address": "2Myi3enctzYmUV89UquY43sVsmYoTXhPVX2zNuB4HSM17pDw6D4adczAaeF9Y6vAUWxEbxp3kCmQqvKmsH7YHnPuNTo6VrW4KzDxJoJSorZBu7CxwC9rFWTbw8YbSoKAkJo3uHNoPF1yyS2KJrvX9qw5MV8ZXjCgf6z6SWg6CctK9MfiXm9qgqEWuB21Z82RzGUyBdRiZgff8sNcHo7gQHBE1Wdh3GLMoojTAhFyp22Zhd1DtvzNUeEUWpQBF22sgNES3y4QVk9s7HYaF9cBf9CUanEMa7xT9LgVXVpLcWcSfTRegL1zgyKndLz5Q6uWihvGvLNiF9vHzzSos1SLTLvUyL4AS6WxtTyd94qWLnaQcj89rLQSCZGNuhqqgc6EnNT9sKDqLvX95zN2t3hyVEQSocw1AUJYWszgQZg7HnXg5oAqW673aYP2SvsbAqCLjR6QZVongzaFezDKhB9i4K2SwXitz6KFa551G1HgjgAKEkGQ1AgAFGjJZjWLuCHe2PZ1qxRb9ZainuVSfVJkL47GchsrkDKNuym6asbpWLjJsAWcuBGqjk7FFqV7QpsCWtSnDj5W1Mntyb2k2GV3Y9ThJRX97U92SdwjDwcbkixxuW33bsnArUi195rjGi12oET6ofxzKoJMFK7Y4uJTt9ukKERb2uWNcw8bPfjus18KRKqa1tgELTYB1sc2m4sXNmuYdVBqZ2H9wgD678wSUMZ5rAMc7LH4TbZEL8EaNLuE4PeuGdjNxDazd4Ne2aZcuTB2F6saDs8YtXfBBqAEa4s9Au1qi3hLACD55FVMm6W7RmyqdpAu3GJck8Z8kaDYTwoUcQbx7wgzRFbPYvzGDrYCEGzdLF3DVCxGU2yvC8zKCZ36zZmGcsnVE6pZEDNqv7oUSHpj1iarNxPAHb2r7Esf8LRradDvgjeAhYkVf4zPNYiRpLi6rrPPkL6dv4bgUsDdSLqw6jxZwPvLSqtpgy9NBZXuwyNbhbnbzWvjw9LimQ7jhLAPtcYnnpzaD3PmkTx62UWYbuHcCUpBUDKSjFxK38ktxNmmgRnjVcgYyYbR4tVykHQQTkKLEtsfHDkm7joY4wWpWFW9BDcpD5VdhLcK5cSKJwEcBGcgf7kJVYYdbLdykgM48VppqYMUwYNGbCC91M8YoV7i3aubzzJ1yuib7vF4P1GC82STff3jBWpvh83gfKc747mEbXezxP8ntUSiUE9oST76jiCrhHnwEBmbV7uABhXPnxSgxrYh1D3NZh67HWtdZEdBCTsFrUUcUfrWghxZk7BrhEknXNB8j7d5xTZAvcaVJb5TKxjcrRiz18htL3mqxJgLdrgjUv1XpMP5U1fH3idL8TH9KU7tbFUVyqZ9nEwqxbjEEEJMdipgTo1psLqjDs9v5tHEjsGA3Le9hSLY3w6zE5HLV94YdBMwcwnkd16rJ3pgVHeS4vp9Kr3NEV8yMrDw17pcS7MHQ1CSJUWTRX7t8a6wd3iHsuxawpnRE6L5FTREa34TBGbG3omVo4oaMPhHpCh4y7QqpYLZqQP3FgYVtyeTjVkmxx7Ra4Y9JA3EQdCDGHyBFg8R3wpPA24Hph41vKycGyJvUe5Na5bwmYkHienktnP7AnCD8UVCGrDWpNafxs1K5BmWDG9tMnTLPK9XC5YUJxVZtULegDNMHRcM3SL14LRjZHxJNoFZHVAPfiPbRbvgW2UNZVmYQ2qPkcGbd3GpwJ2YRkUwMJQ2mCHju2Xbk93DDkPJDaifuD3W33VvE5Zag7yyVeLi6Jk7n77ds2iM5rEZgMB2bjWvcxDf2KhWiYWaifN7NkNqvw4GPmok3e7oeVyhAq7DfGu6BdqaGXLnzUYHta8aHBc8U8rMtzsnLPHQdV9kf9ptwddEkEBDnm"
+      },
+      "source": "https://github.com/AcoSmrkas/mew-smart-contracts/blob/766d9a1/contracts/ergo-names/record-v3.es"
+    }
+  ]
+}

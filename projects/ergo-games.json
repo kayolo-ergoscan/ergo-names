@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/project.schema.json",
+  "id": "ergo-games",
+  "name": "ERGO.games",
+  "repo": "https://github.com/twobitEDD/ergo-rng",
+  "category": "game",
+  "by": "ergoscan",
+  "note": "Randomness for ERGO.games: one anchor box rewritten each epoch (epoch number in R5).",
+  "contracts": [
+    {
+      "name": "ERGO.games RNG epoch anchor",
+      "kind": "contract",
+      "match": {
+        "token": "603c6f40b50918aa831157a2f47059cc689df2e59f815d823dbd4ffa2038eab5"
+      },
+      "source": "https://github.com/twobitEDD/ergo-rng/blob/94e43ff/README.md"
+    },
+    {
+      "name": "ERGO.games RNG operator",
+      "kind": "wallet",
+      "match": {
+        "address": "9his1zoGFbC8bNa7aRqaAhq5FMs1gTN7dKpZgdXpBp33RHkyJhM"
+      },
+      "source": "https://github.com/twobitEDD/ergo-rng/blob/94e43ff/README.md"
+    }
+  ]
+}
