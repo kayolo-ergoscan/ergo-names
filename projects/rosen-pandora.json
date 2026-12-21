@@ -1,0 +1,1002 @@
+{
+  "$schema": "../schema/project.schema.json",
+  "id": "rosen-pandora",
+  "name": "Rosen Pandora (test)",
+  "url": "https://rosen.tech",
+  "repo": "https://github.com/rosen-bridge",
+  "category": "bridge",
+  "by": "ergoscan",
+  "note": "Pandora is the Rosen team's own test install on Ergo mainnet: the bridge's contracts with their own tokens (names end in -Pandora). The real bridge is in rosen-bridge.json.",
+  "contracts": [
+    {
+      "name": "Pandora Watcher Permit, BNB events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNzNQ51TP2C7dZhBWYB7eCYDNpJy3gjXAJbr3fUtKaZLDQTSw4uZG5sgWWpTmbNQHKxjP2Z3zCqxhaJeLc6tHXR2Kidc1oTMrqcZ9x4XhiCZjxq2wVZmJRiw8wxDzsjT1Qave3td41DsXU8wwzD3WAL7JJtieX25mmVqShT9NArByRJZGQNsqrqkP17ZAGYz9MkvEo5JqAyxkk5AgC6bA44ciJgRNThCGkAQaBc9Nr1RrKvEcHChi9tVZKYq4ZwEVAn9neVJbjMRjjnhFQ3PUV7Sv5uQJb9EMaMBZE8X95dAGMzGxcc5eUYuCwQJo7vBzQ3e7JVjUy2LVEzrN7WvUchWr6HD1m5V69h5fVoSTohKJh3t5etptCha2NhgYFkJooNx6Pc6CoTpw9C9CPveUkWiryVFWsWGf5gTnav8Vd5FrXcEyBVgYKLEHDDTPAGhqocVdA4LU2xAzC7Yiw4726rqASK4So5gegWWsQcwM9gxxmNNWcvnLnDXzNEUj4RyAbN7YrRETBwDQP9DAFCbKH59uFFHFdwvbfeDP5CJCQtrFNwYuxUWNpsko1ee2cPDDPbnUUUSfGXtLvbYDKLeznaBn9ZUQfTuZoBYABaGJvgi4CaUDXpwqEidig5ccZQxBgoYC2xayCaCMPC8hBsrAK78ssaQ8P5RTRAZjr5NLyFFin"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.WatcherPermit in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, BNB events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCMq8F5shBvB1xmwtrGiZohpcoacfYASrP6jyWdbE1iBqAxgTmjFCF5UBPXzwbkuoDKq3PSTEDeCkCxP3GmrPARYsfroR8kHg2whpGnLzQXoRqoLH3gqnpxcfUBp34prpjVMp9qPZfz9jEjn7iUdbQspiLccsdhpT9QSrwPGnFR6paBWPZLVkUvLjAEazLdcTppPxKxzycFXC47rdjVLvDQfzEvDRBzGQNyR9NCK81MwLEjpNX8QfFsU2V9L3whyrqwfvP3CHGit4p2YgCsb1qnPMFhdGee5LGcAdDnPDeDvBiXB8NugZSncy6ku9H8btkgAvToTT1NLQfmtKJzAAEzj8gR3TA1SuhBrBw9GV31jWFjhMZ2UVdUtgin6QuznTf9pR2JDT6wQz96C6oD2w7WvbPssLPTsMJYtTrtYm3mtcnGCx5EqP8uPbMFfQRT5bMUYvmgp3Pi8LXJtuRHHoAcJcjtEgcf7QshnoeWSUa8UVkGZE1FfggsPsstMSDVUnkCKUo6Q7NTLYDnDg366wezDmDeivptUEqUiGssLrtXZBtLaLyZ7cvuX9QTFXezheUhHPormbUT55fNVHry8FdX83Er33q7DoPWa5HtLiPbX1iLcfoVGyotNNQgrNyHHZKRhUMYJcwUDXiagP25xWmYJGXrpbWjkNVezxhqW4AmnpKc"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.WatcherPermit in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, BNB events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNDZQ6fswiJAudDAS1RpFuHS6drM7sK2GoymWMjWdnxwLwTM16JT2P7xZtFx1ccbzYiDzRtw5u8NRyUnGsMRLqiPJUKk4rwYaeMQgRik36rQukSuz6EvwQusM6n2Q8G2gVCgq9guSEgSNcVw9LzVHNkYxq4NJH8ebxaZyNCqWKdWciTLSgMjkJ3t2jNS91auSPfaBPFa9ymwvh5CDj5EPEorGd6QP2mtp68QyxHfzpfAfcCH19Jyo3FnxCUAEeCxx9MYd2XLwrm1ozgYZxxgxzKMEoLE5ws5oNCUuAqr1334pes8YsS8uhsM2XadQNzYXN826rLGnxADHeQuwgXWisRuZWJ5CsbfJKzWqFLE5wnvEftjozHqk5gYkjmmyYoTrnTtxa2Yj9G2pK5Kb8UhSNneSsY28UnT3jsFGq56HDxgBA5KFo4aqu8tvWn95cvnVhQDdLcJZnxUBViFLmHpvg88t5sYRuaDFEctupfCTaHFZp6NTVXLwWU1MANVZ7wLKvReydkvwHbwHZqc73yWfdgkGPGDUbcr9PwD61MoEFDkEdeEsNxMbBrpYkaKf77exwTioCKUc1vHEdkVMWGpajsHrPaxi7NLYPaXXqAugP3NusFgLshPSBEQg8niHu3dMnY9bgxE1uT31Remo1kP9CJk9BdJh4csYPdpqdHCfDRfQ2"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.WatcherPermit in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Bitcoin events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNzNQ51TP2C7dZhBWYB7eCYDNpJy3gjXAJbr3fUtKaZLDQTSw4uZG5sgWWpTmbNQHKxjP2Z3zCqxhaJeLc6tHXR8Y4XWFaasazpdYFbddQcJZXFExCjqkiAdAmXkNLLaRXPCBhtLo7ZLpMExR9T4qvtR1yHUmjj519CZCbakBiq4mb28F3uQxn78iwCvrfMJ5h29xKnqVWoBPdNDWnGwa48N7NUmvAwnZPjwKeM5pmNxfviEKQmfehV898PbshJK9A6LKYeC92dUKZTfcT5hoNRjcV9G5QekLXLhBV3zQK2AjQ2DtPz528jczyuxCMt92bkH7undndVra6EB1DV6ux9jnqRxiEqbvZh1VHKwmDHTcxQu2fsYvsT6yYAKewFZywaVxHNCUU4b414jRWXBBatCfDtQ8F7UBtn6JkYPkp3ZN78ZWgzxUUtr2uM8aP2g84GiRbHK5DG5AbJp7Ebbz18kJiY9EExWLot15Qwa1ho4gZ7P5kopDQ8Kh95hDYLFkoDbaX5mGMF643SqEWHpfkHRDtts1uwYQKxpJgLy2MrrZgwhsn5f8VdkAtF4uakz99nNb7Dfj8o7MSkc6G4f1sZdTXAfMJiDfpU2jwC2Ro8Pg7pmosjC2efNCZ8tWBWnxPZbHyw4agL8HbwKEAhKPHtTy8eNXzFqrs5kxvz8EWvrTa"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin.addresses.WatcherPermit in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Bitcoin events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCMq8F5shBvB1xmwtrGiZohpcoacfYASrP6jyWdbE1iBqAxgTmjFCF5UBPXzwbkuoDKq3PSTEDeCkCxP3GmrPARczbT98Dr5UyzaYvTPBWygnPH69FJKvECMXtLg7g9nh8cz2BUzSJTxDhr8iFqsgtP7qt4sMrg8vyCdZUghzF5ck163XccejowtULTHDbKzDphiqUDxotngYa6W7uSqLeKEsj5zeRBzMeyKTKC5QhPMmKqrNrwXWn5eYhATFRjVTPRt5iPuKJVgxeU2GdUA3PxFnJW8LNQQ8dcAEiWgwePCbsYHaKpBRV6HtTurNjnPofUtcCWENrcBgTkhzoaDg6ZAjQHZVETxc6yaDWEbN9HsuG6hAu8JiKPWxLJq939T4MsH9i3nkXgjCxjNR8ZcbbiYJgx2vYUnmDAhDeCp6eWXn2ELseEkKxcYdfZrtQCvFaoKK3zLuqtkQsip9WH8k1ofQNeV73Tg7a4wqFi82owm4kvv25oyedtQnFVn4jUGfkCoo7p8BqPF9GSUN6YjaPbwE97mkuJtbtT48LnQ3kwhQT255pF1eeXpXJXfsgtLzZyxghZvLaRkdHkC7rrWqevV1WZtzxym4GLFXQSdAPk6fSWsCC3zYuHTUhGqoYdzqtgRsW4BydekmhMxKqgvpbqjanesGUmcGXsBM3vCpEjkhjM"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin.addresses.WatcherPermit in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Bitcoin events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNDZQ6fswiJAudDAS1RpFuHS6drM7sK2GoymWMjWdnxwLwTM16JT2P7xZtFx1ccbzYiDzRtw5u8NRyUnGsMRLqmNBveYdDDuSBBtfa6gVp39QVMYT1kDh38zKzkAgLtt6hH3dz97anPY3jcHpniMujFbCrnjgnPUz7g6cRXxBNunmGek7guf1bH5UdcgoNtjN8FUEoHagdNQt6EejFqg4DcXCQFBTiYQ3t78iMDEDfoRbj7UwYRrgvWbCsxNV4XayFvCAnfmqtR98YfH7hxVxYPiPjfVxyDK3EXbc5NeZ2wqr89A4rVCiBKjD6MUrH9fsSeL7KhnQmaRLTdFbpD9JCvnL9PNE7wVTza1fCz7gxFk1Sr6QaZihBdMfxa8g71MFf9dD8E4tR5xEmqnXta61hKe4j8Cpe7ZuNAeqwcNKENa78sPa2y9BNcJJnj9k446mSG1TxnhVXDxUHsezQRzr3sdvfW4m9ZWTGfxK6b63c5aUeGuhHTcEXVriqdFGVwVKMDXHzh9LWkKM3fDZifKDVS8te2mE8pZWzCih5VSDbTHkcXi5B6m9rvvGVSJydS1w5oKeMn42p6pqpYKZBiAjRxZbVL2sDXtp8BEhP82sh998juEHsEBgTKgG1YajDKbdWhtM1gjx4pCfaBcy5yXbeMJ1jFVE5t98xeFrRyD7kF7Mg"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin.addresses.WatcherPermit in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Bitcoin Runes events (4.1.1-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNzNQ51TP2C7dZhBWYB7eCYDNpJy3gjXAJbr3fUtKaZLDQTSw4uZG5sgWWpTmbNQHKxjP2Z3zCqxhaJeLc6tHXS9rxxhKgHLGRYtdD8H77mxALFy8Z6pERViYdTiEL7QwcUdgAWh6DB21CMGSaCRArYSQUCiDBQWVJ2DnPNyosM54PJxRAktMVufv47iehdkirE3SPb1MC86jofSGJ89NFTWFuwnhzUoqJyjxCMAPLEWZ4CyEjd5k6M2tpxshxaMoBQCQXWzcKb381gQRsEfJ7wZxUYrcX9EGEWDqkTALymb9cdgavd4GYZiWajToGvFxpGACpAqx2FM8Kp4u5kJZDJntwono797UxW5aHsiVZDiaKSsYuroeEK4f4JTdZkW9ySG3wq23poygDxUf6aGSZ8FTLsaPY8VwaPEKcBhrf8b2Qy8wnpiCUbbXuG7rJfNDCYDJMARhjnSbAF67VvJfbTiDU6pFagMu5sE9n7gcyXd2XCdUPn6cea8qLSJFhFYd865xYfnmEMLKBhN5VELxQ3HnG9koovfrGR4TGbt1utQ8P8tDP7dFuZmVhWUXUtadxix28mxWPazRjog4hU2FEJFhbN46gVvK6dk9EbWv6M3iTvMtecZgbhGZWwRSYzrxx9wPnDKsAfuazSgfpFsZxENs5PECww76669NBbcMYcNYD"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin-runes.addresses.WatcherPermit in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Bitcoin Runes events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCMq8F5shBvB1xmwtrGiZohpcoacfYASrP6jyWdbE1iBqAxgTmjFCF5UBPXzwbkuoDKq3PSTEDeCkCxP3GmrPARbqX81DnEdz3rMQb6Bin7N3ZFocUB7iqzbH8gGrDrF8yG4PnyNXqRzvkUA3LMFMWcabFxoS7CiNRax3CdCrmvh5m9ixxvMefSJHqodtt5EdeiSEF8ZxYH1A2Per5FVj51fNfjaZo9ozqrAxpv55eDVuTsyb9ZwKiVgPSHb1q6a151MXBrP8deSZFfX3xfJCimm5YhnJqmSzczwGKQhfyVQDxHBDUV5svfaWcUQHqWZXzNUpVrXFwhA3ProxRjY9jyrTwdGAmQ8ihBh78SbQFa7Ti4cRpeY5vvtBc77UgSeR1LqKUmmau1pSPW2gbh9Ree5eRQUncC1aYcrMY88UrnG8eo28GUaBxx1UieVt9nhSRifvGDoCgf4LcZsBvED8qrgKfE1vDs9Z3k4Gdx8nqt9PS6mdTMu8CWwTagZTyZshvhb61uJRgUdQys35BkhUjt5GewkumH829tazmS39sYRbB3ojdqAGxoLuNGDHN6MYxJCodELDssN9eUvnFKQ4jztBi5ssJvckFG4jxjNsKgkXfqDNctCMmcpxZrWipBMPHd4QMkMgnt5dJbodSVHjjKCBP7GGeoHPTr5v5bkiUi7WB9"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin-runes.addresses.WatcherPermit in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Bitcoin Runes events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNDZQ6fswiJAudDAS1RpFuHS6drM7sK2GoymWMjWdnxwLwTM16JT2P7xZtFx1ccbzYiDzRtw5u8NRyUnGsMRLqizfgT9hnneFaYkQCVxA96aS7H55LNr3qKwK9ymvvT9xXW9PNXLS6QUCkQGXZBTeTJKzRRfgFVV5meBiUTitizWffVWnagXMng9VWXQ5FLvwqaVFM7rLvBQfk1b8wZZ859Ug81QH9zpqqNCyvUK34FYvRRcfZnD7oU1pQPgdJSk2rmoJRsJNhfzzPGBFy7ErLsdpAr8vrELd1uEEeXrqwneuo3HbEYZBKhwyV9QvRzFsHJsKZ9rRtbjpQsjxexwpuqCoG4rtT5HouoReCrVhr74ZKuoLxTxSZCmiP1TzPsMLRXnY9G3kZdHsV7evCiicGdQU6H1P1UUDxrgGDus7uemy6qcMF8o5ENwqMmTkinRKkaVL3pzbe5WFmSUXSmeGue2Uzz5GxqrCnAcRbjcV4cSBTRUoeLZZJL9K4JnuHB9mJLzyy7tATubCNALUAWDfMfCaMW1f7GW4gKu8nYKXrFS51uXU6yjutcpr2Rk9FJ34B5SySkRxWm7raFCqotbUZBE4LRVNKr4DBpdPcStRrAZs6H1nVLaaKyWvrBEfHA5pnBhJMEwe2QNVeSBPHapZgb5Fwj76V2jXBxXZ4Ed9Q6GU6"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin-runes.addresses.WatcherPermit in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Cardano events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNzNQ51TP2C7dZhBWYB7eCYDNpJy3gjXAJbr3fUtKaZLDQTSw4uZG5sgWWpTmbNQHKxjP2Z3zCqxhaJeLc6tHXV5DooHVGpwKA3u4Ex9WJi55brGH2D2Kq4zCxZa152EZZDJcGq7ZdQNps45SdNm75aCxtVuqdoSMxEYyE9TFHrmqnDGfvWHzEHCjkMnvj9K8enW3JYJekbqZBBiKyqzVs9xG6PA7gnTi7vna1X27TpTcgG4TP8YpXSbRssGJ3ubBxiYVZbFkxErk8h3pHXLyKLHPXa8pi2AmbR9FrEfHyzRKVDrbHqt7gTZkBNghXEGv2h6gEEypsNP52C7fCNzoWm9qDZH917e1cm2sDtHpya4f7pLTTK6aT1iBfiCXXqTqKEPZT1GGJxi3VYhMnizQPtxofFnTXGBWLSRCGs6gT9DDojpqiLP3iEznh9hP8p1kmazECHKJAC49f45eusXRp3TXixX33QFyLV5crR4JrEsSm2pH4hbddkkDtBfGi6rNfvNVBbGYYmmJAEaXwX5zpvkBT6KKfa8BPTTtZwuv6ZF1QVcuV5k5tAa7G1Ga12NvCDtJsUvxQfwmtHpDBpGufmcQcM2ytdxENgC1H5e1X8WN3UFLPG2wtqwca7aT3hyruKqeGBkMkjkhxJ93TXBbqTGFav2XJcxJQnedurB1MRKwG"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.WatcherPermit in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Cardano events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCMq8F5shBvB1xmwtrGiZohpcoacfYASrP6jyWdbE1iBqAxgTmjFCF5UBPXzwbkuoDKq3PSTEDeCkCxP3GmrPARd235LFWYKX1L3bBdh4aJviHgbsLLeV2BUcWMgERYHzytnPoDGUfJPoZKamRRsBfwAqxVCYeVYK4VAcEnAzjKBz7aj1we9HYyxJD18WdYZ5s3fRVBKzySjFFkReR2K7aKPxw3EYsnZH77YKihnFfEPw6rgcTcg4JRzysR843XoawRjyjZPDaYTGqjxgxdhtSJF2C6QeRMfVDrZVXAzncQrVus7BMVU2ndvrCY8gMfVV7eWKg4VdaQ1F7ubT3rmNJMacwbfhDGuDeeLB1C7xq5iXGkf63sRtsYR83ywVtedU3fvYHMFRaRWK8rUb9esu1gmPy7NeLckPQ4LvifXUZjLwwZ6tsWkBnDmCzasXZxDZoUs1KzBpEGXfgGYeVqMXjZfCAJCMUJrSJJ7pdV9wTYfCujBdHmnomFdDWhwzX6WD9on9iwqmK1JqBwSAaViind8NC4ARXgegYb3TUvJw2pmvBB11YKuAYoNFevQWfyWgxT9UveZfcNKVA3fXbNNpKXidiYsQguYdfsRnqKKHSn3NqZwR6f9GxaMVwXusB5TYpGMrdmveNuLpWHL9YfioVvrj3kord4YzLF3VXDJpULJtwV"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.WatcherPermit in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Cardano events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNDZQ6fswiJAudDAS1RpFuHS6drM7sK2GoymWMjWdnxwLwTM16JT2P7xZtFx1ccbzYiDzRtw5u8NRyUnGsMRLqo5n2d5RHREBJvRS37FGDhZpCKT5igzUbJdwGoqPwV8xJidjWNFjZ4E2zBfQFjW991n1kr1inv4AfqDfnpD4T7YqcfarbtySqYjrTnE3tShyQAat18UXybV8Gd6HnJqbcAnNqfkMtJFBb2iArMWrwZpo3SBvEGBQZszGjCs3oH97ioRNBpZX41hbqrho8Q889L3XviF6fD5b8A9GzN4aC2joYdbMuhQPM4eLXyUzU8zpQM2dy4qiSUx3ouKnGK3eSbpy8qJZjRofypgPDQtyUdHmJkxmD6Ug1M3LvfjVp1MLDuyX1PjC5hJeVfFewZR31TYid1fLfH1DhcLaQ8Zof48a2JzpyAyMeJFcGe2gnyhr7fMdHyRKscH4rVmUnijgYaRM3kzLcHCiMyp7TPvwdcq3EGMkEMGXbaN6q5XX8DzMLDPb9BejM1JH2AMD2htT7pZb6AhtGZbGNbDVrNXfc8doZ2N59nJ32Ko2B6TyDPTDhkvNFQZfseAp9kGcTjMF5qt6kz7L9qn3NEuQPWxdmjPkhayJJNCmo7kFbYy2LCTRF1NcxPX5DBcg3zXGTtwfg7B9wiJiJGQk6zMQGX48Py4ka"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.WatcherPermit in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Dogecoin events (4.0.1-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNzNQ51TP2C7dZhBWYB7eCYDNpJy3gjXAJbr3fUtKaZLDQTSw4uZG5sgWWpTmbNQHKxjP2Z3zCqxhaJeLc6tHXUm1RF3CP3p7ocAdziYTg2PyDV61j53A4sNF9cY3zs6iMnQ29px2rrMW81UBBvpXvpA7yuyDidBCzbZj5CkZweFm6r8mK5NtgkBG6sJJNE4WmeDmprEX1PmvsEJcmnbYV8C53EWnvtv7GEKQfdTDmbWrKmRGjHSqZ99AyRtahRQ9xif1g4ikHVeaa2fv5nn94y172yhuFTiGsQ1sow6NLDh3mbWJQTQYxgWmcPBXDm7QooA3ogwHfc3UhsZe7mXEtg43DZVABSvJ5w6vzGEtGD7oP6LSdjUY3e1dpr7p1GdNbiaG64mbNzaA43QgTmaXtF7xAH1s9Ky8YBUUMqN4SrkaQNy21gbP1xr1W8tRQXkPz7dkfsknvgtuxNtEJ1MK4TgvF8e7cH45qyHi9Uj3vGRgBc1QjKg6qGq4AoHdUYeXhLZ6U8JwFojZKJVsq1eXbJy7tJ7qMnGCKW85BdBd6Q5JHMLZ7k2ZF3PALDUmg6Kj6vzJNVXtGdTXGEhf8ghVcdLZcCTpFwoboALmgry8RjHhmcMzeyvmLKhM8dSpG2MTj3PaDoDzLwBpFq9MTRPLZY5b2J68KUZfhzgunBJmqWYg4"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. doge.addresses.WatcherPermit in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Dogecoin events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCMq8F5shBvB1xmwtrGiZohpcoacfYASrP6jyWdbE1iBqAxgTmjFCF5UBPXzwbkuoDKq3PSTEDeCkCxP3GmrPARW7TpCk1prQxHLstsPcr1M86QUpVRPsyCGLu7EbjepTfzoB5DFaiiYEbVMypbEPfNY2H26qeDhcV2JNLs6rda8R7GXZWbxFVHQFXf63KNkjonLuDbMN69bBuMiCCRGu8ozXXmGNcWefUnStN6opRqdP7WLtouZqH6Dbk2JnCUqNx9GJLnfLoaaDWpRhcm47zZfZmR2xxQ1mZziXaoJHyYAyHvjuRcy3gMLkg5rgotFBFXxT1eqBVqDmgoBUr3ef6w8arXDYHUDqrU5MkQCiViy13T9MfoVXEcbt6sK96kxBTEEjrWjFwbiBCjv7zVpNq9D4kvaNxTi8gLVxuJEg3XJ4MHGN21CVMDKXxTikzGGBpNWNArA5Cpu5U9V1H593187qVHozcLr27WaRHstnMVQ4K2M1XjRZNdfJXeWpFmqhpHXXwta3jfgHeMtDdzDb7uPajgXnSCumaNW6uxSLt7Yjo33M9v4jC9HEHZprafWhobYiwSeJyhcS1vYqv5iGgBzgUjFJBXt4GnYAK42SeWVmWrNpLNxwCs12aervcT5tTqe94sfdtLgrKTtSET4RoLkfjJzh9cAmKwQAiqGMWPGNkY"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. doge.addresses.WatcherPermit in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Dogecoin events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNDZQ6fswiJAudDAS1RpFuHS6drM7sK2GoymWMjWdnxwLwTM16JT2P7xZtFx1ccbzYiDzRtw5u8NRyUnGsMRLqiSV6T8yCXGFY7dAyhoozdZiV2KtnUkzMhEcANzRryvXMrQJWk1KSCqiZ3GEW6rrjZFne7s1tWwQp17hAf1PqbeL7KAUBYQWwXkC2ZoUaSkGoVRRczgoZBRVxT67np9EutJkZnf9v7Kw5FYTvL4HhVy3Vrv4WEoChGHFR1DRTuzP7RYpoUsDGsrJG4G3UWibzQV6rSr5jq2ut2zWLjwukSbbWjDci16t1TyyA1WUK5fgQLrwbWsS6gRbCZSufsWDhxoKu2QnTF1pyo5o7aCBoPv5M93CzELS2GgZygvJVzRGjEFMTEA4ViZfu5K6WrRbwe65dVejRKudNbpNo3eWjVcZ1AmfhApZUD7EDRjwQWVmXwxpHU1KT7RiYcbz9QRP7rV5dNEsTartwakCSMoDDcpcudoUGQjMAjUUKWWWn2aC6MyKckr1Tutq1sU7uNZDJx4ertRpxBQ1e7qBA7pzot6Rb2mVMnNcP8SoMe4jEA8esru6RSDwR9CcfJkokAsGSVHYt77Rn1g1ytRynHjMKqwtb4oJqTALRJBBnBUMdf9yR6ZR7MkaQjnRueyZqhjyQ4goMPYHA7dTL2MmAPzDGF4sE"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. doge.addresses.WatcherPermit in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Ergo events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNzNQ51TP2C7dZhBWYB7eCYDNpJy3gjXAJbr3fUtKaZLDQTSw4uZG5sgWWpTmbNQHKxjP2Z3zCqxhaJeLc6tHXQzBop9dHSvFaiGkFZj7RjMvrWnHHA79zpgvwYAKmeRRquAcJV2jsGc8Uvdf3gEpueLPUfRLKHwfqVZsyPheMWfgbUpLRP1zCZRrDRmz9DshmMD5VjxGHtvrWZwxGe3KYNZUis8pixkpMfXVggXJvc57Xig3RxZ3fT2AAuhYeGrzjH74dj44FtyCVa3veMXXDpimkL2qGQ7vnd1Uh6dw5z1KGmJUkbwtoBdq5m9Zcg1mrvTqhk2pE1MM1K4Ax7hgANjWmBXn2nx6cyxUyji1nPKzJdWxYCC7PhRdRqC9mfFxnNg8CJPsyFaTj2FxxAe1bDhL6QaQ9ac4tgUXfG5tKMukdzDJ4o3ibvwTxXffiA2V9kpHo2PNXGTVkvLS7TAqe9xNJN9sqqC9DXYJsTvEQsbbF3WUb8bcYuGk4K4ftdBWEiC6kNKFeqvn6D5uyD5Kf3G1diaPqVbxuoQ6qMEPXgRiRQB5ANJHBxB9HxX186JmKVkRbx3qxzar35aaStHzbzDjPvgvBjhkFcUVRg8DnuHpaXPw83z6FQDC9MCJAhGao4kQvgh7HtMufLZtuZjaMNnE8SVwm87yQBEh4NtyqTGvG"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.WatcherPermit in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Ergo events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCMq8F5shBvB1xmwtrGiZohpcoacfYASrP6jyWdbE1iBqAxgTmjFCF5UBPXzwbkuoDKq3PSTEDeCkCxP3GmrPARY4RUX9LvKUShwpSnMoPmxqQEQ54XKy63V1qxp4m5vYA2z7zwvFMcq9Thzr61aXKcRtV24pm2xnuuXUz7cJdghdPipxcvrJSMAhGiMtfZhhHUtCR2Ho4W7tUByNyJanXYPxM9uijstv6D3ryvWT1p1MxGyy1Epx7dSMYQgxq8x1HecAuG65VsykmtdzaDuJFBxiC5QBrfh9CiqT1k6UW798wb7Pa4oGopYXTLEuviFifnUSo6DzrTfaDQkdxPENqXDTF63noiPmRsPYB5wxbDXf2DBSB9359MdXbZLFymcPd8ofdZz7k6xQ9w53EfCg8HMkLf8mgR7e6XnhnB4jQ5q4DYbSw4yfg7fmDwDne5RwcUz8urhLFSba9qt4XJvT4oBuMfk1LRaRVyk4K9xecqSGXEMW6p3mQw2YDpZbGo5hLtpTvTPmrxqYkVpbNfgb6kkV1eKyHWo89jCQnG5zzjrENgmDhTYXUnD6P6stzuaJKXhQBWKGnu6pHZhsZ9WgRAQJP7AcRxJ6Qj77iiE4EqnAiVFaUXKJsd5cr1e8euXvBaaDRXcGezbw9psZ3NthzpWjtJTgyS8PLxKHFdTZyKLkKc"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.WatcherPermit in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Ergo events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNDZQ6fswiJAudDAS1RpFuHS6drM7sK2GoymWMjWdnxwLwTM16JT2P7xZtFx1ccbzYiDzRtw5u8NRyUnGsMRLqjwaZerQNQ1HDxXmByQRLbgYQv8pZdAvrg1QkX5goAQA8MiurpWdiv1D8qE2gG8DkpF7ZC1qQ1wbkvA3hCY7dz8F8Fs7EUwvhEsUbnL8xCcun6mMv6GAWiS7W8j3c1cLGbbDb1GwErStE4PyKJinadTWQkRudD8bGecVRwTnAkGPPQwq3Anf3nNKgLpA2h1rTyYo68fQML3QQ6rYh9uFeNNW7fFaE8CypTjhNfFpBUMT9WszbZ8AoSRAXzAW3iqDbG6ezHB1NY8Lob1atgfsX3QyX9YFPvEcuRDRhbQnzdUbgfCM6TxxbF5ibQPAcjKFjMCdppxnCSvKeRhGFM2YDBxdQfHWhz861RS2MTKYyv6T8Asmpjjx47tE7ybgLe8gmtwYD7J7p8w1Vv3fjsggo3EagREpwWm98YBKh4464Mmy2xdBSAEQSTmkxVANcaQXwdufW5TqF3gVW4A3fykNgwmzRTH8opTBafnGKtuhMtB1gr6iDHAfwFqWx4UY4GGs1QVo48sEDYKA2CCQJaWn4KdyXodGUcybR3QWL1Fzp6ubYBHgreCmCuvbtXLNBSFD6yhGgK2J7RrdTUrzr1ruyZgFt"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.WatcherPermit in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Ethereum events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNzNQ51TP2C7dZhBWYB7eCYDNpJy3gjXAJbr3fUtKaZLDQTSw4uZG5sgWWpTmbNQHKxjP2Z3zCqxhaJeLc6tHXSpnSmYJR3bAw2vvitme7jkw2VJ4bwc2ghf2WvSgDR5sWGaKqkuqQNHuZC2UnePfhsr5jpm93DHWW7rFYVNkBqriVLHx3SqS1yHgmQaKHv7FozR99dtsBKTRgrX1ACGxDWcp3jJdpcZtZiJfeZ2XjoaV7YPCerCj3v5m1YDBysVKTnZFU81PcjMfBPLTqcv3K3jEPe8J44kMu3kL9sast3tL5HTmiomPdtG8QhuwmyMrNCr13SBdMeEcWXUFbWCP5FkiSApPSHC6JKeSEBgkMjXrFe3KAAaXJNMnqgJH4taBkX5mKDx3TJwwfdDqr3HRTMvE1HNPvp9dfs3N5xuNB7YooBKvUD7FqLpa4Shrstunptt8xMNcwDNZHXvToP2JKkxvB2GdYDQExa2P417fick9moMdozmj3m4T8SKSwmgKuxtn5aZFuS45ZPzRG8z8ze24mhSmZ7GP5kZRSgPfPubLnc1Xx1NztTJU74HMAk9Cd8cuMnyE7qQ4Y9C44b5iWWo3fmetGYLTq6DMsDrqaNbXP7jYaC7qEYmoUnNSFQAsG8TC5SN39gdEXBM9N5pKBySb9uJ1ZNwSxhH5aUod3nCJW"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ethereum.addresses.WatcherPermit in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Ethereum events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCMq8F5shBvB1xmwtrGiZohpcoacfYASrP6jyWdbE1iBqAxgTmjFCF5UBPXzwbkuoDKq3PSTEDeCkCxP3GmrPARbrgCnYK7Qw38BF1M5BRPERXTSjC8rrZfgQ5yXtVYNU7jK9PEF94G3Ti6NaRjm9gEorJqyz96gNETQQMFYWwHCJxfvwkZRxNo3UaWKHNmzXBRaAYrT68pQdyEXSvkFMQ2Nz1r39UiRsnPRGcctq8vUnpz6WMq3UyrLUgg764qqzGFzT396dE6YpK4KAWyPnTCffz6dp9ByBGWxSEJpDiKgJbvAjs4akjHwAB3fmseLNJfh1247edBcqS8WYD3BkzZ8HM2PsGSpZYgH5buPT3w3qFv9CYeNgKvYHC2pWPtgGVAMKDvn2GoRuj8E2HNQDRCaSBLLbfFTRmpCefba8LoQTvMJbiM9UEL2ijUQzWkXJG2qgKVf2S3s7S1fQDz26SBcJnKsnBMgJNEZPsDgLmrKW2vx525a8yFVG59MitvacC58YWWera2ie569zeWHVG5gy59FEuU28i5wz8BBAVKuAQEfZ8N97RTaE2wXpXJ7mWtMfsqfthh8AvgyiCs7Lhf9sqLnLrPb3hvQc8JQ94vxmBF68vaawgAhRN7JXw3Nsko5XZZMgWRN3R1zn3QuBVQUKBsMJ6s2W59u2SWaRKfSGuY"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ethereum.addresses.WatcherPermit in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Ethereum events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNDZQ6fswiJAudDAS1RpFuHS6drM7sK2GoymWMjWdnxwLwTM16JT2P7xZtFx1ccbzYiDzRtw5u8NRyUnGsMRLqnknUz6yLaLNaMXcT2y3v593tm3aEGpjTfWxAU5G8sMUprwosRjnB4MDSUihx3NQogUjwQv4H3mRkx4D5KcUTXQsdzBeKegy8P2LmmGeXf8td1N7tjiVAm5HHq19YACpxJ9FLpNqwAARrKgHWbCs5Ee3RSmsmy6oiHbp94QGr1kvEt5AshZAYC32kShPiWC5ZSNjDAh5fsJuWpE44gfmAzh2GTe8EGACjqEMftAqgskthE92gwVK1zfJg2S94PgbKucjxVSFZnomuVXLR5jFAMwpTnBu38FhUpChq7o4jmaAZXGis9F4mNtDUyQpx2aP458EhEApeC6iyJvDLRpFfwVsXysN4CSRpMHFEYNiijZSGj7qpY7Ys1Ub2vGar7vdSJAS2cKqYk7gDcJhj3nM96YiVYopRayPmaM5dKPXJTCqCvCrUYLevQgEAT48xN1fBUkCLnPg6eXZsEAD5zoCsf3Lrc1WUWiBwkEnTe2D9RGdVjd3NPgBkGkcBbifPWq8wATXhF6n161fxqniyu6mbUy7Mh8MJphN6ak8XRTCAnozA2ydCNQu3vZk91LCciQV3VCMBzKFaMQZ9cQk4rRczsnRW"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ethereum.addresses.WatcherPermit in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Firo events (7.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCMq8F5shBvB1xmwtrGiZohpcoacfYASrP6jyWdbE1iBqAxgTmjFCF5UBPXzwbkuoDKq3PSTEDeCkCxP3GmrPARb344x8UjfUXM7k5XkEJJ5jGzMTsCCybywCAAH4E6kVjz2gNKCg3W38JqKT5QWaWKDo8Wm7P3BHQpkhxPMN9Hqa2UAuDC7vQiAERzww8dTiJk3cpe1zrVAzCvyaDAWkzXSbvA4uyrfnGmq7zGqoxw8r3dAMrLM7hiwvz4B5payLjiPyM9PjdtksK9ShMLfmJjaSaUXfexNCPTjFhY3MyL3v6a25FTf9oabewNcF8KdGB1pxdkjQE2wdE3YAHFz7A8U2JVtKhkUs6VA57FyNiHGSMWVoZDj4URqrmhiijPECbbL7xjGWduwbXwh6B8z91mcYELGNfGX5BDpmfUxQy4Z98shc2C96PPL5Q1PRWL9szgEKvn35Vi7Q9WYGSifotJpFLfJ9R4eorb2wZ36Jg6Wu7jHwmn8TZmTxjEYZjGioSLNCkgQQurgBVZmvfZ5d3yZx9PWvbzAEqxhgqxxd9gZAMdNexGpBrEXA2xrFGGne39SUaPVqjp4XP4ySDfUk7QbBoQd3gWg5vsFEH1Z37TWNzGpmGiqpXDBy18CRkhLZ2pLF9ChWiKaYx9qLVze8NtQV9ednHfmQFmwcGr1JADhzAw"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. firo.addresses.WatcherPermit in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Firo events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNDZQ6fswiJAudDAS1RpFuHS6drM7sK2GoymWMjWdnxwLwTM16JT2P7xZtFx1ccbzYiDzRtw5u8NRyUnGsMRLqmhuBpG3hMA1W8gSyi9eM1yaevZ3dv5YVvU4FXuUPpyncXXuZjjfRDpL45PqK8TPoy5VKGU2qXBHWJYAXDVVRcAgLTTGQC6FwQ3A9xqD8iotVd92WzxZBxGWd7Tytcqc2oQNmJCoKDhGxdHQPdnEaX5ciL128DwQ2LXiSFPFZuEw7TP6WPsEkq3YMfJMVRoAQgXzSXapoQrXRNWqtWhHjeVu16giYSaBxRfbxjH2UE8jcC9cknAGkEm5qiMcPH45mDxJE9k1EF8kR1Mhs3XEZiUcgXq7y9oRdv9gq3NR6jhLqWw7pqeYxtdzmXYcqVJXxgdebfiPBQC4KbxzsmwYSCy9dKeUHqgAtUJTgwmR5U75wDcDim5HDaJPgbSrYvvbAdAENcfNgs7Gya654FRtRh8nnbSdr3tzxgFPYSD4yCtQpT4mcib5AAzLr1xMNSfvbVWgGUuYxFDKC28HEAv6SM1W5r4nNKT1uSyoGjTt5vxaGdmSTgg1NMbc7K47cEkNj2ZPcFoGFh2n4bxTbvRn5Cg2YuyfLgtVtF9m1cBfWswde5wyVPj938DDX5oyhG2DjMiaiY4Z46R1iz7Pt75Y9hPXN"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. firo.addresses.WatcherPermit in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Watcher Permit, Handshake events (7.1.1-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2Eit2LFRqu2Mo33z3pYTJRHNCNDZQ6fswiJAudDAS1RpFuHS6drM7sK2GoymWMjWdnxwLwTM16JT2P7xZtFx1ccbzYiDzRtw5u8NRyUnGsMRLqmDXhxbuuosvUKM4nbh69sW3HBfAta88PoHQjZyDz7ZpciD3V7p5cyGFSdsJezHdsh28iZUbJRoGyi5EnsdcuHTZGrsA1VGjAMnGLumuaUZsxW5A8ScvxSF1VNx37ugcn71LDo5iAN29qQpqSgYrrQsZaZxb4BYxthAur4Sk3VWopUiz8Lxu9CjgmHWDUpAv8X9xTxEJgXnvJCfuL3uVUVXcsCicg3Fstfhhg2gjpQ5t5ySFsg9G5jkk5yDzsKTq97Pe9SWStKpj2pog9gFaZEFH2TuoNnDa7mogGZnZRNefXEjnZ2XdMprZY1LJDoh1Qx1kaP7eqN1a7ykxnwhcCVZ4Xv2CkbBWzpY3u868xFjkYWnZku5yMfysqg7T3uca5Kku854hGv7NobtM4PLd5TxTBuAMDaKgfvSi1DPd49mwcBUYLbgMYNQg9o6iksm53Pf2yzPfnY2FDkcMfW7X6tfqmDX7HsnwjJLJhgRJFiiwic7GexxEZjcTD9YHunpbok3Xk8kRossd8jDjbs7asyCK8fti6GnywZzDbSUahV48eQjBzrQYWWRQK4TqG9VEFBxQq6is5Dy2VTfhnFh1j9SYD"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. handshake.addresses.WatcherPermit in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Commitment, BNB events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZbsguzjchhH2cAoaEeWAJzbWACMR34HzvhvihkXDqwFTgfqsjRXBzkcr1k78ka6XyFmcm8FVmR7vQrVQjawPYaYcMwxSyqzQ8Hmn9tXactttn2RZDbyhoUPUFpKz9mfZjddJe7WJARYDoWnx4oarZptxTxxhLPCWTciNNhLTiwn53iHVTFWd5SgS13RnqEx8oRgw5MNrii4y74yb4q9pqwN1FqdQK4MavyGsoSvcKayZUnZuS7jhWPVjjGtMYMtuAwGWHzdW7frkeQntvfX9oGdJajzLQdSj8fXqZQCT8qf5YQ5bNaKJZ3RciWU8AthnkkFYsn2csh3MeEsidE3nw8qguLhZMusLDALWy4sKftuRyp8EqstAiif4y7kw7UhwdqTTgctCwkFYz62mrpLwgNqDmXWMbrd8dqcPtjQtzoWwo9ntuKKSXc1sbUCNzVYPiRwb4gHic37ATuiiQtngZ1eR8tuRLCQuD5u1a8LXMDQThQCiTjFKVrghvazryiYkqW5EDqoqXWBAmSWwnxj5qXgkSfVjn2y1kUgYiJb6cQJAytWiPiaBxQEtBaBw9tomHMCYodgiyrEnT2x4vTuD9TGNcqs6BRfDzC6ERTYjcd3yxPqXWYCpZ6omWcznuH6KQfggPFid159XXekWwf3LZyTEAZPZexbJpBbRzdWSFs8vZU8xTLaCNDLXi3pBuiR3W8Acyz23XR3BvvBgZQ1GJnMF8xMfwcyqYikY9BX3AcQ2B91KXYntnFcY9XWvej22C89HidvQVPnCQHZg9XM5o3F3VioNEL8Dke7UoC12g3VDNHLCkydhygQgc8EcRa8PRxSgRK5dtN7suo7h7kNdyXHg1TbXwBhUnW3ChwHMHEYH17sZntPQVt92pk8Pi2r7Y3dVnG6WCVBXh6QPysLoLiKU5qnCRNdCECC4QDyawGELCq7iRjnUEgGX9SWG2bpkoFbtwG73nAYbMTPTKev9ghbUL1qZrNR8XZy8C6befCJVN4hUREd1caz1HwomwmkP6hcgAwXq8RYZy5UsB53e4xR9fj7H4Q1WRDKEmZyL6HFqratcSvKhTKvChK1cvEDBz8fSmqST5YsZi763cM2J8P7xrx4WEC5P69uPiuex3dH8KJBhmAhskzXPxer6HM4sJPzBpu1Mtxfpe9pzrKNpxVXJDdkMrGbBHANtXGwSD7iwiyaFfctzWegVxopBK3A8eathKq8wj6UeAqj5oBTePt8QVPDxXAbZFXaxiPTMQaEcBHAftjSv2h9uLtTsXVL98BmjhC2LP2a9K"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.Commitment in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Commitment, BNB events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZiYUouRCZEgXhG6vvfx1gSNLaTjj3LZnnwLAhY4HJQc4hQjnpXV7JFMyH4vnPrsSHf9pDFJSukJj8cW92FLktbGXGChH9SBYkP4wtCwPvHiWG9mpEHfvc6Ff6P1dFfbGZts34cZc6szKsLjAquesvcjqedk36G6KsBbGqRe9wnu4Z7cFUnXpP9vuD61Ax8sREtKgVtF1FSn9u7tDf6CG6SLU66mPm8P4nhpwNTAReisXLtPHss8QoafKvcYKzqXjAtmUVDWBnmyDtoSYhkPDPZh5J3xSdZHz6hSkmUph1JkXQMXX9NqsEY57EQUgUJiNQ8AyHSMA6Z6mrpgk1fjDVctkTRNfygstN2GoPSAatLy2ZbfAMymjFU8SyxFzGUmgLdJHH3QR2Z2xuv71DuaWy8SbnRtuybsftQx6CuHnAfRxKuHmWEhzYosdDL33DW1jqrLzdL6EXN3LTdY6UvfLdmjv56aXFVokivGzXej7D3CVt5tdNVxyor4mqenMwzHiJxVxzVEe67wvBu5SfsLWKL8bCpBw9vR4wo2XoWteywrrkd64iPpVZjB98idgpoxwvLLfu8FXHgg53k2J4dB8h83TNpvSCARugDWqAw4ewdLoHiydicBjqEFCk8ehaVeGyHPVtrmnp7rsiJNKzjYo58btdKJAQhwSvgH9qLPSREdRuZ4SRvBqDeJRzsK3Xwt1Jh9QHcCuvBi67dNQ8UoEVFVqcPmt5PT87tGwMS8Yqz2wGxuZzsquRUnovtsyHZSCe3w3jCfcMkimvEgWGwLTSUMMaan4bxX7FgwRt55L2QRp7L8FYqi8dTUYnLBvogPb9CUJumC7hFiS9UZQGRTtyoA7y9Xuby9TeuwoewW6JRg4aMkM2sM26QPhQBU1TKrrSRQn5LcFsrLqPG18AgzEEYNHxFV8XtUbCiv4DKjqYq2QjXZJuvEW6kNYKXiPPNGYHhp9TN9detjyBiff5FE1nJJn4yEVzQpXkPNgdQZjZL6H8Ubb61RdC3zwcpZ3qaUYxVCCk7tH6Qb6KG6wBxEMGRhbsd8aehrXTwLsSm9ktcHCNFfq51aR4Heiqw3nBF6v44aKy2MGNUvDRoiemm8Qwp3msUGtWCf7xJiHKnoXJEi7KqM2TUmXL5JyyqCk4yte4VrhmYXQnVy6kpB7h3ukUfe244JW4SK4zsXKadWGvjmpCo2mGqatX2hWTX1Rt4xiDPojHbeEEZCtuVxiEfHBKwf3iZgB6C7TsSk4J5XAK2vEY3rwcsx2uBm5AdZx5pMkPJQEo1cuMug5d"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.Commitment in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Commitment, BNB events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZbCvVTmrp1LbqdK6dWVugcFqNQ1d56Ux7T8s8uyYEEYawSPmonBmyTEaKvitPGarppB7eRRJFsHmTWdGkeE4ZZy3TQnR8847T9ZhKWe2XCxo4SgojYUtgZXNasp9b1ZYq611fM5dZu2Uf18DX5m5L5sZuJzUSMij7Q3nqZ2urNjhrjVkpowGRJeti7iwdfhhuc79jHQFKCRgyx6P4SLAgL7Q1jSZs7B31myuo5BHCWvNA4aKuUFQSqkSiaamb4CdEk2P4RKcLj6b31GN6V6j5YR16oPsH6guDVXaJApnzzGxQ79bcbp6J2xsxZTtGNKwqR67TcPFSCwYZogWtgkcrzA7sjCu1vyakWruVZyfc3ouvfFWfAWN5fmTbrTBuEqBJpcz93RUvuPUX4KpTUEmk1oZWavXrNj6sv43MwmZzAw2MgaXWc1aY3HnmaUkMCgyLMm9KGZKAGTb4DU3Lva3aTZ737Qtwq2V3DEUmkvdv1ngRLMGVL62AYAEPdXh86QDQZMeBmo5rQG4W2TB1ftah2wH1JoXJSz4LnB1idonUF2foy9LA3HKTWfme6Q8zG3N7mXkZ2oZH4X13WaEKsyJ2wsfbAba3hPpAmQjBGQuEb3uAaah17uPsDjPPDRYk5wFmMe9zvdCZBvZNiPE5eaeTTp6W18ZLCbYA9UZ7J7e4w5KsKcaugbiH1CGRXAp5XquqTskktFrQshatmFmGZqCrBwpDBs285intbkSioPFxjytaYLxqj9awk68YCr5mhBUe1H9FdkwnobgE8YsatPmVQ843skDBmhocCRshXHdKQozMJa1PFz43UcyGsxdL7x6LUuF8JrCGCiLyrN12ovBg2Dj2gsBXpVa9RuvJmEqtR52CztfU26Dwe2MVdf2qw34joACcr8QWdUKwcs5bz7bG8yYi9xFSRzTVWFbaTRZYjR7CUnaM2J2WY5Kbz13VucAi25YrvSeWa4QzinDwEm1dGzxh51CtJPT9hcuaHpDcdmXkzEM9ssE31FoyXs55yzJAN26TdMLXny4a75cdrFHniCb1va9VsuMByLZapEQQUWR5H2riiEpmaHmMam38FrBDcNK7TmeVkhCQevoEKGQVb4L74MkQgzTpqzqLg19jLLLwSqkKUDDsfRg7Kac7rvYaJJJdkfvkPGKkj2CkzMWJ5iyPpF1iPCV648oNyC77dpeqzmtwFAY2vDEN3irycvRSMywKdDw9mNC5tMHpKagVXXdq8jGXvhdbqvNaPgYqoKKXjdx4TTzeyrf2owhEsKRARyezUaxk2Pxd"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.Commitment in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Bitcoin events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZv3Pkwc4N7CfrYyJzh7njsGg3RDtZT2ThnJX61ENJSaTcEBp1SB6Nh916sp3D8v3PLtNnuq1m2uL58gxiAkPkwstEjxFjmVJfGZc4oXzh6Gj4Xt2Q8fQdD9ZBRKBxYkXpCGpxaaqtJoPBEz21seQnfDdY7VEFuTFmNCnMpBY94Q2tjgwnorFs2SxVxcdpoC8LRVW1Axozb2Te439cEFVVih77kHZ1ryM1tZJTWedT3XVQjfFhBgjxEaQUMtYdVcZt9sezRrHfndoYuwpiNkP2J55iMZFLGj1rajNaYrUmbtGWJjhGf7ngHss6qZqYgpeoibH4MTaeydSoW7XcJDN7oxN6W8pL48mQ7hz7ups4fuzGMrZRG47wVSKFH2MCyHcupByfQvgU2DwVnC2moqMiFWeeTJwx8Kd8MwduDV8nnwUwweaU5YrwBoLWSbZAAWv6aH8J8oa4jeAMCdJ5S2Ano7MMAqbW4LFDX5iyKt8f4KY63nU6jrG4qi6tWmoPPQEm9zPqvAsrQ7Kk12x3zzLrjVuE142UyF6NR9jbTobykZjRyxpBNuZii2DRgjdwvsC5jVkrvvNKXMnLE9Kmq1DoZo7ZDHBmg6vUzanxGcuR8tD7vJa4hLQbdaqgJJxFQPznuXRa6cxSXhHAkJ5T4sYBU3RFda7diATHQkZkwgn48TG7nigHZUVATMfEHRmsV9j5bh7wKxYd3JLm294iqL8woWPNKVXmE8vWF2XiVDoWise7DZSfZpWEuPZRKtWW7fmYatdyM4fmxTjSmUdJKLSqjrRp1dShRdTt8gAwJ94CwbazmJzJQrEwoDS6G2SZ65e66fHUGrc55pF2z2NyETrvSkTMbeZTGJ29jXG9oj7LKeGHQkTBXkDrr67ChiwH9eX7zwobMhbpfoUrudP4b4Br3aACwwpwVWe9ZXTn7KUuqtZRKUM3JE1bCB2MQHiLtEDQyUjgJ9Yh7RXCxo1QSbUSdpShrtSFGTPGcZPv4TNfkVLvbCRQrwY22vk1xahp9hpL8WDAmQ9DxBoCjvnL6DZWbCoQ8UNQEDo5kYWW1bjPZqwAFvBephAq7QD7CG9FiYF1FHxYptSgtzKqex782u9NJuHw6RryJYTn9wGqkBfTfEG88wHHWThJtB88Gf2z8CaXazoNkQWpbAKtGyQeujvVT9rj3SkiaD24CcEtDnsLsX1KLa5AMk6EbDi2zpxmMnGwxkQfspLU2LZgYT6Ffdc8UbzdT95nJ6HyP7Ub9f1XSYFkZ2VeY32mgPohBkKuboiSpVBPw3jikqu3"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin.addresses.Commitment in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Bitcoin events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZY8vhgyunfEYkiXrHZxfFzBo1V4ksyK54J2H1bJRVGZePdwYQ3U2KrcQttA6b22rp2CfL9fFng8wVAScS8UuhZh7GiV8CAGtKWV374m2T2Qw9nYp9hSuZaCNpZ9bjKndap3VCq7rvxaeikAYrMRsshMDHhKSXtnuhHKCHSYhaPhyDNpnzGu2CFTEN2wGW3QPqMygdVjZLycuBdWqn6xAD8RnjGMNZ9UJfT5wLE1KmLmj4dojXougkMr5haU7p4VjWrezvsse17Hnwcepm5AyQqQRKKikWYweEtnUtLRPbdVVJGE2DBHf3sRLc9uHCttoD1Ank6jKj9RBbJRYfLrZNU4BpJRprGZu5JbAC7KcXmB9GCdQpyNA5pUjLLkDNjT8B4DBsCgDuufrTBT9jJE12PzDBsTy8TpZMp6BCssnGUJffvGBqqhv23dvM1nCPzGn5DeYtKNS2RwmYwQm8akDiPZUurg1kdFrc9A36UY11DzBrS8mho9HeNTxtJgpUs2BekCNJP9oFLSwapkB3XNeSuQsmkFz2C36wjTSoaNvMvcaSUQdH78w2FjUJEbWNY18CQG7sWXnyFkFwmFJuMyjYXzhKn4aFLHxjoc2gRrFaGxKNEHzMXHtUtAMpGmVbAVMXb8yo6zLSwfYLdjpMx5rTTeuVQNYVagfkFsa9HEWKMZKog4zLDjeMCisj1nMi74VSv3pJLk5mwEF3B6rQBPpWSmkaKJE9fbS33sPKH7KBd5nFXi7wuaWVnxmBmiTavLT9KfaB51R5MRunuHhAwYrmmWYdpKk1qzw7krK9ZedBniQrzPQ5WQcs42br6BLAoQfuvw5ZWjt2jqar3kwsYaJn6t8L1XsQx9XEVgz67hu5HMgcnYX4m39wdMc5TfJCrW3dSBMabok4GBK3EY78gYzuUYFEa1U9SKGi8iGQniQ7suK36VD44uw4MsCtEGKWWTMMDkFYveThjM5W3oA9yk2HZCRNUwuzxN6CPqdnXW6Absa5aP15zXiFUoMiL6z6sLFdA1aEw6Z6UdiBxGrsa4iX3HQi7oyZzfzQapPgvjyHES6tbbzev7W7h6sSHdQRWF2a3Rx3EkPVRRWdy6ukf6a7smdmRA6HU9g4otcNNRQuypT4C2hbQq7V85No7AH93QVGkU3iUEqEmDLNoZe4yoLi8ZTKmQ5vxL8wWkdm1r9suwPmiHi4Lb91zZ7eyxwzwk7P72HGh3ivpLqYGET5pwsTJoT98Zetz5ahnpGNu3HH7SeWVPUQnGyEHrm9YUejqSDPxsST6Uash8R6"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin.addresses.Commitment in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Bitcoin events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZsA5uMHtm2z5v9B9gmTeAM78aUGNsTHDTQWHjrpiA5uEAefUFYt6L7gtcPaFGCYtBTffzaeVDD9Xd99SzFyiiSpCdSKPts9YvszbmhhoFNxRxf85ScaPUHx43VsNXeYzSRyKwdxEevpfwL8j2TC4vpWCSu1T2fNjZ5jkPLqwDTF2WvxKFH6Gr8vHsxpwjD9ndpSWJBz5CcoTFM2CPVfs7WqLWvJZCosSpQmFPU4rNVPjqDyGMSkoQ8Rsuyeca7nvbQCyrySzxjngvqwq2SdwrDEM9S2cwEqzE6CgCtsdBZaZzqTeLHMe4zUbxgFVwEqJYCreHowBobdrxhrS786suPfRg1HrUeEWmrV1kjqFCYAFrdohrXA9jK5ZNt9PMAVuTKDqt3AuRBJNX85fpc9Ab7wr4JKKBh4A3RfmpZFmN13UWr5yiSWd1aGkgBxQPMW3Y2M5AJvWYDHAtUF8rb2YosFJfqopXr2Tf2cWUcQuZniyYt6h8PSAcm8KtwJX61seBFiA4qfBo2qqmmDToFHkNS3HTNEgaAmqYZS1Jzeqf8V7ZtMG6uoGyPDtLiGugL8qLvgrRVvNf1uC3jacH5kkKUxXfAGv2zYwBxhELCJFg3hafHi8677FWkPbjh2Fu12RBWyBpurbSDZLRgpPwuwnEaQs8dBRtagvbusp1RG8mCXvVF9kuT95nrhyqLkN1NLrjiKiS826UBcZCHCSKTWPQnbq317DMBZyvw1Hvc44NzMWWuJ8okWuATvVjv1Pxhba3fzy33PEgETpZTfgxJ9xvFtc5UKcMid1C6pYw1ez8jAA8D5CVcvJrXNGRsva5T1oLno54uxUorT7Zjtfu2VVgR4uK4WNPXPA1TGJhyBqxpAz4XmhmZYRentM4ydZwSY33giRKtDsSg5QueEydG9c5fbHrpcvRYLpS2VY3VXHho9NaXiQexKf4hPWU7Z1vZexN888hvr6oAdjtYGVsccjvpp9p6JgVjVCmkiqAUWGEfREJ2FbZ4UymeDed57rEinLN21ThLx5SzcZ5itvULPdN47dcWB2JriRJgAjNRoye3WHVmffC957GYXtHcMQdP6gULKAVzeV74uoLhmzBRVU4ti6AVY71zyPYNy4D6t8J9AE1cKfQ2KrubACbEYGFnWzEwH1FoJjxqFmwT34kkAYrG1ZLAU7qpP6xaVGRYoS82Vrwz3CCZDA5cmojtSLXrQ1n2LQjFTvUfHS2Xf8z6oKMfCJCjG7n36b9tAkHFgxi7ZPaxdbGBT4NDsfQJimxHT2eoUbBQ25nrRqF"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin.addresses.Commitment in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Bitcoin Runes events (4.1.1-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYa3MGmvuiJzuorZUgPiGu8jCmNhFr4JNAx5RMutUi9cbyjV9pwUZtYpgjhGD19nVtSbpgDajYgrXqPU4qeoYgt5bFTfSX9an5wNcAn3Arki4TxyNMQwWaZp7h8PzvBhVcGdhpvN7J3sk3fD56wEaLEzFt1RXc3JjzuRWzSZP56nKA1zJqXg2kn6VZu8DN6GdrxVVarR3YyBKj61UcPRb58RvEfRfzt6dQQ1bw6SHRBzXwgW8e5gp36NuVz1NXefQPzjqqKmch37AJdEhrJmG5jVFdzq8SeLBtdNEEfdYFVUF1cPigWZtuJFe8oJx94zbG2zbFHBvbJc3xk1tAwgJUSpKYVGjj9LRVfveMdPanqfirBvrkVq4Pe7XV14mVjv6ZrfBNmLkwnhNeqJdubgcbQkhHd1wgSywzj5DeqoUVnPemYycEgk2saN8whEsJwpvNbDouRDcaQQWgoGuA1ToCiX6nHvMxS822vfiosr2n7k6xdKQa2e1NcdqFpfaCLkBrBn11wApohNWsMgrtSibuRdMdop7BgCB4g9qy7TWpf1KcURk7bSLjh1wx4aJRhsb8hBXVm7wVHFLqq22qZgctkzgAaKj5zoxBpnZXuY8ndJCfxnWqXJbpjJLRagPfFe7Ctdq1K7JMzuUDeWrE9FWmQn59RCwrRgHseDQoJcLE6gb2wPqaZAtmscCDwXJhGLsBLhH2oN22jXNrYgXnnc3C62oXYVvfw7HN8ct4Uwn9ZoB2UpJDEtusC3a1oDA6xpb836nj7fCdE2CmE5bwkKvEwRbmQJMMKVLH5q8THD4D2t6j1vJ91JMpUS5uqfXTg3wUKPkEEypqeBGFgwaEqeTFmi6nrjJ5UPzmNdLkRrWFC34R3w8zLCcoRUrgCFJhumdUMzo4XgdrsbHJitY5fGEinxAGYcS5oa88GKPUGK3kmGV1U2mEEaFdMhSE54aSk2ukkHmJN7eUANEmSdYBkgELwVhgyhHAvRDr57H1SBsx9TPLmNo1RU2ZQ294s5MyhoMeT4nS4wik4P5H1fs7isQvNzWCa4fvquXcZSQGuaaHTqrG5N98XicbpZ9VmYsQvz2JHvuAXkJ3zp5Q4b8fH8M9WkKf7tiHubXeHdmEvBbnx97Rh59zbBE8e3Zc7hkHvoGNK24AFxRGEvZoSUyRLgNAHtNtK97xoaxKBxqSubxmkdfbenpXAWYQc31Vs5qH787132FGwu5rynTgVRn92m1trNcDNW4Zxw8i7NZuMsUV8ssVjtABXgLeRbAnQSuPPYFtgTpjBSQr7GyTE"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin-runes.addresses.Commitment in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Bitcoin Runes events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYa1GrwyvAsY8KFpkEgbbojcVzpZsds2FTfZRkugftZVbZoodKPAnbcTx2WwvfcEcDFNYdDsnVaZ11ESXE7dW1yvUMy49Rn9oQz8kD31aQgztV1RVMUoyH4JfUjYe7HHu6ejrWZo9kSfgKY5a1hoVh1KYvdtZFkSmY7cFtQfouVo2VGVoJNzwtJS78NJfRYzQBXSx5D6t9orUBpv1YyrWVZqcMs3eRjaKqCtpBt1ZzSKeKnWxnqsFmyTrDJcC3swpRmvDL1ST3JkmJyt7KuTxCtGQnEz85adDRbak88bAzTzjLTBM4icgHhSpibAPazuNukef2ivRBJxU3FV6fvWKD9ENT58FkxkkYgfxgDyASCpiumutYcVn4nePd11etvTG5UqNXqHTDxeZ8kRWxaM5EqUmmaRCwquV9SuD8e6Xj9VHtMUtanCzYumBLyoP6wuvMXbe9pyVxBwnNRJEesXViuc7cSjdjWesB2Hi6QzMznduT6ofjJxW8tzVXi2vYAmp1LXoQUHZct3uBbLb5bHroLEJn6KM7G1EYVmhYeSGh4yAqsT1dmarvRog64iwGt4KmncK3VT37AgGPJqsu6g2hk8Gbp8jXHYfRmKS6ek6GXeEXUgtExbMrcyStUqVw9gXNuSh5o7Mw8sinLtQ7vMMhoGFVBFdoLh69u52E7xbvh338ZDwdCv8faxyMSa6hYBGD3pii1Pu5cj8We2Pc3oH8D8UJV8WtXe4jvDvi6D9wGsTLNhU8CsN7zX9thPqTJviASKamHXaULtbwu8MJVUdhxxNPjKUN46FgLbHhN5bZZjL7GDfbKEcA82JF8Y1icnuFfDNzjyx9uwGTLeutZw8yUNChw55qdSSTaeVQfo6MVFkLPUCVVBo5bYdsjQc7DVbWHh8WzsaToF7v41E5szY1NeY531JwqbGfTf1KiNHnPujtyijnhRYGSUegwUZbBEyC1Q2cG4Pfk5UaKU9NjgJtc9TirdNd8tmVdeAmJMufBPTv3Q1VkcTdPyuUJEvkKfwSRLN44q4cPUW4Qg2JAxnvfZCusfCLKPBjogkpqpbZfSzWwPiRWXcgP6HeR48X5axBf2mGWmL7XiCW4VEuGfDPGW2cyWxUB1L3KUkBaEcqbAAuAuhj1wXiGyQwqEMwsQ9EYPz1scMQHcYWufVVGtjgSRQ2Vg4YgsB6yTENRR1Lb8jGZoEtmLximpjZdYWnvZgpqhWoJZprXKgzyEdfMB8iLxkjyWj3h6FQ1qsL1y1wEqY15yH4Y7DuDhqAHjaJiPh2ZTMfNFs6Ms5cY"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin-runes.addresses.Commitment in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Bitcoin Runes events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZmZAxm4ZekGh9fqAn52xn1Jy8XGMVLoi7DBGHF2b37tuKT9rBoyJQd7gFA8ZdAhLr8Dqqp1sXscevxazQH3wK3heR7WAKVjw9ijjGVyq7jasZJn4zuUapdAeaphNUbksHW5KBPUNFwdSXBbLKEAau9rK53pcH9cyTuF5Bf4T8UbxfXUAiKhFz4bcXC6cQN4Sx2QEeBnaGjzwVTcne4KjNczdQcrCDLVr3jYpg4N77Ko3pCzTEAPp73pzumM6qpzZsLPcBs3mXTaMFBjDXXGXVfB6GCpfuJMfNvdzKQ6u6hGM6whStxi3eFDrsTgVmMrDoG3t9pVE5YXVDMLdzqzxCQ3iEqrgbanwzcg3h58K9owqsVFhCtqvvGewKsJJwCVDExX6JoC3u7EHC5PeQAjgTA8CHSyLKEiCZgHMMmDoCD6x2sN5xEHuQeBrhL6nQXpd5rKMKrfjpzGGyX3ovYUjG13UwFf9zkR4cKj4rexgqxUDeYuFcDtNghJ6EjikGdZugds1WuuGuWLnUZhzm4mMrs9JHL392hic12LZ4SA5CDXBVrH4VdnV7h3ipA5fFJL32kyRupNNc9P1D3inDVuyyz1fsPWaEVEHFVEiGQ5YS3kRVYarHrRG2XYAMrdyaWN7zu7Dv13KfCeYjmrGaM5aRH8Hhxh7XiPSDW1ZzefCA38VU1y4VBiib4ASS8gGzN1wE5cEHzSPDA85xxh4bQDDoEJdfgtfba1N81Y4bXBXijLQUizqm66jDZ3m4792pjDFXbaksn1uf47UrTRvossnHxnaL1Fv4UkemsGEaKpC63SkWf8dhFQ3V555uj2YbDZdqZ9TxZ9j3ffdGKNXSnUjUz6vPS9nmNtZg4F3DSrLZSb3wb8ZtEhPN1fiXiQJJhngJ4mGCvkLK5FADUUbNCGUbCvNbYCaWZixYLU5QPMWvfv6V5VAKcZqZbLwzcV1SJ5qJRmy4wMUnZh4wvZaCtU8VeAy1c8T1F6GVMd4JV66DynauUPT1HcfPY6RGda4R2C22XH8ZLH2DhRVcTioJxRYPaDn4roRHtvcRgCRTGiAgG1pd5Y5bZWRtwFFDTBufavZW89tDsj2Uc8gKDirth95Y5CQyr9v2WWekzXUUH3HS3PXQ9Uu8MJW8cNGKgfyYcZQ7VipcTcqrKKp2sWLdgLv9zcZ9kvUMjHn39jhZ8NyKhG82ys6Pcchu9qTe9pbhXpJXcRgZ2RFiJGjTpvASoivxYoTJEfPjKWL9HRw8pWRXcuLZyowFeFjKXmwRYSPxSHsF2iFuunGAp7t6"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin-runes.addresses.Commitment in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Cardano events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZVtbx2i31Z7dpVxGCFdhkJ5PD5D7YjR15fmtxQNYFa1AWswHzaS3FwRPuxTewotgkYYsL6Gn7ypYYBvrTxeaYWY7aTNKAEdcU9AA3HVtpKeH8AoatJDwZfYPrCBUVC28wRW5FEYeHLgeWAcvEqjNQaFX5qLK3oXGBzNJcL31V9ngfRfbFBmsy8rYM6AnGk8nRbkPt1w2i41P5cDKrGe1TbW8RG1LGHQW5JYrXEffRDDy6C7tuyxU9FanXXKAf93vUSduHESWGf8RM33oAFaxCYyTWHrNi9NWBW7kRz1TBjsEikQypTieT8gJXRH1jAgjprDoVSzdjbtBKCyDsV7JymSZFep3rd3STqbWAetf1QqmPEu7fQAoZkkjzGkX3hUzFQEdPfykJjRQd9EeuXr9itMN1sSPjQyGQfWuQAsau5BqhDB2JAF27SRKG3HeYbvmjUL1TxM1NKBvVowo46CvVgvrUhMKN721YqjDVJYP3muxetE7ztRbg7HqyUaNPYsZQjShye3tuZXaN9ftX3e8B3GYRLWp1qwAy6tEcf2yejkVaizpzTAFxX6NNzRwTXWX18VBKxCM1q595SgVHhBi5F2F7YLqdGYbAc296oaqfQir75aKyeod6dGD2LyC3GKqT4paPhw7HncS6rT6X1Urbrix1FPoqEqX1ZBWMB21sCwjbY8sgkD18W1FKAnEPwD3p4ZtdCufK3DdqEiwLD6Mzj6bGReKTjCR3qCk17i6e1L7bG8k8vAD6ndZbNJYbHSWHwtqmYLzHejpPmGcmBFipv6irz7vf2YKEnqPQkvQtNVW3hwAL5pzdhCiFam654MvQ5aPZaRsBrcAbbG5zYTo7C9n382XhzqosX869vkuyfbQg1eJRWjut7YW2z7dkTFKPqUUCqaLY9AJzPfWXYcXPNnhuoaDk19kdj1KY8nV4rqTHenvuCTLqoxCnogZvNCVZvMXV89hTwsXP5cwnzrEeXvjrxpebHzqo9Q4852hK9VwzGhSgGbacnXgHbidS4fvtkBZ8CsPuRx22inCH1d8heQYd2Vak1bM83jXV2vhwx195MkkCrT1HLbFQm4P3Pz9eXN2Pi1QipZ9yoUcW6nP6YUZJ2hkDUtdEGg8wJWbaccqTQZf63k68Wvr4EhgUqSHaKXF443yLdqi2z9DqrZq7854MwnQKjFnFzRXztq776mrWSviVw1AzMQjh21meF5WfBMnx9ATAWRhFb5erf8Sig6opjTzRQj4bJGLJ3jez6TzfvoUCWMEiYQA7gjP3Ny3myT943aWZM45f"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.Commitment in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Cardano events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZSMfc5L39xQBXhrB3C7D5NTgTiizmRGuTsE8bUhSBs6GWXkYCy2Br7z3zMuDK5qFJerSHi5Ns2kofCSSUCgk2prB4nMQ5sis6ZkHLqmrwK114TiXpZwxVYirw9hUjC7eFF2m25weLHA6wnkW7CiqLhhJzWhQiFEUDC9av3qnX9UzWrwd8zPUvNRLBJxRuJukTWFo1fw6sijCnxJvCXAvU6HFxRXgAHaW2x6Cisk3Qw4BhDAHrJBqScHDBH844md6aGJHpXX4Ur2VA4rphNwgWgvyfkFy3hYNUaCLFrn6Zv8udjHV2EWJR1LWjSBUPDzcuVVmc7YP4ab8MMgrUe8ko1mP9oPL1iwM8uBh7fdQznqGqt1aJJhS1MFTHiy9f7f7EYTNuB4CNyTwkz5SeLFNEAURZYBhup86JuLWGem169jBJEAv1mitmgMAKVBhnHmrWVkAceN8y4fAPUqrK9RaYtrHjmT1f8Tpa87LPXjvG4caTFVNY7ZmUgrQs9SCdGxNVeCFrodZ4JF1vaGypxUSNWdTHz3yYpr8yU3sHxgCbSaVMaZHEEqvid3tEm895PhSYtodB4mSW1VdFGkCGHtsKgv2AyyyB28rYeraqF1kmHgeLT1T51rQqDF4V7U1huWx8v5trXaaVoUfFfYW8BanfiG4nvTE8CsUaratfSr2EqwZHMHeypqsAWq9xeYfCGAV4hvQh4hoJ13rNftJVaJqjy7cytTxfxRLq32ocUac5HNu9ho3szvxJL6HijjbVoYY5HmziYbjUHYjo792eqfMHCNLsvhwnYgfa7DEPspQPCE5tP3CHMBQq1Ga52JjfCCrce3RnPNVxeY33LCPPdWHpbkMumiVFM3fQo7z2nYKZyrHQvZgYPeEJVzx1wEUVkM4pKs69JtGZ5pevFqqdetEphMV8L3gyP7Jt8ESidxtEart8oJP8U947r7g1VpZRGm82KarM48tCXwH23TsBXFk2qMm64g2ipPPArhaqTGoTjhrykMEUYPG8TZYjiwvYXvWaqeeuKrwkniVEWDHqXGR3vdqusjaHKTDL8xYFqDGfuS7qEbxax7XgZFyjfEiNCptEMRpLLLdXN2wnJGGNS755NAuLTqfgj2WLiavYgAf5V1Nh1PPg7HvUZLsJE9rjiiqsq57NV1oRn2tK5CiWPieLMq4WaoAcL2ZBR62xLG52z77xPJyi81FR2Zibpa391kSNkSZVEhW46xenhE5Kj49oH6AW8WBmqS3umiKzV6huPEea9vcSs6NgTJftYRtLXbdPqYTwFuinaosR"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.Commitment in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Cardano events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYa5vfDPWQXJ1Ut2gt9wza6FdXcoEP9HfToFsx7exosBVk96m4bs89tq94YmAu8sYDFK8wF68ZaPnKKziknK6Qj6yuTLAZVNLm7MeiCUVUTB8PnuMm5PEHRHk8HMSE3JtxnigBWM8ZEY2wZ3MP5K7hXWapD1t1jMKMWqeKM7RR64caY2RoKQZxqPhwPMCossqtUsEPzzfGfTKk739DDdsfnefeYNqFFF12MaDGhoLJWsBwYHKix37YqqKFctmewG7DJa7MmkcQddMeqiqq6NpATz3fGDJpxS7tFVRQbuBpewbzFvzPa8sKPiAfgLt53gpRYAQ67xh73FqamkLsP4AJ8LCoBZ1Sesgi2ABRDUFbt7GapW6U3Ws6i34oRyMvPtVHGfJGztgRL1WRP6aBku32AbsmUdNSfpdG43UaCXrGDifKr14eQNykHiC4gzNqcCukw7Y6HmEqWyaRRS9JBQdJYjwe4dTXUSquEcoDxVkbazQ2Y3gWyAKhv8qiPKvCnjnMpnWxxUq9PicBMrFr7DbcVNHLevGPbYLcLViLk66q5XuhJrP3gaqcXjrYW7sjUWNn3HpGfYAqy9LcqXxyeC86xQh8NhLiX54cfKdzACP5wdgQpzZsKGiFwthsxunbgnu5J4JVyfko5jQ1d8XW1xnWNef7w2FvxsJb8JBqspkLvXgungKJBNVkJc3Z3941LvGGGdoW2FEMFtHKSCbEp2gvG1Wt2UzzGgk8ynJ9f34uGmZu7NQro5KiMcVqGwf2Pfzz3WF9BM3a8d61wJ8y81vW5DnuDoufAuP7TmGCy4iqHW9cjEkypAmArzmWibdtj5HWAFds9MijkzT5sEagVKdEnyJy1mRoLVF2QYV8jJ5e4gwZ7ZPRxaHLL63rcxjo1AmKANZEW93Gbhqj8wDQiHGotT57ZUEqvhTYy8YXVkCbCo9RDg4rVsFCm9mKbZJLZXLDEaKuX2TiMYKpHoLfcxovhNkozAWaYhhXhe8qR5Ngn1XeorNR82225UodvvRDqBa6Tz2YCmkKoxE7h9aPcELUZKqC1VgHhcpQeGxWAjPByntugcU5dNf7HHThLozf6qHXSiHQvBUTSa9Ay3kQ9yxpoyAc5sztEbfYQtVx4R497ao68KJ9xBSjSYGPR2WWFfzo1GivEBKiQ41AjFkJSxTaCVojbSTvRSoSwG5vusVQgPLyha3crc5JbxmLxf3FAzqriZGd9VGL8BEj5mMEoM7bCo4gMJ2RqaGQhMZEvFn5jSQSb8wh9tQtHFt3RVo93xK78WoGR6DBvgfvv"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.Commitment in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Dogecoin events (4.0.1-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZzJ53AJkfiXVahnHBw3CBBDVtAnek6h8v9cmsW9F5nJ5XyK64vfG229BV13Ve8UEfzb2bcDFHHCVC5e5vpmRNvxoiNKTq8LW7dCmesV64oKVD5rA9AQYWH3UhtFGGv9icYWSuUuKWDrnSLEiWTpYeiCGxw5igc8T1ZLgpvLjsdRWQqcLfKWvN6Qeut7ZFkaRLZ8KpQsj8kfuvnp3xKhKsf4V77J5n6y5yd4nEhQamdwmg9vNHFURMKRSsrpSKWo7KkPWoCGa3LgLRmaGAPnWuE5zjpBjACVAmE8SB5mVFGGT9YZiJ41ApFTUEbduuD6QQ8wL1R5gsaWAJYj6mVnTUKS1knp6jbr276nTASjbERJvpFyTHEn5y8bgt9zWXgTpQ9JFDm9XQnkmeHjmFPwffnFQPJ1fKU52CAYWzjdKcVwfmipqVPxHPo6fNwLmPQDpGMx3yyHHXV7fKmszAnhwnJc89jcCAjAygHE9tufvWBFUU6gJmUjjVe8bMSgTciR8iqNPi6MT7siM5XgW5d2Z4tckx3zDB3Bf1X1FoWsMrXP6U8JpxasxMX6gi1M3Xq7gSvZeqAYHVPG6L3BZLsPngmqvBuZSnvDqGXZhYzNTvDy4pJiXnxrpiZRibcp4Bp52aJWa9UTyZ7sB6Mg8WFm1nmwoZFrpRbMfagotzMEizRbrUvpPRoj9K2JbAoxmkBCmsXoxCNQ9j4m15U5QDTDzTa7MDyZ7FsCf8LDf56jtwkQqXRn2uT9xMRvYMybvhxgbnVYofUeLZkWhkwT4UxGLCWswCq9kN74mNPkoktn7K16LDrphWRkjC2LA8bkXTX4ePMTA7kV217xSmGKgzBPRfhbqapvunPbFsYxZ75NQGJTRAqujQBXTGbR5WtruB9ntFDjwHDEFJpTzurYskcExGUGNYv2TWFwqKWrXKgJPqtjjgduhUTc7AkpAGx1BQXPty7ecVPx52dgnr4waynmzpTUyio3CJ4AaBLTVZo2igUzVvzfGjB9dJhfmpd78HRiZyZxs9gkfXY4FwioPmXH573ATpeaCKoi3g6KaihF98zDbxWn9FRxwmFZTKVBtaLXoiFgeBkiJ12C6Dve8WkVxJnLPPRqdTVcXTLN5Jm8jBc4foh2jeqyiBBvn4dm55Nq8EAioLv5SyDEqYsGH4mqbcqp9GwEarmUUxJmXtNQwncGXKMcaFDFnYeSAy1bCW9uZ69vSqF3WRbWTY2DwYcDRukVVNCPgdvQBdV2HbyLSAt1FH3BRmrhPG1CRZaoqeN3K9igUuoeqPwa6M"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. doge.addresses.Commitment in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Dogecoin events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZYMMPw9cK895kXQ3tNJmFvz9XDES3tEfw5DqGZdvbovq3UxJ3fegkEMgstHqHZzqVJPmw5HrPT8SxWGdLnucPtetvd35NChhuDjCpnDibnQoHdRU5hRXVjempe1nQxmfg8HwQpN9s5Qm81dfXRpZQcbuuDVtTpFX1XUq2RndsSdSqWcwe1YvBokAPwVBabvuA9ZcaRnKUuNgRwZGuFzcnRm17E65nTFKMWU5NdrE8Lt5hzX2U61PQdgnbsA5qeiteXGnaFmSuGVMSbyntyzrqMTR2vaMdf7GkTKVknEv72FCdbuM6C7MXoaP9bNwjRawnwMg4sfJszGf3GNgLe4CqKLRqo9ssihPsqiHpU1KczSb9ZF8h5FgqZJnd3Nh6BqVUBFPNaddzFXvEGD46waxDoqwY5iBHtn1g1WBAwBokC3aLcv8RfaeP1jvmisTePA83fmZsPwxYvsrrGVe5bK8QQ2azY55cuyybX7TvMiWtnoZYKmRWGr14Yp2Kmqsm8DCbGfCF3yssB2EbCGYMgMG9xUeoPC6RrVEVhMo2NoubCYtYBfkPT4aWokj2NQa3tpYYCSBSxJaPnAiA7T5gPe3tqqFHhxWUwmDtPwAwUZEYUevQ879qhuTz6zBwnWSFEozvnfeXkmdbUvAXkXdQxt7DBYE7fKcwhgT4UTgToG3Pebv6Rbou94dDNCw36P12PhU4afAiR92TTEdhoUZcxT623AxWdbTRttC4UXifHDXQDUyum8nkn9dhmhMKGLqfpvASWEPdBLy2i9KCgWByiRmbSTr7NWdYyqVsFJJ6BrvkueFjYJti6WmY3osStw7dDuSMz73oN1poRrrFx1EYSMMrTrgueP8y9pU4A5PwV3aKRK67VXtTD7Vddaa5c3jzSAK9unPYKCaSdPzCCTou7e8pVJ5WEn1XjwckYQU1BpvPSfkQXh95Z2xKV7dV8wA2M4NR6khBKWGVeVNJweXDJNTSETwMFCiXUar3Ws6DyY2KWgx4JGPvxVanVuLLJJ6KBu1g5Tpk3ucLe9jTYZFcwsMmkzu3Msf1UZbKYpx8CtWprGaA5m5XhaU3NAZRnwERoKQQEdAKBmHi8yH2jWez6Z6sKcx4tNcCRMY6WXX6fFsEFivYFtwt47BTkXrSdEN3JFVK8Ykj4oRUhbGdGrJSg6ERoMqdeyfgLEKW8gLscDF6TjZyWUGMaWmGwbCxmwkVHNeCJCQceGmzQcoGjQRrWaubEC4gBtTL1ds2iQ4cAiWczSkbf5N8iMsKkwaJjvcwYuM3qCnAMAYivufT"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. doge.addresses.Commitment in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Dogecoin events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZyPKU5zCehc8tsWme59hUdzSYPVtVoMBgs264LBCvXCk8HmoVuzCPwr791YLhbCCYPRaCyKTybHKGqbyxNb3E8LkesqiujUCpcBqwnUYZAKzm1mwuWDHWL9KQhPSoSN1TMsZnRZ8YRCLrMvj6fLZE9T2JRxajfMaoMgxnSfTUBp4ePUqy54JR1nFtz4e4iNNZqmBkLhJ3HLsWg4BXgbvUh2w2cghKnrX6vRxdSkhJW7mEcHzPfdYBbPTCHDizk5BCi8SsZWSX7mMFCmKuAp8swkxREzXeMNvqxe1qAM821GHJ7aQX7bRfzr8WJQcnaUKB2vQqAYrQUrdcZgh2Ryv4WAm9scYFHiQtuZc8qde2imakhVPvbH8N7vpVbfhpRUpy9fLvPi49eruMEWwgU1i4omPv9qyv5Yvv6fwsCY9mPqJpedWaDEqUWvM8uRvUXSgEQen3v92kdst6pDJJmq8MADBKz6ASLDkvbx9TzFpNVVTjwyUAWyEQKJGe3mEGx7ncmo8fSHsFazpfoFV2pPcXzMBHYwm44fZF7YUL35VZunx7vBuDTgswogyLWXSUUeJrpbucQNiwkXDqU5ibijyXhBW62Re6AZBu34sXPoSChCUMSXuQspCcYC3X7rprjHUqwDYhnTnhxGiuQ64BMpX3f8yDGjoDianZFXQi5QmJ8eZrn2MLPq7Wpj1MiVhFcWq3X2yUDpxCpCH6b3fcte6Tfrhachr7BS28GbzoHwoDquftzKDQnoyyRcToRQtKoapfCjfYZVMkJTM3N6RWHLmCsf3p1pw8JujJkQmBhnixzWoE8sc71HB3CszwLCxaL2ECC8e8cErJYFh5oNwsRcvYY9D9wMVc4TcJqVdJRSXkRNcQTnb2QQurwkcuvZUyhkJape6npMwoZTwkZqH39EuMCx9RVp2QB6bDMmBZGnngnJuqmK7W6PA5579q7dr1ncvMDgnsF4oY1TCqGhd1Bg5caxvd5Gmr4h4QNxN3EGPBK6bz6wHuuKbQADqTm63vSDNbML7peCDcvptWtigsGDud71V9eLWPKAoCTuxdUCBp83Vq7tCkANWGmfgENWb86RKUGZ2rSXhBgkhi66gaYhpPFoR6xWEKC8DPmz8mkox4wmCiMrB3uJB9biRDxDaxFvxLC9jPU2zV2c77axZwTt5hW9d6hRA1eacE8mN92S4BrR1zuHGrepm3KzZAsGxGeFbcau6a7yVhafUu6eLzsA2C3t6gPPC5LGgF5tctoZMnz39d663AGDH7CBf6hjfsa5jkMHmH8uLfij1j"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. doge.addresses.Commitment in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Ergo events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZYBHWVcmjndfS3F1g11Z2nxtzwrtzGLeesX6BGtSkk2sfVr9PY1G9AWhmMFZ1NE9Qmt6rEJPnVhYHdHHtjGVjScc1kXMnv2bk3PPU3sgKTNRpKGR1GFZikT52tFYioZjbZeZmVLbF3HQqwKYzhqfu54VyApQoZSRJcaiP7gyAtZiWVkqrL8giqbATFeyaKwC63iBzyJ5o7u8jgf51GsnZB3HYDoCuW2yE1nqH1UaBYuKvtpBoQiqEG7WqzQCsbW2jReFJfyWtK37t7ompt6E8oStB9RF418Lp8zAjewcaatxgtbxvyVZRvABV7cwxkNfuY23PrgsXNhV6Xu5yMycCBjG5AUNcuZKh7Z8a68NaxiQisjrwjbs5NAemPKp1GbUEhdkjpR5muJjs4UnpePEiugpdbpDShn9QiazLeExHKefHW7DxaNLYneVaXZKrtWLXtuAcpcZ71zD23gSoWYKDwAa6QeX7981njAp8zqrtb7Xf9XwZUPdf9vA6hJVcspUPpAzapj8PCuoQMFBFjxx9wGLLr7mTZL1YWsvjhSomGwECp7r47uthgYvdhpj6LoToqcY4Q8jWU4eCB2v3dzNVruKqFosgvQnamu9vWrQQosShiU5pPsqL6NjJ27Nw5VRrcKitYywRoVNutWEqNc3uDpkGejYJkjTBGzgt6jREPGMy35t96wQL6zVjMUsL8gNJTQa29RpNDtrSjtkgF3N8NrnnV9ZzyQZs1iFpZ6QRCN95V6tohrSopKp1XyeG3kj9ptivzwodhMomyhMWhGdsytsKJ8rspKNBaBL5sNpa3gtg53bxpM9vP7tYGKa6ejn9JJe1ncpXQyGnAnsz5WVwmnGGLro6bNme835n32gCaYp5ZE2N5X8ztUpxEF4ZfmmmWy3un9AU4HRZqspnRKMR8fz3u3cscGwMvgHbZ6Hb5kTTB57qmE1RUDXHG9jY7Gdpc2gzyvSShxYW9KyydZyC8JHjLSq6wY5jegcfS6wt3FiDJs53FX8C98u2gKsnJf9wmMrVM5pv2NMX2a8HoADq1pJVT58CvT4S4VV1wB1AWynP7NcyEsEfHQRTZYvVaqYY7SkzncJaaictouXkGUy8Dtd5cHzuJTVxiRjRScNgruqVYH6BBeDjCQKfNtned3X8ayprRgTx44fdx2KRSM6X9aqZ3ukaZuPeAuU3h2ym6Sdz2FKoK7LgxcQdNQ5FJpz66Dk7XBRYnJQfUUpm7nMJASnuYQk6HoXUmUJcfNGSHKyhe6RWFNuNCEbfWzBJYdXRqZoZ9kUKeA7b"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.Commitment in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Ergo events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYa4bnEXYDjqNfcskf2tQgZQ2RivqPvLciRm68mcHinV1PuyHngRYNY1GNdMS9D5FrWNQ2NAk4zoTyxsL1MuYRZcfai3g2LgMK5vtRuQnu5hGda7LeQ31bVuNh3F5ST5jnQLgvJCZGyDuAk6MUGyYcKJ5zuDeZgKvxpPo6Lc7qfNBdBp2RgrPtAqzwiUQmGXJnHijxvWmCkbA3quL7W9rqrz8ySGKpCzUC7ZxKi7Gf1oydeHKFbNtzYhKMLXPpWgn1XaR86vJD8sZBrGDqTkiGH4NxCvRuotdVfRu8Lqte18qZsRbXR4Stz1KPhJg7T6RWLkyRsVvissDKSHhbjno9ehEqfsYvW2ZXrxWC8hSm18EcjNvaw26N3Qqno1D49U7jKy3JpCPxBZgbhX1tfqFpjWezVfw9UxizmKbzDjjARSoCUtBVrDhgsAZGn4HyoWRDZ597n8FX6q5VEeUfNR7n7gCW7qtnAmKUmAx58e4nXzS5hMZ9MjQbEN3rjTiFUg5t6FjPqjKkxTdp6jrYNgvtgty9VFDoDLFf1kbGXrnaYpbbMA4L6CJ4Pv3gmQSdAwonmbUpj8pF5KHTzQjKkd6Xr12yCMvGf3cjECSAH27Ny9vjabfV5VAHTtEWaRJHHTCkvDnXdqTtqL4RHUZqNAX14p59RNF4zfratcA1SvJSjvNjiFbkGgf8XNLTzVXTY4XCMBvpiX8cEU273JYqvEZhogCWvN1YeZSo9Bu4dDzGfRhUFHpPDU6A6FPdWi59RfqVqo334AdhREqki2ru9DAmKgW72pJX2Y7RjXvew71iYyJUtaSUc5MCV4xu2sAgXyHki4hsJcdAsd1EQE2gBF6w7zCMxszitgiViKVJ4KiUvWtrwtPs9PWdkhsLdPNFbJkzL4mVZzU7peQiWKkTqkzBmDeN3kdWFAsMsCjKkz3Cw28AzVQdYqAAgxwaMMkDs7UuVpsYT63RiPrAPKtwNfdd9vss4H1iigyRQYUfZ3VVcDWkWhHqvoXz1G4KrLV3AGky8iNoNGfAuWatV7CuaixDJ2RBaMtjWdGViTJU4fyXKNmH8vkXHLswTxEYKXfyS8gqELp89ZVgeUNAttKqFkP4qZWnf6vy1gYu1Zrktcc5TNw1pi5YThDeJq8Xw6ggSUWU7WnicVTt2pNTCFss4yELvvNTMBVoEgFF3VZqyaA6J7CE9UTDpGJekr1sUBZCTfjr2cLbTCbvp4namT25VwGZx6UEgiPqAP2tYETuJwxf4JfHsrgq9Sq4X1khcDERr97Ys3Lf4FjcJDvqt"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.Commitment in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Ergo events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZq9Nc1VzGuzU16XaK2uPvTgeEcqNEkoJzmFcAkG97LdYn1GCRvXSUkJMRfdBCVbF1JE9EuL5k71MLdAav3atLeZCQBAUQBEUapPdavmjyTRguf2rZ6D4dMiEjvegoEvyrvEn86WPDgEr5MVRU8JgsLZW9zj57HM77w11GXpj4badNrbjeXQL3KThNfdgU9kpMzz9DX794wRpv7mz7j7Pwnh7HYuqMzwKsPRaxsk8By2P5jL3h1xDCwMJmKEsNK8axraNPoZdFnQRtVK1cTGBJVYSTg8szVqmRvRCzDxd1QYDyhAAbAM3QRYuFWkP2ANthn2cunpcR3eem8DezNojbVC2abeKtS7tCvjsv2jh11WFLBonNDrZLpnkwMd1UEw5th5Cd4NMUtCq8LC2h4oyPPKWDkGUQdDz3e8UwmivLYKbSTvYsy5xKRsJDKy1k9A26UoKkArYjZraG8wTeFyiV3aFoon6ZU5cAJnWgMx24Npbhp538eKBFzcyYkygbv1PyX9qyqbCjfKDaZrxNi3WDykATmk9TsLzWLzWEiYw6smWuCeCFjj5iS9tZXq1GvC7MseCxNqpFLWoSPJVWwHrPPkkWMbtNdDpT1odNMkvYQCVB55cQJJ57FG6brtk669Hqc9zGtDXiqAfgoujwaTL9k5PGXib12ZZAeokhg9B7pdeUgPWiwJCGQMkHo7xXhAQ4Nx8TtSqsbhyBwdaRhcMuZbwC5DNTL3k3Fn8dt1NSr2L7vqfHFnVP949NRXLJkN2dvboRpE7FJrxEAY4EC7LeHkXCSKEW3HxVpVcTDCGE8bFa5HX3sFeGLi9mfE1nN8jKJUfv8A2N1dcUNYE122uoF9r8H38KenQwUP3rgmC6ijnXFWbQQdCNvAirwnYab2Snbp7NV7TiPzAZa8QAydRgELy747czqJL7fCXD8TDckeZtYNSCRW7avxySvgnNhKuvdzRM8Vi7Haj4wfwCUWVzoH3RdF82jFdrxCyeupzJC5RTwov8Er8qsnbmM3qezPACRvFupsaE7igiX85K7DsoN5VXPu5DtkCJzLWWaDt7bxrV2MKrXEJgwtvzUopuDb8qKnVQUJcCPr4HgokADke8b9spB3tdWySYaGGWmo9yx3zBCGR3bsX1cNZW9fZShsRH7Q8EFppztc7PWqtPVjAYvgJVoxLqmqtpBpdHNU6DynP2yN9b2B6Ra9CWZNAiBH9SYvmj9TG1Y9q6zw5TkSi6MxGBSBtPPNnqDjn9YmQt4Pvq3URpwiuRNe7vThRpeuiFqydCMv5yCWqP"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.Commitment in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Ethereum events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYa5NY5B3KLGT2fE25S4AXgzuP7EMkx7FW4XCDBamKAq3PfeMkFr9WT6Yju4RYaMY3W4qjFkY5cBkBXhBwqmJzZwmAurpLEtBPW3usRZ3pNeKJejg9nDeKGKapHQPUK6eK8b4aZU3VUJ8aiVbZ3hYCpY5xxHnBMwaGqKhRwuRiqJn5jvzVfQmCjGMtwGnktcuzMz82EVL1UKkM4Fns4QMbHygtq6T76PU3iBWnA94YQJ2YjSmmx3Kvh22wHP9EYjT8pqGa7TVnADmKDaH4386FumwmvgtS3WkZZonWRGL2A5pZgbLffJJARBFAo8MjJRMoquWSL1GpSErTmTSJcv14wCmUmWhG3Ugb7Nmu543oeN8RC88TNFz43sX3isTLRphf7KaxMyYPeqX6uyFRaH1wEv36mZNU7JkyAEs2twaNFLMFRG7ySkeE7P3MwvBhve6KaKjbGcXbEEdDLUxH3TuYNsWQcx5z8NX8p3LAHVe6QMSGhzaKNbeYkLGksQgP67hDd1FSMp2ewZRG6kuMvRtALEdBxuGgwEjeJzcEx96Mw1Dgv5MvDSHEbtcUPFSmLvzp47PPK4Q2VD3J6FotQqEcwxgsvBgjgUCwETinehdvNdZuPH9KQPr15fk6URcqpSKX1s9HHmvxj8yCF9Q7ySs5oana1F6QjNewAxXHCqfDhSVftKoUoktvZVTxhQT8DiQtQEEdzFy2bvh1Ffp37V5WsaQdpVrca8UcpNh8sEaHSxMSerT6ycJW2etCtBwuMuQSzSz825S7p3SEaENUMEVfdAP2wBitGNH2FH9tw1kGZs11A8ajofYKS1TydKAZhEMrhAaicGBMMnzWt3YjF7ABaEeurMM94HvGRyamLts46TfYHfB9eGM91LqFv97BkYwmNEoVN2hWGa58CrQBaZDywUGHLYFX44o1Ec8K29aMwNv28bxh99oWQ6NLbFGvvzg36oQrb5AwNw2Zhb6wWHTYgHGK7N3dQd4BG5BRPdpUFsUb455BKRNjno7S3gnSCBTSrfSbAyz91C779cXcw29NzunSYKaJPywZnnr9eatpnwNdHsxNCGx9sSY5nrDr89KFr2B2qrRdQFg3J93N54xj9AsmYUruK6PCFLQJQ8pM7dq1Shvtr8iSrgqQFr1WRZNkgkEryuzBwmBkNWx4BSKdEryaY46Hiv9WhzinzFkMYdKBhK595uQYpMivXUtiq3TfmUQR3f4KzKgRNwxDq8da9XRYzmDVwcpLd8o8WFXnrb2wqnnbfYexgXAFArHGxYEo2kXo6aJsbQFQA"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ethereum.addresses.Commitment in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Ethereum events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZa1RkujAP7D3qkY5cfyFBQFUQY7EnBFZam1xFNq5sSRUTSXCTebnrS8Zk3uSMJBP4HJTeWmL3ffW3RXivLdpw5txbTxVinv8NPe4LT8251NC2Q6Eofj7sKUngnK5oKVEVuun6WdPCV6zoe8oQCVMLCqnDz7qfgLmowTNFc91LYwPkkkERsPP2wcMrN2inoWPHM22SchLdQaYghnXhN1piwrhHzMiGSCRr3U3AtqsY9Pkihzsrbzhnk4BUkjkuwGeQFGWfnUPJ7TPB5m3fD6Emu3yb1rZuLCBQYU4ppdZq18Wsf7toLpn2GjqYcuv48frSw4FfFcMSm5JvxLf5jSqqamJ2NopHK6WiMAoaGwdsn65qW8drYN7dncNdHTWo8SDKrRKJZG4BYvHGS7NrC7YnEsveATTq8SbvR9tjTtq13WM86mPow6vW8HNSKBsE6spot69frTJ6np6A9vit2Kii2fmRRo8ZkTMkQK88ACPKM8YxeZmUFyvcXVi1NJvghug1S4qdwk6vvkHwMPfLgDvVyezWpZymTEPAA18RvMmn41aFQDcR1FGzEaFBS47hhtCvjRuumzdqo4DyS3SsccXjDnw19Z6PePV7YWD9eiNirZ9kBkGQ7W7FPgj6JZ6RNoEtL2xNNZruV6wqzj1hvvPzu8xGYSCHXEBbknGGbTpiGBQbA3hffioH9n9QzGfDQr16hWLB9ZH8jwehEBXtffcNec2w6ijZfuRRbT6sSPxyMoyRJUGo3w6QgFF1jZdy3PAj6PfzErU8bCFwh8ZGPSupG8HaegyynypFXKfTxZPsaJWsEQXa6ak8jfVumkEC2P4476oUyYawboG52wJU7kVWzxhw89yLjvq3g2DESXqL5cz8Twcqn2WkFzSFGLAjfPzLs8u1K6fLmHr8itDzW3eqj9Q17nwEs9R1pxnzuMYRT8thsaYELDo6brQQcUUNZxtsU577D4wFHLU6diY3HNHbA1X4MzrLDZrirxyHVzqKLatETFVGJydyd2K3RUVo9ZGToBPFg6XL3M2CuxFJ5549aavJZG79voLxj7rpy36SiArE77snZ119TSRGMy2CJEBU1iY7ASr5LaT6np2TKjG5ZMkcYFEcQ8gmYomQRcgBfEHiVNz4gNBBiNTAx82SyDnrb4WVjW6spXUPsgBqxHw8hukCfmHaFimKujV4iGFEBgMkvhMpzFknjfC6rSSLuZmF4vfhgKNrhtxogCitHuXTiZ96PvYhqhFifP2TqiMU8cBez9vbSCRkPVA59vkTbUyiLZXiZ7t8XZDM"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ethereum.addresses.Commitment in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Ethereum events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZns1A1uShK6AXT2CX68xTHU6wAjxtGaUBeFfPETAfUVTdvmxohAZKzUxzAm9Xw2vPKi6ayJJuW1uHmMzupbUS8CAJGz2VzLN7hNBMNTXXR7NecZZaiC81o8SdaDQnKjRJqDEa96bgWmoNw1spS6f7WfFAgT3PC4B5hucocL1ggHQ7wD1wYeBYV72SDtVGsBBc2jxtwTVMdDMcszHFdGv4evrnDBvEUPj5kXV2TWhVA4oq9AnndF93usEWSkbTax5msrqFhTo2wiZF8Lc4qzR4CWhPaZCk33uwBTPbHp1f9csBqQtsb7ijkHzjSyC3Pz9UkmfindePa9sBSuhvgUbcVdiz5XPWz62QXoam5R1gNhSsie719RcCDWGqtsySdCK8JGwZ5wc9knvgv7KbJJm4hKi6vxZAMntgkAj33C8dzLhYaodgngMaauZ5fR5NoLWBy5FN6XVEN8rMB3hVaZVkAGAUsSAB7j91z8DQA48LbkPg8fE4XWSCJC1TBQkZyEMEBBfvEKrscuiWTaMC7PHhUfaJPHk51wZKr5H5gLm4A7eMgHHKy2ikTJYkv4r3f8jKrKDB28bWFbTBAeiRbVJ3HQgme2hUnpAsVshCuETeg1NHP9AF1uSb2KuHUMq8wjT9TLeQRTMApAFQXpq2TkNUZ7CcS84p3DMPsU28qWuxHzwHCpHN8QsUUh3RWFGus7VCVTZoC5NFG6zRatRBMFzHQ7NZrAxCUj6H4KsPr8LqBgjRiqVEqXmc2QfEa9qERoKR5to5VdmhDPyALsJtpjzQmz16weSdpVSejaAiUxU1QXypc6JPGfGX8BTtBSeAv3AzAVVy5XBhskGhYmTJe4ogn4sEXvA9Py8TigCDbWGZJJraLKfho7bpvu7xjHuFDPMZxsYrEccn1WLGSrMivR42Qt7v3HhqBniGXp8nzzEJSyL3jR3gZcpQxgn6SGw9zg2BRo7feFP7ZZ9zrdxDVX9vvrdr8S41guyzTqx1c44VUvGfTU8YKNLAyipuW7NHd4uJpE3hbqjpaA6aeLu7MdtTojcg6SHxtBGbxUju93tmg4y9FmpNJrxF7AwV515n96eSqtthGqBMfur98m57NzyZYmVLTH93R1irbQxiQEri1VYPTiQZpDXDLWiipWarG9XmZS3durTKPQSDZuZywSwkPzKvGTTZGx4sPZVKCofUhFLzzMAmm5hvZVhjYiD7cVCKha74P7eVdRpg1GyFFtLp7LtbdDsS4Avmpc5XKHWZ1v9ETZ2HL7dJMiRQfi9XkUB8BcBj7DAs5s5K"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ethereum.addresses.Commitment in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Firo events (7.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYa1vvZNr9L1s8FzVs9AMdwSvJRSGdSr2ZNph4xsCDVUPfc91kM7Qs7HKogQr7gfcYhTsDviPzTDXCY9BE41r81Y1nA5fRyDh3duACVnaDx3mMMa1T5DpRYKfxTW7Z1ASj7dJvNqZEcuCdKc8tgvzBr2gDdMcmJeuSf7m6yDY8dGH6qBxwoohv4HbcrLA3eQcsgHGFKAfYPHVashCEm1duaRnLxv9qyuyZtsLkAEN4ztmWF1Hz4dXgXBdw1jSsE3MijtSSWiyEVcwpXVGASMy85uETAQmD95rbK8Q8eDPbaz1uaW1xyP7zjQSSmLhhRVyPCGofFmpJkckXjhHS55WWZtnHy7zNm7dcY2vRVYRemBz3ffWejWRmT5RBaFLNNueMcknU1r8B9LjNeVGSkKACRUZkMJsm2dnwwPK2B3xCVYSLpur4UCpseWfnhAMh7GqjwHBppoR1kGqa3JtC3GzNLVDrbMFm33yZj4u6UUxsmoYuiKtjUKC4ixX6y9pYiDFWA1NugfAJd3dkJo3chP28bJuaE2FGGX2e5iZ4nuhuebGtYKsGMn4cAku23cqfyo5W9Da2qUngQPJorDWLFwges6RpFn7TscAAknW4WYTe4CoNEunzDLwJw7kvSmAokFQ8k5eZGEa9h4T2JWoYtessm5C9dFutAJi3j4bAmzw6ksHidKduxfF5Ym7BWdCxdgci5MspU8eXKWeorLz68TPjqez7rNCHJw9FjoPVViVawbABvuevTZzyqaPjFg9wTuDF7pAzLt81A4gyTe1cDEM3UZMkyLHLHoSTLziR7Hxmm73o1HZrWYJzDU5amFxMeASUtZinS87wNjtq37rYqpdGpRiSgAXZseKoUX6B6C9nf3oSNiQXKxQaabDVXGUQ1q8wZ6GGZJ73V8GbgpZvqPtfBYUA2fGf8z1zNNxwx2US9EqQ8NPZYWNg4SeYWCBPeuTg7K4ARLqzwdE6spAcZTXqT1meCRvJJ5D33jkKK5oUPqmdmokxjvk55PuRso4nG5UDCFVW2FG3LW8j71ww994Wgt2BpF48JPr7u5P55xaBUQum1eh4sX8T3k1hik5i9Ui7aTqeKMkoa3GvZ2iVUM6AfRvhnjf7i4QCFVq2XN45rKFu87CUfm7vrj1iYMNpEWe3xQPYnkC8jZvukNKCADxTpBamAvks4oSF9bPYhGrMqaqw8f1Kap4GDNRUgsvuRfxMx3KhSwtV4VfM1wafNKQHVB91vXn1UzACLYZCqrTuQiCJUbSW5ozdVkJsDDHiLMgdGSNV5zVbYH6gU"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. firo.addresses.Commitment in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Firo events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZdQY9xu6DNP3bh5HBbhHmo8saBJsfoDf6Pm6pAAMhK5FHj3PC11hTmr7gXVmwZZQZAHwStUHEWDegGQv3kAp1KboYJvR2YRsPTQh1KHw4cpTUoye2uXvtZpn3jkCymE4m2jqh5bmqhMZd6j247Tpm7JmWKQUXfwk197dw5eXAiEAL3bHDRj3FDG5xf5BYRs2SqnLipQPHW9gQcx8EudzvB66pVd5ejX8fE2HTj8PKREJCmmzAFFK4SQT1RS1gi1RCxZsm186UojRYWg7u1Y2oLkZhU8jtfawmnZLBcX9QA3G5csU7oBXgUKRcxxVaymJwDHoW9yK1zAyqPS1erMG2PsmyJRqTMhA15UfG8aicFawt9Cc2itkTNookp4svtHxwvxBNTZbJgjMxm4W66s9524BrtAA1ygrbLp7XCcPqNvTG3TYf5jpRKyLMRW4G6K6a1Ln2WcnXLEYVHsg7nWYuBA1DVri5YCjDwKGsEPdNeyNNWJULhTvcMUPRZbQsguHvRw8e1KUCVpMzKfRTVpoKdRtoGW4ePpRQmNkn5EEzdrgHy2iXk2Lmkaa6sTYm15JCDgP6RVt832Ecsf2WWCZDdgRRE7j7cZFJX9kGunBBjWsaBqXk7eSUrSTFzc17PUkLchZUEP3ANZAoupXomfUdYo6CUtk8SX8ohVsqecMPB3VMqsTeY6hfFhW7ncvM4o78YZ9zhDTMbDR5yHJTRD94i1AFYB5WT1nqjooE9QVGTa3QioafwiywDk1cjxwcqsmHe8w24a7zJdtY5HmhZpotuCRtA2zY73YXH2dS5pCDxxvvCLrZ2nCmeFG2JRuWg1WcD4Fxj4Tidkcs3PVPGzcZ4DH5HwyJoFNspKg7WVcGowJnrXtqVekSZrhn9JeuvB8QPD83WBR5UfBSHYT83sNUEn8CV3d5eKapqmExctYo7wZwZd81GV5HvcgSLusRC5bW6ZmfyeygvgX6i7EQYVyivzRmsaPDpMRRNN8Vq4AspFvxBuBqmrV4b2yGHRVSmD1sNtNyAFFMSNfJUmrV91yCeVUDWCg8AsmqjfYdSpzGDGgYbW4BrscGcTQY8DQFpiF9sivnzMMAeEcoebMuFgpWznqf2nfsWJ4CXZZAEBtTDRc4NdR9BRHemZw79Y3VXxbZQmx6k8HuWShuV2d8DAJbVoFFJ9dfZAmwSLPqDE4nez1FGfhc38P3BUxQ2wYgzuPTT1BWfPJqwaUq2CUuKk25i4NUy9PpH73dbaSsr8L9MDxaw2xDrZojdX1M4HzPph8mrBbBg2K79TUZ"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. firo.addresses.Commitment in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Commitment, Handshake events (7.1.1-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "5ivrmzxYZg74oVGBnAdTayH7undyLA7fuC6Ew6uDWXzmezHWDAMcK7qwjDMUsiZnkrzCPPxgmR39zg4K21VwWzCUBH5fn382CL6Keh7sYSLmzFcQK5JkMSt7SeRKxwGHQ6cofjnSMkSfDginqhgJUmXijAYkzuXdJyWN86sU5oePxztkGHejZj4jdHQN46V2dU6FaoduxaJk79trJLPbru962EgvwWm5wwAEDbDUcfdGU5c56eVHMXh9YicZVGJPSV7dYYd3DWpUHusF3zz7ARx2fuvZPmjTCjf4e3PSV8xznxv5MHknQTR4pZM3EH5Aqsj6GpooXwc3HoGQBvHsTCb12tae3M4eX5NqcLtvVz8JtzH8S8dncw6JJQeLbPWZxERuAepfWDWndgc1VAsen7U3GTjbmLy9b9c8AQoVqbJtdCcps7RbPhEbGnfpTE4LrTXk5BjMJ9cXZMNbupjShNFNDrJHvFbbBR5uJsYQiBpSpZ5SW15L3tYuzmMtdrCebECSSnUwXSo9m1FPr3wh55QF63wFTt3xNS2Kg27yMWjvNB8qY2E8PUUtFfG2DY9iDcrdJJfmJH2P7nb5MKzo5vGATncuPVzyDANMtWcSu2Qb2NNXAZQUoDqT61xwuE2eu8SGxtPUxTio8BR9BxRmqVG8J42B17rXkcRgHU8eE4AEhXvDCbksn7Fy5DB7HYRaH7Cdh7VuvNKrBzF4nS5bv4ee1zL6UmU395apBQ1rqMNDcZEHvVDUj5kpbmC5NGpYPmWjywpyaBwEr2ZhoeMGxpJgDdu6JZDTbxbjdNUmWWV5rsKNZ5UUEfuPK4dJZbkCvH75rzPe8S46SBwec4ekBXdpkn1q4HUZqA33wEYfwwcUKbsoR2M2ydbP9Yd1vpcGuTVtEqsJ2F9QT3PFS78rJUfyUZeMeFfHFRfTh6zYUZ87CpooCnHCN3mxWhqfcisWUvoP9xVFiddY27bCQduEBZ26ikZ17aDWjcZnBdSQcA4fBsyzdpAztaKo8UhTvUexQ5Mbws7wKT7BoYRc9uy7ekgW1Q5roCCK3H8e2aHNX7pJYQ21kgXxXWpmR6oEPCZbNRPQNFMG9rkrN6g8yhqTpyc3meDqiRUPHx7CX178Dm3WCFyT3NBrn3rwTvrMmc7pbMd8KaXiviF6UmtHMHwfhy328jgPYkMgUyAmzbgyrSi8U6X7imFjKHdxAAad6nQpizwfNg9XKEJ3eYywHZck1km8iRpPtpAhmiY4Tk9W2xQK6V7EqfDZbcirJ4mxLrWxdJjP3XLjvbthdx9mXVPFQ"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. handshake.addresses.Commitment in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Trigger, BNB events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6g9pdHTkUzYCSqNjXkTwTVY7xrXiVxoPvzFkMStZEcdsocbBTjwFMKye76DfDzoeuMB7zv2Hz1gsdPaBm8yPSJwLyGsvoRLYFqDHkvW6r8RGisjqDzsLYqefnp45gvgWBfxGaLJrcPEXWVMmoekv7mxQrNwajh97w8eNcMxrgR5mw7NAuZVzzvGQWc6NEYsA6aRnUYY1xvZv9FCY39c9NoHfw1b74zSfQUWLEpFajZxKwGsDY4iHmhwfnebDSJFe6J6Ntdq1aZZawgWECTueZj2Mo6P41ycunUkBiD8vGiQ85oJZGqjskFH7AHXufaPK3KtmWkHWMWAVnZTFhWQq5NriFnrL9HDZXciRswoC8stzDJxxMbSHiDqy59FNMfxigspSGLqwEHEH9C7doGKxreyfBEUi7vEozCJvb8qUxcyrtHjuZWU23PzAHcXDzHWTDNAsMZoBEpoKBD2wHYWCvKYEEEB4WvhEq37NFLT"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.WatcherTriggerEvent in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Trigger, BNB events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6gFRWUV338jnqiZYATAjKbVXCrYsnjskyUBaerqU6XNqaCRjicXx4JacnHXNBUTCCyKtSkdPZs8ZfaFi3txFsaYGkViAN8AA3moSXv8AX3TuCFQ6KXjoaAaP7tEyJH5qWkZ6jigr9L6bPKpMYc67xSxjWL7Jn124jeJALRTp5KQdLtkWgwxHb1RJuwWcVAjHP7HbHbNQfi2EdLMcw6n5Rv5FeWt4jkpMT3iVL9F4KU7pb67cXeig22UV3s8goj28zV8fw6EJDzWtEwnDaXTwSa3QqsV9hwqYQGdZcWbhUk726bAWgCrB6AmXXEjZi5wxWY689V55U5qcR9rp5MYQQ8sd8K1QH5SYF3guKASbHgjpYh7BExqXe2JvZDD5m5C779rMi5M6GKfXLdZx3Hi8da36RwHAePuTgFSyhYLcjmiU26G2FrJRePaZigjBkSPdHm4AQtnNKNrQgeE4uQi5iXjfxrkg1iUUxuyS9Mq"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.WatcherTriggerEvent in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Trigger, BNB events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6g3oJeE4TSi73Zc6TzaaEwDy6YnUugbhy3nHxscrGHfsg6wjpzu4avGUxV6YGUCCVKpMJGRGH2vaygp5ApK8xhvank2dDKNtZFuqFyDyX8PEWTfweaHgB5JMFbp7QNhvnPshXxGpvwZQznPaUatQBQEgMzPdNDVDKAKPQspJ6Y4cSA6pi7nfjBaUFAP1RHzv5QQdGWiVARFEHgaqWTteWZpAEZWVuudu8Ej4R1SSbkpmXj7be5b4scfx4XPGkrsT4oyKNw7UEDsGoZwAo9TEj59bUUjKxJikjTgFj64L35R3AKECVe1cAmCcZMe15ssDhUSSWekaC9dftcV5dN1WunB5HmVpn4WfRK1zFiCShevuHRxpvo37jm167fGnSeFnvUG2SzMp8riFPgLT26GaQzEZGUYzWvQLVDgmcL3o49UftJSCX6iDf6HKRdW7GcnZp1N5g4AAiEHX3FcbiafPzvwk5ymbxDaReBzGauY"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.WatcherTriggerEvent in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Bitcoin events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6gFbZBVtubcKRHSBfoE1PTBUeQhk8RzazXGbeZZhnrrnKDWks4zMSNg7WiGSbCkc9d67YCCsAGhbK82rRSucT6fg9a7CxS1bLcyUSjtVuphaK3reUpnjBQhtZq7cr3Bps1WvSd3CTZz6xjfxMaSvRzVMFZwnHowDZS8dW57ijFfGG6uvb5epdbN5zS8RsVGsfRo5Hzyh7qMmn8PYeTBNFTDqLXg4ZcsYDEAVjsGzUtv5cicvbVbqmiAoW2sfi6K4EkFWJjxGEc4mvhQ7eKe8BhsRUdZ9dbTDSWk9oFasBH2VXKde2L3Gmfx68yg8wSPc1f4DcX61pdxHaXJJV87bX3qYX4qJUT8LMW6fg1w7ja9gvp8xjDEnHk711oLanYavEZX3AMbfRv9eP1FQXurns5pa1TNXWPBKwRnHLHNNqZTazd7KSStf66GpnxjyCj22dHZFUSPKjf8qq76xPNJLa4aL8KX4jYeJWHfr4JQ"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin.addresses.WatcherTriggerEvent in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Bitcoin events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6g28LtGpNVgE5iwH4PPGYZhkquDEp4cySQHwmWpybedz4dRZcUhA2rZ8S1EMtFsdTRhTrGZDNCw7UDop1uAa4jkNrhpQ2mYY28yBsGKYFhefQkFC3tNcQWnZanhqZTak9nfcYwP5BREqjL9M4DsiXoi7aWMgCouRWNF5wHirPtUTBXo8WEZfcTGrTmkkEgoj8qu8vnFodkECAxTmd84G21SPJe52CuHLvMnsE9QmGhDj86w4LqSj1oufhEWDf3srnmDx5XwK1kF2riAhfPcfrNqYRhc9enCuzff3gQ2XWdJVKFaBqexVAq9FggEHdKXnFu8nmaya7Y2SCbowQX2BL22qMRJMYd9nYV4SDy8y9GFbQBwqT2rCd5FaRDufQcvGGeY6MQj47tEkVjzn3JDAGmWHfxEjtR687eVMjo5zBsB3cRxcFkgWNUui198moYQR1MXqt4ewsDZyiFkjM4UrQY9B6QfvhzwyG7deYsj"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin.addresses.WatcherTriggerEvent in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Bitcoin events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6g54tpwDVyPpw8uKW2hymAWABna5FDMFAii7dztqYAMh5MnZRW8qiXWiaXbveAznqKc3VrkjVFot853w2FHwis6xCPrTyrAkXt2uBmhVuWc44K1Uxg7PtB7PyUDZNLNaXqqkhkxAiPWwkY2NoACyWkxu6USTEBE3uhYon1AiZ5V85pX5jXtPB5k86EUEmn9nPujeEYrkR4Y6t52LeBz8mvavaPzhD8W3NoQ4B27QyaiFFo3ZvLV9kicKkcDLGHeCTuhCri3QLUtQP5TZ7WWkHXxeoHAm63HbP7KPtt8ok9e3nmXMY8uctP8zrGPbihtQkQgR8Ls1YmMUPSyA53LrpURr7VM96qJaVdMKMVD9THYkamVvVN6kanKbvAMemSitJ4HwaL5qx1qTg6GzBmRsNMTjWeayKJp3AY5VcajAPptmfK3vwYeSWLMQTPbn3k5HfCNeFYLEv1MAvEM7d9mMQGtajAXR4xyvuzMgEmh"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin.addresses.WatcherTriggerEvent in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Bitcoin Runes events (4.1.1-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6g2JWGEiHz9vhVzpsEMWh3EpKciwzx4gGnuymi7q8s8Pg7PbkTD2qVq4hsUUZvvFJn8GJhvEC4rx4UYjongwrxMExkU3yXvcsP2Ne9RN3ih1XmyxSjdMgPLDwDiPmnBepNL9LgdaCEFESHs5dSk8VY5jyp6YQhjwF52YXH7qvtBjpmghLRPeopfFhZHsEvXPkMRd5oqrFaVRCkoubJgWUErkN917wQ7FKST6HDMP34uXhZhFz9jNCwEjeWy9sFnQaAo6HVRv4iG5QNTeCZvF5vMw6KapA5vbC47ZeGkkPvYWC7TgP9eebar9hCifvM7K8ua8bi6KEjt7Fb7MSDydQYXhiUcKmrHsf16xRJrsr4uRz2ctBFbkuvdc1QQh6XPAxvojcQupUFuJs2Pvo9ANAo4vt2Cn35BvCSzMhi24a2CRnf4mU3KDZnTXDg3tHRvvQDLFb6dCFu57RE3JwSJHKvqXDtgEUWuoiPg8dgr"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin-runes.addresses.WatcherTriggerEvent in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Bitcoin Runes events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6gEXrozer7Jha76BmfSGnHFpvQs9tE3mEUy3Y4UY6t7LLgAd1f33j1jZZn1fX8Z8yhtuwPE72e4VhVdSZGLTAYStixihWupW1gdYXqJ2cxkQqoXt3S7C3mRmWG3xbt3FTqd89vvxE3Q9EmKMqRrFDPfSfv8qN4h7ERHjbDKwoWZCffYfL5jd4kf4dRRi5SeYswMZ2thG1tcizZoQMpEuTLs4LxLUXaXUhuTpvVjS33QqRvkCwpD4b2KeQej2frrYnnGv3Q4xLnVk2DZRc9LumosyduwamEKxsXbhouhrBHw8pFZWtZnpfiKi7u4TejPGhRBpmCkHinxS71UDMSXqaaXjA8BwgDdTPaz1v4aNvUsKZKTRoxnWq2gW46H6yi7ECQv1ANoEjqYKzgJK7nHLjPSNtizvGRVukKku6zohsVaqtwDNSMgQsEQ8h2kvNLQ9BX9f4y8epBxGXScqWNpK7hmXdM1rFn3wH65z6cN"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin-runes.addresses.WatcherTriggerEvent in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Bitcoin Runes events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6fxUi92HEButzae2pVgyTEGCtDY8ctmfr96EBF1ioeAtvh5EneZPUASAjSsyfbbx1jmRihJWtwDNNgXTXdzWuXHwPFmRHu6DdrLQhZC3GUNjXXxZPe9sKiQJb8mi3wE8Mzh6RgD46HcrkJc9iqm5BPGmef8VchE9NtzigBKyxxTUsi7WPiydCZBiR9G7oiUyrjZ7LnWfX8iiTXWXN3huS6bP45L6wPhKaACTAJfE3XRBY5bK2i3iu52yFmAB3NaMd9q4GNQ2tgfU3RX3a1pFPTmBpP1E8FrodqPwVos1ET7cGPXrPmUisgM4TNJtTAH1R7d2bzmbDq4ajJGvmxeciuszg1sJorQ4GhBqPNiKjeiFFJC7dq1oRjo85Wt1ooBDqK2bav6iuZ7mQLWNxVmPENxXmTsD4EGKs6PdLnEdd4wFLm2pz9y13Mhvp88dQoxiSeLS7K2k8yRduMavyfAdd2kuvEQupPj5nLR2a9g"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin-runes.addresses.WatcherTriggerEvent in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Cardano events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6fzzSoyGNWTUWyJVvAFbMQPSJ98AMhfBKpZgmMfyWKyBrrxsZasMpt5riaNDB47ywnjQ5iebfvFdSugRCx2rNEqLGCXjNSJLbVaQRLntRuTeeV14saDqiRA3khvbbaX3AM6YsGgUXAhfEBTKm7REbSzKDfC7pGUqYntRRb8YQ8qSa59HfDwu2SucSPk28Zd9oqGj2Z1CGJRinfSvSxTXn8xdDzAv7huQjPBL8wTMNJwig3XbWUZBACmZT8UszK29Tg8hov2H7yBAGXkJV3Kj5rthbg9J6E6tqTxJGAnQXzszxvVFijGRotph9YvjScLx9mH4MeAZXm5Nie7CTdEkL8dRZaqBuhvZeCjes8NU7zDEHDePqy9YtyV3fEL1oe6dR8qCuMQNNDnDWdDhdz1PC9oM4xv7QtPFE4ZvtLoHjrCf4AJYU9XYCVJkH1v5AU4NzVFwaGhi6nTZzwxeFTt624QhMZC2C1sGp1rBVqa"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.WatcherTriggerEvent in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Cardano events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6g9KhQ9179LMocZcTT9iU1XtriwmGnxogBc5AW827NYFREyXne21gWsN4CcQobKw12B4CenCJ4Smp6RKGTM4XSxCzakuT8JQkt1Nv7UsVwBDkBnP3qbgqA6JrqZEY83HV3HSnx2QkMWaJ2nEu4KSePFmTnJgvUd4TyPR73zMjuw8cbMU8FSWd2eJgWgzzHMwhDFHyUSnuA2aNEGcaqS5DogsFzMBJ8yuKbpG9Nmg4ffk64xy5ZfKnjBboueZh72KdnP95LLutQ2UC9bc4x9GsqMTXBhCb2AqAQHhmbLwWdVKJiQBmkE6ggA5vKUGkL8yaYrec5doXCkVoyxJgbA7mEGLkbcJqqgqHWXJai6qzFj7Nw5knq6mdeTiGBajHAdogMeJDVYEWoHxVn3WwXnR9rXwEHGN4GxMvAF3DWNnxaHnVGWUWK94UiBp2iAaWiyyQr81Qows2s3iYXEtM31ueZT89guVkTfwL7RHmJb"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.WatcherTriggerEvent in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Cardano events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6frW9kc4kwGbqHfRAQsZfRxV1rNTB2khTatzBS8gWHSS7UU17bQzKaFKDQmH2ZuQzsEu3ob6J7ctDfZwMiJcB2YSe6rUpfeRFk5bs4tCripAbs1wMmbpCx8jyPTNK6DMwYwGSNxD5pTToof25yKa6JfBKRCtrmJ3qCuYMeEJmfSxaf8ioBzGxrxhbBu4VpfawLx8pR27VyPPgNMn8GTGXtrpmnJ2138Ecj7KaPNgsB7S9eafdfRUdcq6Vtsc72pH26d9yxHUM88ra2CqnJv9jdoWeV25xvPvqaGUBeB51HptqzK5Wg2g2UEEuQy2V7ePvQP6BTU5oNqBVT58B8BwYk5fJRrWDYspZXtsKt86hVkX4LN7QSirS9bZ8Cm6qQgXSwZZ8AxZE9fyQ1sUnGsyJyuPj2wwQrBjFjXmDfiHRV7zjk7NsSE6oDGmEJDH58Aa3rN44zZV93Y8kR3jmLJnGR7oZuSoHDmNaqGuLEQ"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.WatcherTriggerEvent in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Dogecoin events (4.0.1-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6frmCZvC1j3pjHz5nYKzCoqGgbE76FSmM959Rpc9hyhq9nY2SjxcJVewMz2cKqdcUJH9pxAoPSd7ZQangBzrGaf2vAeQx2dDMBNdc7Q17N3tevqPcBxCF22nKQfFTaB1QTtMNU6wnintZj7wTiRYnQYyXcYz7YJyoeLWebm3oSpZnRa5RZ6gV45vndybzYpFxmhLamiaVGwHCp6UXFNJFEizyzjHb9pyyfRMhnyqJDqN65GdpBkmJk6avjHdAZCo5ENYVXkJUDMG4DJnN9GJUb9iUe2hC8bv1MY2Loxpbr6L6Pv78M1hi4cxMV2BdR36y839nuk5bSUj8ZwNhph5VSnh6gQmnDrQ3JD44wCDLfR3JrwbZyF1qUCSvysjzVEoZzd9LvjVe9v6A1xtETJw2g63N4tLgqRfjhJyP8K5XknUyqZy5eAsQcFAvwj8Mjy5qZHahkTDCM5HkfTEYhn6SzdYR28D83n6H1jyDrd"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. doge.addresses.WatcherTriggerEvent in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Dogecoin events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6g7hShHN2gFo3QYbZnCTa5AkS9xqu8RkGhAKeDqiSnj5B9WkgtAEU4knm9AiHC554ds74c3SJi8LA77hD3jZ9gSZJaWenNeb65ayuoHDdYVFwjkVptzLDfZAZ2GxF52TtiTqeX6f65eVv1RsbpW22xzayC1m9z4ksA49kSNuyXMPenXxdBgpKe3ZKqVqhV5arC7123vDHWyRddpX4VTZs1j4u5EYBszrvmJYKhJpcvkZD7h3xwNfhmJ18GaKCvBY1CYJV64738RGXhK7hKpC5HPVbx8jTGXPA8jw96uByicY3XnNmLDTxKtkPhmjHUweWhmnSt542V7WzWAgwt3uhw3mHEpMAfQe8WDQfEbG4KsHWc5pJWCwg4xPTXzzdbkk2NcvvUsy7tGPCvZpjXHiZAz24B1H8g4vnxQzCjFgDYQVpmpHC3vzyxkPQq67yF6hq7SqpPzCf7m2KTYoS6ZvW4PNZcqgxmpFca9X6aM"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. doge.addresses.WatcherTriggerEvent in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Dogecoin events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6fsJhBvd3cGPuw596DKnfYQzHWHJqTooPW5GUbie2qYysUFMnEi3ZaYfVv48aUVNkD8TurrS1xNMJE2DUTzZLyCWGrRaAhEtokP5EzbwXBudrtxxnnCHouJ4dCxLwRLxtHBo2KStSoqcQN5DD4ErDU97PyVzPCytCkFB4RTkjamAVYShE42mFmjhiaYFKFQsnF6qBrgEt2t8AkDvkPzFLu6G64EFKojDeKPBpEAL2zdm4Vt6fbZstYTKJNqXUJ4pPSFznCtDFzqyinrYgF34GW4PNYrcE9gtADSowTnwUsL8dL6Qdh2wUpxKzvouqWQsfnEjyZKSWSRPbx4u13TpBWLVSGoxQj38yBchUGNYG3YpSm5y2sGyBGUgpDxTd9nx8Kh5H8sazwVLrgfTKnEwYPjSERH6BErFVCZCfVwHE7jbR5aGpTWyjvUw15ik3yz2dXAZv6zMp2xhGQrHopWEqgzQAXZHprQNeMYho5t"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. doge.addresses.WatcherTriggerEvent in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Ergo events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6g29cxPNbCruCKsV17EKsCcv77Nd6arVsPkcBfeWPT55NyzU58pYaXphZCeQL22bLCpJFhBzzVz5M9ajq2Krt5sB5yPqFMV85ZpQfHwc4e9omFmKRQFCkJ6KpfeJ7QNAUZwgN2gjjbMP1yEjAaL87BcRu4AYxifjSSw8XQDtN1r8kmhkfzfBMh6eU5vZQK7N8aLp9aBgPPbXJfRZsTgWYsnNjK8Y3kn3GEuPE9TAHzfcFoF5tJf9yxNMHytTFMJ22baaa8EA9PjRS94nNmZTZ7hRPR5WrMfw7trQhBuccfyu3WoG3isu5rL3Now4YMMVyYCa7mQXzMYbwmUDi2ug2Ewm91fWZWeKVeGebjRCz6C6XYMoWmrTVQnqyJmu5iH6am3eL2yE4oNMeLQyUwxZSSgL9ngkoE7qkszckEcS8NeWUWiM6dToCfvLuftwSQebWn1eTYHUk92nYbFqz9MoYV7AaceCTQuJVKNuxuC"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.WatcherTriggerEvent in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Ergo events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6fs7UKDcrh6RCs2vKP8nLLcBErE8QpHoeJVoxPraD7HoWg2qkLbBqsqDLSZdmZWrsDmTfJZ4NLGNXmNboRyrVHYRWDvAMgJgNGKP2xzqCMbiVRUuuMkzzH8PPkcE3Nu4Ns7CyUehuwfu6MsYsiZBV9drjJ2fCAe7J7684uEM7CXJqqY7Qzk4woTJiQ1sK1cdwhjJsAiz2rrkmejyyJddNxxTE5pCSwuphQTTjapHQ21jwUmb768pyfrgk2nLF8HNLuJBown7cY741a78rAem1dmp96opGzp7kDhf53aJxyZttHfhLDkFgfMgT7yPSqHGTe3FQeo371w52aZAGPAt9UWG1eofuvFy4tbro1rWp73JbuFt47v8gUrhrHca7Ud5EKvMehwhoWt3YMifcVQB4XoNrdEGBPagp3iyiTSWstEpxpxMBq9JtMfkkhXC3uAXjSEVo8PHeaqKpcdBK8D9nJojTqQ38wxJNxpnfiN"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.WatcherTriggerEvent in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Ergo events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6g2HNeDPCUAivFSGxZyaHxQvN21gvTeCSHQymeDmfNhFo6VHzmQwqTAjUGzMpVZvfFqJ8uX2u7L8houAMkDK7PJXL5HfgxNWLx73ciWzfJtww7CTxNz9yhy93ffJaMsuzC6G5nyiVAtSnVXV5p72Z6aVmB76VDqNqpxteJCBnTA6BMx7KNKdnUUhwr697rdSP9iqn9hQwUB82Tzp9AYHAsJ1XobyDKAsSh2GNGMWCcGKi68XLDFMtYkcn6y7PxT4tD2mUZAsJNwNKiSZVUKzjAivsLymEztF8Bg87mZfbszYjKp3otQP3N7t9KQA2Qn7xRJn5WQoz7xK9JpM1cAXpp5Xz7dTErM73H5w9BGmAkhhmgHgor7g7rkEw1sygVsjSgsVD9YHCdrDhZvGD6rqDG4rzsHTnm4t4y1mhZNvdk14Hpd4vX47hRV2Kamm73ybF6VVHm92i6Anxa9nmHd7Fg1wC3wAspfDvVj6eeu"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.WatcherTriggerEvent in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Ethereum events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6gDeWETeYXYneCwJ1Q4NVFcxsbzJeo4EBf9F85a8AKamPb4xLP3oJGEiSd3hryPtXocf7wrREJWcSxGBQFJ8xkdrn11j4yHgMRCRdrVhvEgjuvusLPtsW5bnjaB5amYV9v5VkzQHfy8NtGRqQLjUW8v5kcQaBYNqGMijbRBryX3LpbEFHrLCdmB6achWwXD7cwS1WY7zfeh4cKHHutTxABAcm95JQ2e8tWDGfG413YnRafqTJrgFAXptKL3G7rB8zZdhMRVJspG5eNPJatoYsaG3tWbTFa9LkU1vABew7q3zfj9QcPCYS97noWfQwTURrT7b5C4kVRi4BUBV7uJekvHaoWrAURcRGTXs4Ck3jvw1BbJ4NBarvgaKTWM9MtN7kRPr4m2tBF1Q7Tbh9pvy9MaU76HbiPuMKD4FBvgwrb7AqoYRLqxB5TehwYjVMGa9JohPGFrVu1xP5mJNu76GhWGnpdHAgoZD4wEePw5"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ethereum.addresses.WatcherTriggerEvent in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Ethereum events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6gHkBQ3uKCjHccipjVFeViTkchK1AhRCcd1KQfbq6wpLXgFgQsxXuZAzskyfc1q65MiPLGFGRg4eaPDjbACSNEcSiyNdG14SEJgwEeFFXEcraQk82Bozq5pk6CtTf3AotuPYG7bHGa34BD3ky9vDUt2NwuVeBrAF2eWkCc8ztkct6qbhLUU1vyKNsiB5R8gZtANHjJXdkg5XUeCD2AtNoCaaD74wQr9nVXAbPrWQUo7XW7BPY5fqiLor4shmnyNkwZSdQH4GgGDoArc4NkJBeTp41RafaJzz7gbXNian7U5511YmHab3hTg1jsn3siNFDRjvA5U5Ayfqys8pGqw3q62DFn3GS943ri5mWfCEwvjMSNbjzLapaqwV4sQMNwvNEwTXyH3qJT7tjJFXBPqmZx7nhy1MSmNkE3VseLCjkRfFUSzu6jQecMdNKF3EEHQ3BaWdtdQzpPVej4rdZQFcqtSJAFdCecjM2LzEBgB"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ethereum.addresses.WatcherTriggerEvent in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Ethereum events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6gEdx77PLPLHekwPwP8w12f8PWjvF3VTfpjhSmQFeLrqGtYTqqbYTQCDJvhii6HfMHX2e4Ld6eKU8RNAmLC5n7gGC3f3yraVt8cSMhhr1Y2PCrKNujT92Y2uZMt7SuSKLKEnMesMS9ZK739KNwudqfcVvjAp6JdXbvwx64YbLE89RT5eiJH5fE929JTLyPXyEamSYh1mqV3N8upocfrq6evYLdFi26pT5PgXbur4B3B8n8a5sLkbSS9DNNcYKupwwaoBW57hi2PGfzWHQGs8vHky2SJtYLGvJPfQU6TRXosBU7Ev5XjBydfM3nFXbWUZDx3g6etJcpqti63mXNqVEQXckhBmiGK5ygPfkvR5YQGkK6nH1fJJ8136apXvHh8gVDbyVA7pUxgVmDsHobGpFf91TLRRMCVTWVd1wPVzw7HiiNfU3Z5L4vAPsccMCYHnBBYDCutVacJdnEzeeE4PmpFABznsarxZnLjvwD4"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ethereum.addresses.WatcherTriggerEvent in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Firo events (7.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6fxcXpWCR42tSqmTpeRWVRTZnmFK5PRFdQrKsB7qcp1ALzTi86XV8BB62rRg3LPRGundx4uC5zL3ukyXCLagboqi4VVhArDvmbe5MRfGsGX7bhAKxTweQ47nSRjxwVAjpe6x97adBqzrZqouyo6MSHKL3G4k2heqSQQbs1mAdJ25ejectkEWUzmywtpwsXsV8gYifo93pTGMKzPCd5eiSJTShHDzNNiKP79Pna1TcVn1qXbXTFXW5EqR2LTco6ckuesDWrZjD4z6dhV6PdmcDVpqFHPTnyzvD5AB4E727W2HKvXFxHtZNMEDcEEgrHRRdk9bfenYuJZRm24VPCmfcfmWNDWCJmSMCD14MnzbZQFAyc8SbUSHpAjwDvPvQrr6ZPpwapY5eyGFnxKmMCMDhxgNdSu1SXAczD7wK8yniLbaPVh93QwtWArXzrA5Ez82x2AVjYpqoByStWe3vAZrB94BponzGT8X8qaQhqs"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. firo.addresses.WatcherTriggerEvent in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Firo events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6g1scxPCqrQZrMC46H4jFSow5zR8wBGjEkJqCFobgfaAixYVzusJ9rs4rzLDKXvGT4aR8hktEHvmzQSRSkS4DbuXDBoeW8bXB4kzhASmJFzpxzqKefheXukog4HGHJy5NEwptyi2F4Qe5fKNiFZ78tWHQCQTpktRW3C5TYhuocXRiKVqfQC6JjbMS2h7GW9LPjFn6F3W8ZVHoEuYGAbE9r3nNsjXEyVWa4rBiuZsGCMVEhhSoUGXQR8eL6AwKp61fWMxPPdgek4WYL1MLWb3nYum2VD5cgXCqK53eLoN8j65RMxcjzHfj7Y5s4UTxXriR4tGpdNxFJMkj4pbmU4tyqMFBS2PfzHFww9GZ2ZNVa1CqmdkQerkUkDfsZwbyetu2J6RLtr5nBtNktGgehMX2EcnGDUZwswNkvjbvbF4j2ntsRaSZBf6LNKguEcfGCUQzuotL6P8NuYLPAerf4L1mNn2QgDYLohGpMp8Yny"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. firo.addresses.WatcherTriggerEvent in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Trigger, Handshake events (7.1.1-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2gre6iiK4peqnxWfh9wyaVsuWs5wC6g2VxeCw43efMqYqVxxg7XEAyuwrvm9v4QWBdumwUdWCdXUMQbeqA49ytypPE6aeLvtwKg9HBMiLokpz5b89oHtULWS3yARxttjj3B5yiYhzQpSkQ5AUxxXzUZmQzbMVVVfzJtVbddBnNUsLPXNK9egQVAHCrFhrLGrd43xmiJ8ak1Cc5gM7Foj5iMUoLqtyU5oqhgzpwCc5NembLAbVrV1qTptgFgRf8ver2rH4cCpwQswP1j6ufSAr84ZrTkqBEqsFAVtNDRVX8QZqmPh6g754fs2B2fBzPWJGJZ25otYWkyj6nDr3vFcxPuqkhyERRXQsj5bDoJ73zLU74LSAniE4fHdddoE6kEXKyQDbe1MujBBM6c5Qy6FeCX3KPa167zn5fTzmubpWv5zuTBnGaMfoy1H8tA3z4ZpLZmKufCBmc6AFz1S2cQX3NvXQM96ZwZJd5oFsnLrkFiyLPweeRsXEhPy7TqKRJjpwZsv"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. handshake.addresses.WatcherTriggerEvent in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Fraud, BNB events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2U1Bm1VfBKJQzNr6Zu6yAh2ZUuG2MQEfMegUoZx4uj7b9i7RUaZKc1RnZDjqwexXHvJacr8g3nG57qBQr5ChGXBNKNEot7Nri7TtfD2RBwS1Pf7NkqPFgTTXCfaxLn5sVynrtehko8JdZP6wmNaeadABbXgzDpcmhbgDbh2214s5ZGqN3THzPu8n8Lrm52WeN66WBnvsuGAt9JqqPs9caDDTGz3kBV7yjWj63XCnF1wg4VEzqVirkaF"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.Fraud in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Fraud, Cardano events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2U1Bm1VfBKJQzNr6Zu6yAh2ZUvdj3LbyQDqtkC3KWmmMoHNwSRTTF1xZ54auFAShAe9Rh1HGkWnGgDfkMH1FT4yCLqrEuEHwRXjdkRVoBKtqFoykvzivQokH2pzZYNZbCYqVWRNNZyFjesVKa2tyGjDTBmAP16hAzwr8aC6eQ7yTRtw4fesyDwsvc9zpeg1nevDsGCT3XYhw6MtnTBZMQcErj7qebnKv9UJELbeM6dmHz1UAQmRkFmZ"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.Fraud in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Fraud, Ergo events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2U1Bm1VfBKJQzNr6Zu6yAh2ZUvdj3LbyQDqtkC3KWmmMoHNwSRTTF1xZ54auFAShAe9Rh1HGkWnGgFiWvGjyYjDjen8j1Qn5mDQGvvrRtR5msj5kbZtiTkLAQ2SB8WBJvW9e4QHdWa2wPnyfe9KMFHMYtcEgdUA2wD4NyvyWNe31R2bxsMykcaxi49WdbWYENRK3WfZ7udYGcsJyKNN2kwpWyyC3ErnLuJNbmeNGFy4QxvKMtcpfZSg"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.Fraud in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Fraud, Ergo events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2U1Bm1VfBKJQzNr6Zu6yAh2ZUuG2MQEfMegUoZx4uj7b9i7RUaZKc1RnZDjqwexXHvJacr8g3nG57peJH7u8fvPuVRPqoXPLsECarfiKuBwjnPFsJbsFKnV6m9cwzBK88bV5yfcz3NMpJBdjZ9Tsb4F8edJYkV18aKhbRXTT8xXY7eWcZXojK2WoTUgrPxJxJeVrqg8xgL7j46fZVjaPWkQURCSpyBzpYmLoEFAEo21QaqMVFzcncSS"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.Fraud in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Fraud, Ergo events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "2U1Bm1VfBKJQzNr6Zu6yAh2ZUuicZFzG4VRHgLdU3xP6CKp2PqtSby22uK91GQWccuKxYX5hv3VFC3CSF3438XKRxYZoKFh4At6MJnA5cXSygRDxa652ChFb9GSRpwnH5nHJuGGjHNuTJFueiGKzBq8sAQBiQJwda9YfJ9s4fTiQaVAch5jnHyG2YMbfoRcyXHs15jD3j1pG89eojRCPjYb26b3zH993WScSWTzLLkXnbjiWD3793wq"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.Fraud in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, BNB events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjsPuFf15SoVURiQqvUWLctoC2Cgjd9kpb9bEzcYgPkEAyc6v7XDWzWDVT8EjpXfDAW9xh8L6isauJNwKAoKELoLw35hrHPWbVfFAGPVUit9RDhGJ3Xh8vCYLV5cgffRZknU5vYWq7u11e6o5QGBTtizM2ihhwtu7Y5GiNH7L7ypSSfAsYuMF22PKg8wKFFsYLX31771nMFyRhPr1WMEpS1QsAEzhMt95gWqsoJBiMBaug9qB18LcoW4yL2okbym5xJynJCkENsNrgV8Ez9rPJDhetQLLhTjpx2TUxLnTKsnXPWgZfFZUfQJj5Eii75KhuinMJS3aj6hpU11u5niGY2ZaKiFomiUbtELCHzbdE7YDox2DL5TqeKk7Vd6VnrC5x8Da4QKJwiEK8C4VU6FFa1gfpah7DKMmEnnPME389EK7QS7VXCPTRxJ9VxhFoGgdtLJSdmMZsss8F8qSqXRN896T6rKWxFnwLcQ24Ko9Xpzw8WSoLfgT9UpKXhxSinJqNpbzz7pdTAnDHvmJ8dkUYFkkbCBPYWoRvTa8er2ugvLiYh9FEibVHTpL37YkWenW2E9R3THU9UTUnShUnnduLY1hSeMVHvQtmKUwkcfMnk5QWSWhnuSnh8zagFn55dTBrKrsDTz1FExeYp2K9Yb3TyEW3oqt66BvaxWCkqDmawF1Xobec5Xuvvt3sJvPbVrb7s2tqqAQQNk9Co5MsAZvyVttF8N7c5iPgGqs6au7DqrfqEoHWfnJGnP8kuGdN8gfzKyyXRJ5sMZt8yL1rRitFfcyy1F6id4pWvMjESkSCoujPKgyYMptefUBWmrTKoVorC93f9f3B6WAAxmXvzJRDT31szdf5oh2SvxEmd28Rf3WXttrCC5hk7QWCxcsnGQmVo6KBYTkUpXAtGKLJMejpgnmLzykuqKJauyhaVWethVk83xuDTZge3U38TCJE4Mb8JvPEUWR43AMBySWWkbe8rZgffqvKj4tYbd87P7LbE5fBJg5ZRSNX45qcjdEzi3Dvh8XcoUWGQakXcdeLk5XkisuErtS98oXCxzJQvP1TvzrQRmQUZ6Bo2C8KSmo6gKomjxGbs8VXAA1NHgEnFdqujKVtdmdH4ZDykmdZLGtUKmCVJNvonjPivynwb7okY3Au1WDMNvoBMXqd8EdYyWaqB1ceXCZ8gqboBonTiEq4DG6GP1iuS6x3ciT9bwTQGpsPqCRMDraD9pafkV2Nn6Z"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.RWTRepo in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, BNB events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjoytEfbRo3Sdkf9GtPn9oMChgqKMMxMT99RswcNt1dwTQSuWerBbpDrb1n8RKWo9SV6vebau5RASsBmEr7PyEB769qQYqcfF6J7G4WxQhPj3ze87BJGQa2XyA5qqJQikjTo8RxoEtofEivPaMwnLvhPsNhwCUEfKKKg8SdJKjxjzy5zPfmsmsG23EYp2Bd6mZC6fENQjsfCbCq8KzYfbFAy7Rm6acXXYG9mV6TLHHgSvN8naVCZcYsDYs4r5kh6BaibXCex1mS85tg3tRAvLCKQYJqgWWoNDk1o6ckrYngJ9bUKqbeHRSazpf3TX3MSMU2FyBNCBDfD2PC1HLASL4tnKDoeHGiDYuvyifdz3dseiU2sER1GuLssnmW3t5PVP1jTUeKNQbdspgDJLH1oAzoTT3Unn8miD3S4aYT2nyEZVCKR7bvbidgmmvjWYDKNcXwRRgkNdftSiUTQcEPgVzcB2TfzGEBR3E1Qbi8Y1FVvC37237jPGcKGCobXWRMurpCiKAo1brPaAW4ugsMYRX8cPwBCYhcLRrVuLNogvWk9mc2cD9aem99s1DvBvABcD4S227Y3Xo8Vrmai4uUsJKzuK2qt1MhNVVyyVjs1RefycUBL8eWNPKbrTUFmkbmEnxyTbqKzt9PPr2EeMHhNy6A7ATZ8GGbE4eKvBXYNNwepPbDtgxGdwoYtfoagExYz4K9bKSpaMokoALrogpUZDpn2wxccDRWTnGM96re64dxB8AnUQnjWCuZw5DyspkWEgwnjcqsLMNkZsHKSazm1P57aZ9AjhSJQSK9b5awpcqgyWuEfBYFc15viZjLfCxDwWAizA2AevMKS9ERQ5VX55FrMByc62tuXAkjQqAqUC3JdvLLmSHCeFVQwAQgh5FsaN394LDYvBbWeAuvbfeih71K4PPYxcZP2fbRGBrZYL3oktxW6HcM45EHF3mBoEbfyBcfZrCdSsLjnHPehqSEQ3Xp1DafBqu3CxrGuXU43dUkEJbEtJtcfyT1xz5uwbT72imJsCQ1LgLm871zqZ2QDKR5YfH3yjWZfKr22SPyymEuwg7E6qbnBNxVj9qavoFXoqeCp18cHozpDwXF9knmHfbEQxjWdhKH1hzTACnp8ZtBM5WrL6kq1oPmRhz3uGC1wQDB7Ro4mD9isJtQDfXoGwCvwN1SnRoFjfmMyRWnvV1SLuDUN7s2RbEBjrN3ha132gz5kSHbHPWFi2SciDGatL"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.RWTRepo in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, BNB events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjuNSboJDiQRktXUWrBXJrAyD78xPpyXZTQeVpNxLgfnRccsDWLCoqBtXygtAzmK53G565dxwv6LStHiP9E1DN8aXYhAdDyGcBrQpKm9efDzgMkYurzEkssVq2r6BpPzjdCqwmWNzDqmLWcr37pwsF2JwoAHNMQr1RSE1boeewPyGsV4xqLbvbXGF5gM6anytkhvNNQ3zqfkDqKE5hsVVXK83ketrcBw1tCsZmS4azhjneGxurXT3VDuT8ggmUmYLTdHMS1PWe13hkfygZ32stxDajxiDbrscBs9KF8RuDqskS1xfCp4AnNB6S9ykEVbzACo9wpVaDeAQU93yhsLvtNBbRGoP1xpL8aqKSWJGZ7gFEDm8d2WuGfk53RFGnNzJFEJaWTVbSLgjvfPEhLfwqehxVWKf2bfjbh8W4U9pZjXnnhH6fEoX5Bwjs4pbEWkvQMZTtMcg6KRA36ZhDX9TkhKzPNVZCiub5vkLyho62xVHSMaGnrCHdoCufjamZFxGArqtYQwKLYntg1LToC1EHadxMNHFv1pJ2DiAnDsr34htWkynZmLxnCJGTCk793RVVvsFCyEUtBgcpTY7SEK9ikJAu9RZZWN6RiB9SBriHwTShhDFhdwCSk7ePe7Pui5sqP5DBQoNY3XTBXUPoWEe9Dxmy6PESN9yid8k4nvsJwMYijCNLEXsX4ottWz154maVtKMCqpzXwU4ZeoG6XvJwvaguLp5aBjhCFKxzgAeXPJvMZsbTFZP5XyLjTQhFXwkERLSydPDVMJNpn6sBvZER7pNvXQuowzYFDz4Dy75dyjzZGvKSRp4EyoXywGNAdwixVjxBjetvTA8p7QwQPeGZg2U7pzCC3NMGPKsFB9sToAy3B8ALj4NY12KVh2QJXSiHY5SeciiapYc4kSuGK4tVaT3FEa4gFn1DKrb5mwhC4mGHCtWo2PsgyC2fJPTLtZT6XwDwiqP8q1sjt2iEqLRprqt2trx6tyRLeXdKEBSA7gc8pvyQsgWKDJJJ17FGW4saKSWs5E5PCmVPSLosMur2uvPF8z8MWxmmnNoBpJsnnM5GPpCwE6iVZpBz1CXoubDbqqQLVKJzrUVPhaHwH83HbSswqQ7GSeoYPtqzsgBfayV2iK6kL28NjFCGJZ7bNk8i9aBswcCnkBYG2Ax9yQqBMMyC6gmiA7zSffcr2y6paeRXb71meutqXk9TAvjqAyRh7F5rM811n1kw18SsMgo"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. binance.addresses.RWTRepo in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Bitcoin events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjtFiZJZnUuqgE5zBihJYAEh8WdxigeE6KSDdsGsUFPrpxbP6BrHHC47wMsBBdtw52e5sCtHkGkob3TNXN7TKkSyHrb7Ffz4QuP8BHLAKxc355GRTRvJDNv7Ys7Zu7ni5wpikGbjNTnWUX5KG2Q391gCXuLd4MznanCZekNoArBMoM9KxNsDJ8dvMy8e2q757w84zLQw2TjcvJbRP3b4r6Tmabvm4SmKNydZ653HfyyxGgZDL94BHi1z2AxuTwaYW26Ek2c3DTYAejsk8ikAdesCC34mBXJwJAr7Vm7oEnnd1DxAMsJqHrkeR5pmGa8Gc52fCpCEoZvcuaGz7U5go4M22Uo7rtrFsYD4BtXXJGR238et9dU9CZqu1xD6gYaQ5Uf2vDQQm3XTRfssvSdtKXJuEFKojANeP3cS933NyKMGzUDtM9SsPF8T96ynRdQcRtQuLn3MkYrH5supx8bRmGLzjggSx6bWHm7Sn8BBw335KDsjaUpF37zLnNd4iRXWDHQTD7tsbpjMqPJeu2BEtsqbvbCqMFvEnPfgwnKsycMSdSvVwL3xdnavbWUbpEs8L3eC2HzgPkwgFDNXmDtB6N8H167HbGYTbTfv8LivuNqKdBuoSHjfrSBxRGZHAWEe5zuHtPpdhWhSmxhJcG2BoCpyex2SpP2NWz2BfMyZq59eYZ2VAbTWNmbmvN2GTASAhpR2Kh61YBRVrCMYPwmUv8WwUEAHpYyP4FGDg6SbVRmcghwsUmtRRfuLmDT6FmrEwhhxCo3Hhc2cfU8KC87SRySXosgq1AcQp57GGXXu9UBQX1XYRq1CHUrLf5TspL6rQBAVdHSaFEURodDoHWwmfFumtMaBGomPDtkLpwRum1XVahP5nG243NGhH6YmwAenmztXSe6iBmBLEL8Wa2YQBrQcGdicnXBQN3d2NvAHMdYvLbYjJUTdCz2bKNhHqkZZiEkKLQ4rDC9s2RU2s7TxgGdaKVnbvnr5ewj1zB4MoV8F6suY8f9UcAsyAhci79K6zCxbsnidz3exZ3iXDEAneMRgCZmrJyqM2LoCSSVa8HZifZAAF7sumbmmsXkWppVjJDPd8dMV9Zt9KUGQEc4cZK9wCK5vqpY96C54D5A1v6bHLTa9mfQr2UGM32BZ5gBgeekVB7zhKAQw8deLTsBoYGdxYkZnnAJ1zp7inxUXD262duXN1Y7Ronqgnb97XwCbb99pYavxmgNEWnXkNtAGt"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin.addresses.RWTRepo in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Bitcoin events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjwYPEozGdKFjrJDYRxGbRcT8RBxB9tmPrg9dep7TRmMR3EyoH67n7ARwF5CK7ur1vwjqoVJe8XLxdvrsSARVysjkWwKVR4gvsZdCTu8ZNQxid4wQPE1HLbS6yCexZBAgrS1fHs2BvhvMxmn3qRMWJL3Jk6VXPCS47dBLokzGu9PiT4SpA1ULZMihbrD9nLLnQ6XswAp8vLH8GojBE6V4qgaaD6rfcuBnc25W3f1TKTgTNwCQWqtax41uN9PnugMHGuuBNRVWUyUpJ8gUChn9cPEgQptgWdkjdcsexRFHGuBv4M3ekEBJ2mDhLtXEP5BuusVcuu5gmskV9ZncB9FnGUfBXh5F6psFtJWNvmQ2RnAYf4a14QA97k79XhQ972PdSZHNJeZt6M3obys7ShF3BoTmpWobaCrtu7xP7G4oncHfauPLmETYV2HAXvQruwbp37PfyX3YzzW9PScPQRrHHQpRtG4vEpGvUuwcAe71AxdQWAXLmhFwuhWPF7BVkvEZqYcwjxSedasKZ2ezMdUym4RVU7QghV5tErMKgNZYARpXVrsFDTtdgaEjFT51Rxc7zYM6PNXpfr3SdpB1SbNzAWaWLNX1wXaeRrAF4rytM7uc71YzXqCd6nAWPjXPk49Nb29vFWVHgJ7qXPnhkG3DeTzUqx24m94DFsaHBw4ggktgEt28m3ipCErT4FSD7iksm2mHTXtc9XaAs89J86i7v2a1aTD3hvtWEhub5bfL7dAEbaU9fv5xTydnhAxERFnN1zLxmGDu3d2rQ2yrTCd4BRtpNFhYivymEhNgRaqcpQBrvHGjhv8NAJ4xJ8sPSXphaEtL3duSEKsWw4cTkcZ7PmhB5obQRMZwBvn99EioFK1KgiNoDTh3WX38Nb4wsWhwE1YQPQ1nW3sEAh9542q5GqPE8ab863zDRvRY8hxW44LFB5ci3aGfiouYh9TE1xRxovu72Mcu5yYudDt9UFbBUYCQWJea4pCEQ6harJtKoqdgvw5A8wA6gbEbfxXg4UKfrQ8Ma5eoSnyzWps4phxtdnhqmNAKR1Hjrw8vNwg8o9QHYZXHB42yv4s4bWAuqHRJEFeK9jBL6w9JiTizqHuEnBuJDQVAN4fthksdaMdVLLnwNbGfXdSnKWuwQxEmD7mdH9zZzsaDwBQa8bnpsDRKLqpt39UF1UiAgWmoTcBKDfD8s97Rk1dvSuj5VWQdVZkXiQNVPsrNqLJtBrKHRT5g"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin.addresses.RWTRepo in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Bitcoin events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjvaLwxF9M3hRqgve537YbkaRFPUNugwdxiKy9d92c2YdufCq8FS2acE8j3vGyXwB6HA4bAvkafGkZiEtQwRMjicGeG4dyqUuiMmbCxg2YDDTnzFHAsB2JpFC6uhs8G4pSuSYnz2aokPTbtBbgVeKQE9dpBcPXXrrmocjTpo6tXc78DLXGbErJzi38k5V4AaRPB75bcyb6538Ry7aVeWDXD3QhFFfD2QWrQEUuFP29Vvvsi4ngf87nKNaBALSwdHqgqzxJEp7S6NbHRy5oJ67ykrWjeJ4dyAWPzfxceDB2wUi3TetNfWNkcn3W1KQ4MyxVZYEQNDqsCyDdHF5WDmU7Zpq43pKkbQUCKWYt64pse2bPuQ6JrSLthRaRvcY25VELMw6fdGJwNqoVgaJGsFLxArvc23SK6MNZexZroDEmgvpNDixzovQp6AQD2i7iGxxAyRQt3vCJ6MrpXvw8RpSGFBaYMLfUdX7hUivuJ83F2gRUZkpX3vfqmbSNcw5Hg5ENbzWRWRf4LZ5FQDEDCjQ2NGx3kPRWFBbE2nGSieuTUVSP7a74aodFx3XYj5ur8HZHmfRK2H1B3HpQ3navnJ8xBAqbvxJ3LbEkK8LfZ3MvoCBfjHV9KG34vp9MycfALZBVnHvxwWpiT9BzSSvsy61W2xjxZTXFJ1L2kSehR4Qisbbn1o4eoqKwYVA5RyarNm3PsMy34PGQFzZWN9Lft3tVdbgSxDA2yrckgWdcZCSbxJx8HLcUef6KN6RYXNYweg3HfH5psC9tYcGYcHJ6QChEXgAvLrDxVPP1FnddwzwfUQt9Sw6HfxWfwice6vr3dFwwvraARq29rAfURHaPZ2oT9qx9RjXkZLLnkfozU4h6dbfigwkJCwmpTDA7MbwNkaskdXnUk1sBnCGaprtWA49Yf6c3r57uZbZ3bo8Qvy57RkaMK99LBminWA6Uy99MB6nAhbZXPEye8KULPfi7NXY7dswntuveL8zgu5xcNkXqVqtreGXXqNT341w4DaztBfs97nWa2X6m9Zmg8UrKdDn5PTMXL1edJTsf1Xr6qmu38fWLkmnbCNsNxCP8nzcjEz2GM7BPfY4pjr5xRynskyFYgrXNa39SxPzVqh3v4FW1QNZTr5ae8aDTpXAsdQ3FDtcoqTjpGp1rZNzPMfv3fyDUfHs4sQDZenz7AA6rmEpyn1EX4EtK2mvbhtUtujYqSPfMoxv8bLvroniWJb6Gkgc"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin.addresses.RWTRepo in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Bitcoin Runes events (4.1.1-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjsH4CsbmW62sPRh4ko199Y1H9BApLo6CMnPsY5x5kWQuZe5xbPLKHMaBeiskFR7P2XHLkAPb6T7b3Vc6bYB6MRkW4UyjFMPwH2ANM5WVXqXVaYHaQU7V58GPFWsrjUhF6ZicSSsGHXND7Htfs8tCZfwsc5KVzEP3NiTd1KrmYWvT7siWp37XFTEGrCfHqZ9DzZyBu9A9dra3T2HnGrp36mEeGpZA5WTxTbAjExkEY5yAsazmUY3DujgmbTWrV7WJ6YCWj6gzMAdk9zXYLNswofLBRQJ8jV5VS7a9W8AdGbrkm2VBP9hwPwwNrNA6T7vFUrEmKJeA1yjSqRwPvPBEJXQXtFfveFhRmE9dyV4QLb4PCagmzfeHui2ZA4eWtwPCdCmqmkHygdbuCs4AvE1xcKmLvbF5kWonM2H9vvp8hPNweAYdp7LpX4dPjLxZPYhghj9cSnbxWw89ektrmJWg25BNV1mNQpQgCeh5XWTGovPGk6pZsNS7xiaMCmiBYrcTKdFTiTN46TR1J2kJjKHGc294w7rBZJs8iQgWXdvRwUHB3uiqF1ghHkkKnUit2SxxDGum3LYcQUXdHSG8YFmi7Et3Z7s8JYC59ttJoMuqknrC6M8hxHxaUBA3WUuHEuMHR8C2wA3EZKHB39zwDKKb4hXZUmtLZZiD91mQmGgXHX97YWEqoi56qndCoiASNNCZiH3YRvRYWRjQK8fo46wmLCuHeQW9QuxqoFt1nRXqCTzvUx6WjNZMzPajdRcuUByvTAToXLTkD6EFtWN8DFZYJmD9xVB91tCJFJ8EZmrze119A5sRCmDGvm6f1e915FkHbxgrNRXno8FQJ5vsn4kY2eZZX17SPYoDYSGtLCYYdynukRLPC7AikQcjM6dXcioE5fhnadwxxTJHqkGaUQd2yTmVCiU879KY1zTdWgx7QgwXHc596MLCDmzULhCkPFN5VEdJxqVDCy5igeLMce3MdKHeWxKQ3oFovdNFQamYpU7YQvjXBbkvDEatUUiULfEWK44abUCAEUkQKaPRaWseTN15nYoB7kGjVQTdBHtcFykMKh8eFYPCfCNZZPeFamgNS4Ybabc1RpDj11QwxMRYBuGo51bWGHp9tKXNQMS63VyHWgb8jS7yPz41dPsLNumeSSq6hoBQ3PteCZp4TQK8K6FPeiD2VtQx9CpdYsCE4LKT987WYhxjQmGXCPH4dkePv8m7DPzrJbXr6XUKM4nt"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin-runes.addresses.RWTRepo in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Bitcoin Runes events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjsB4PPSB2ft3uMidBZ5gmrn6KwX67aEoDZRWoVJr8Ro3988yPn78wTcbC4yUwHanK5MjNhG1osPT2GhJ3mya5duwnvw8Dj4qVBPEvh6dMUaofiXQ61p5oMvEsceBGBdygqMXmt73GLzbAeiN7u2MN9pt7HXWvFWsvCNwPmmHTqUPdBpTFDYtnoWRU4miznGaZeYiAaXpJN85vcNhcqzR4bc7eR5o34KSDayK5fabAQRhpYLvuzoerBM5qiW96k9vusRH9CmwpqXkvKctFksMkJKun8jy2UsswHtTZetpR2jZB8TygYJiEYceNeMjTRcC5ThdbERcLGCWLWVriCnyfdGqFhibYDfstFtLRut9uyySMjXCmMGrVkQovoPAFkDNVucXQVT1jHHUjAFLtzV3Wbb4BRWSTfb2Go2UoHcWX81X9WAV6tCYDhCAZE9V59X6UCFzB2uejbfVk4URSmyVjH8YzkLaMZFdG3atECkp12xM4WjK8WuWwuN4cPZQTj3aK6LPw7qyzx2SXpAmnxkfFbYHiyrrYiQS5SXMEoMjdAnzQXFNbZMEfAsqdwzVmA6WxFezqqk7gZN4MK8ThrDT68MBpyuS8XjQjchL7NW5PPE1P3d7DK3qXWeByLA1NVyU27hSywGZ8YAKJ9ywji9MboqwNeWNsiPXTDfBnmjeGMFQxpai4wP5rYmfX9QFHUzja9q9iNQaMuRwqie6gECE5iej8Bq3tVEBibrouCk3cjihKPZYdfyP7RGf8cVY8jzvJRhf8hMhr56XKxkti3KfqKWaC84GsUqHQgPSunnCXAHuP9vkXTuQLc3vApkBdsJgZKhL2duWqbXZv55KuKUMqp7f4SLPRbKLvMSeavP9YkXFPesbyDqCPBuLhprG4obd4jKdzhvjLhLeJSdSLx6au8WzE5Qe6kfygJRwQhzKJC7KZwyBXWkX4R6Eor3Bx4bxkjkbss8ZCwETgULwy5R1pJAQTS7vHPjiJaUruKJ7hmQTPWgyrnZK8Yn6J9NTCqVd33wRbLkgo7KWN4cGoSyK52agk62cpmNteJNVeb5BNu6w99Mbfr8gP7JPkz1243LfRbnxp6UATxuQYCzEdmBF1yEx6gkVyRrrqZ5d6P42i8BgtrGYq8BK78X1do7HS31FBAz8GJwUU2epNug7PFyKuEhUYEWBxYDZaWdFM6j3ggmvui8ZSaeGAW7gCyFbht4YW5kikoFyAnLDyW5AYhhG"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin-runes.addresses.RWTRepo in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Bitcoin Runes events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7Vfjsk1Kst2SLT2CRDwwhAhDcRoxEbzQ8UcSFGaG2ux3gDALgfhBQKYHjCW5SUuPP22s9A1GkLfz46LKxLWLuenFfVDWwVenojUnWex7wHug8us4fm9C7D4PtNaFg8JeGD5JR3X2mBdQFrWNwoXvdhSn5RY3jqLrkCvhWxchtixtrrCd47B8QAax6RjojVkDScxpi5JJPQinanZTUqBBCqUpQw9RcQk2QJo1aii3rsgLYjRJcHY9ztLsJPrYQrsgj9khurvmv7FCjyrLzTB2VwgKBbp2DvBM5wNeqeASELxrBf3fBDZ8t7iw9mMsrbmagiNWnEBuDPZ45NsRj9TfxFkGApyHABuhz5NjDa9CWvqHUNpC2LoUddimuKFD9wudfwJdoP5sMbBxHyAg1tKkbhQ6u8hdDzxxojrGf4LQy34BuUpsm3vG6h7mSoju5ucXPt3CrNrbH2hqoA1QcHCat9W4Aa7okdsK16wDwHJvfaF83ZTq99veZycJo8tfEdRetHFp9r59mk39LZiAJZkj5tvnfkAzqaSumDu1dmpX4G4hhniD82GZcFd7RVWcuQgoVrWuzBZenqu3DRt8CqWrB85jitJjh7pUJ8ZZCANmMYUGw1Doe2xhoU9pkCDUPBb49b8HM5yk4xZV7jCDS3puoMANzwHXrbb6hWrYy7uTvEE49HVhXfngBwj2sX6hAZXMoMEu51bzJetkdwdeoHcWR7B6quucUitfX12x123PiXpLxDcHPZNs6K7WixdGSiQiMqiD5RqrJhQyYYjoxanaWp38UCYuLkwsDN94dVYc1EbVgXexeDBfdsk8EmAJhzru4JA4hY6bvYUhHeSFBWGjtax8PzF8jeEJ7q3bBa6abYfwysHQpQfEt93ufhbgABP91EDhpDQt7JfkjdkDybnkY3EVTTsYyzdunT6oJnFyZrJf6saC2AzBbZmkkC8GZpf9ih1BzYeCDv8vXqhqNWsve4VnUQ5aHasP1wVJL6MQFUqva4tfPp4CGoE9K17SZYb32bF79823PXnwG2xXREoB8FdfTtj1S8yAyDkGTM9LqQr9DJgmuAh8z59cf3CGAfUD7HveUysaCUkzgh3wfaQkFKdfox5DBsvpc6zbSXK9Ftz8AZZQ7C1dKptGiPwKokQJtpTR63XznU5N286CwiDQiUNRE378JW9wFuyqGrPCYMJF1n1DXfcpZj2m8sCCoCwcc9LNv85CJGxALghVkLJbK9a"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. bitcoin-runes.addresses.RWTRepo in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Cardano events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjqQdpup7Gto8PgCQhrerdmcNFGUw39ZtGJK62WkFnvqY8R1qpXi4BT2R2YWXMRiLU4ZRpgg8ESKUnMPvt2RVb3AA5S2txbofXHZaMgCm46W6crztJx59RoGqyMwtBrfEPR66dvv6VHefqAWHboodbE6jFxiWoEvA982cVS2gEMzU5Qy1ee4CbJeYzjMr1rHXwk9rabkqHtCHQktbD9hNRLxAFE1kKGD3bDGVuGRNF2HvFXBtiHADdYGEcTJpv5rfWCCarZbPh2BmNBdZ2UuzRFs73MkUjwnG3csdD4BvvefpLFp38aErFCd48WFg3V28YfAax3GP5tFHrvfZak74avLZNEfCkpx3tB5PJptMHFVzNkoVVNZ7b8kedCPmi8f9UYD1qppjQxNaZvW3CCcnkxTpoHqfZbHTYQYiQEJkwSBg4E6As1wCyKXaxsfsHKjtWpVogUqKWotmKgg4wzEMqNC1TwMPxCGQbxsnLFEMuoWhbsxdFcdjax9CdxMaUR5cGYS2YZgwdSGsQquaCdsw89puvBG79s2fDXjAkYhg7o4vqshpeDxjMBxiLfjAMtZjC6ZyBwoqsbuDzCJkXLhn6xgo5SrfYN8dG7Bkv5ZWLqTB5L9L1AZE5umMkZgM1KxrxqwAWf3Z88Ka3dpLXsxiWLJEjX5mV4fj7ButA1nYgXccgaVWuzQdXnYcRn73nXQavJxtS8XaPhFrngYNKPtMh3vmj4LwvyCcyyX1LBXTsfZaKMecBEP38i6P6NRQykakBygNVeQ5nLc11rEd6y9MFyBpRg8sSeun4vfmvVzEvhVfm2CojuRZieWhJMQX8zJQ6cUS1hoiSbFzEmFVzBFAfcMcxVKx1TNCY8D1PqwMkB94Ttvme17GojZ2Xb2UNZ7KQ4gyP1AQTYfNZK5KWRGtpLQkmByovj1LmoQGcty2bh7pCiSvTQhSPicA3WXjwJMSBnHnEoKBcWyYJjj9eZNr35H9FaQngk244pyfDxFiocW4muMMJ7vgitDwMnUdjNz4QysV6rZUU4SLyAUsXRWDwMRYWsh4J6434mz7R7Bmb32aiZuck6yhept3hPTZW9aSdM9c4SZt3JX7iPWopnDevMPJcisaXCEPBdGVxhrzfDtPvGpbDskAq8vt7cL8Djd71o3cw8BrPsxaiSvAFwE3yVE5dK6AqNCW4agkoCrerdLawdNitTpC5Q2y2SJTxhJBWfFJgTv875wHAqprSDQp"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.RWTRepo in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Cardano events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7Vfjrqu7roaiecZfTVt9guWcQFr93XVSEDaVdxNG5ihgBCrGje9NvT4yiKa6ocGJDcPeWqSbT3pY8sBuU6FRjJ8xQVmpNPCyaHu8YxHu9LGDTBmFoBnAs2t82UDY27VnD8d2MQnnKBdhM7EKD1WjBGjD67iNaQrK2sS5KYVMotynWg5LVgfjvNyX5vfSvzhUYEgiadJCFumhLWsAz18VE3HHcZzyUvMu86cMxMjsDDB4adk5wF8p5gwKxVFfVur5S3YxNnnCGUv614KTigpxoWLuAEYpKy4yrgdBzmGWQi5oiVbqud4hq4n9BYUzEDT3PTEHdLux2s1V5xjs7n94EcoM2qmaHXA3DVdgxnnUBKRoETWugC1VE4GJDtrSNxu7XE6in8x5pihBdqMtegyNzwom7ehnrgm35m45wMacpQT5Hbj5iwd4e9nW5MPrAuiMiguG81K1GNL8j8QuHtgNFSA8vvnqr2ht21bCv722eaCBLU8xZEKBB8wu1YZhi8P2VE7rQQun8JskBeKxZ8BETDca75QvqBGkLLM1aZBb927wwjZaKTCfMjVf1RUX6aR3Fs3urqpyXzbJ9AqBxQ1UWtQpWpuHNsdVXmpB1zCqRLqabWWaLuaeJ2p998qRG1Mt1MyvFmSpcJEJfu8kgizcGEqX7PW4rFfEwgE5p3Dkrnvo57ZGcUtQA3hoi4yGkZ5ockGeoXLcW6mBbLxNrTB75BTnLhMSsggxPKku3AR749omLtec4Nq1Z8GPPdBnWGRppzKyLaLybd6Bc6coNoZAcQhUf7NAxG4MU3x7LditrC3SH7GpemCNe578dSBQ5qRttkhyiz1v9nBLcjgfhK2RH6sw6FKS9yb9PQCjro35MznTY4YYgYcCFzUXUnQVko9UyWkxgM9yvEkYEaHaWxUXHEpxuMkKNVozdpfGP2PpD2ay9vJTeJ2WN3162Vya1uYzMJqDUdu2V9vWTcCsFmTFbb5R2NjLcqPgbf6eMjnDPgv2YHHmVwfWYbMCQcm7RZtPpmf3pWL1bTtevHmJoKjuxrBNmJQK82kTMnQ9FFQXGb9w1YDLWt3qgu1CJJua2EuZ9g2aCVEvPzY2CCay5L58p3SvTQJPQrwV5kGK2MDYqmQ1THpAsoUqrGWueYxxMdqQrv3Vo6QwH7Db3fbTMzFAQFb9rdQyUJbgxQ9xJBpPPLg65fXhpdjry5PbDZW926Cq7cSzgfvsj3YrbCP4yFWhB2a"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.RWTRepo in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Cardano events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7Vfjq3v96uGaoQktTpgb5Q8d2BPTqo9QfTZZ9EvbpCBZ8W7mcqnTnT5rd1jWTobpF4hr9dGgZD29CY3Xc66yhKe88t6hCc91YTyd1ZEZqrmE3Xdvd4mAQYkAXYrWQqQhBcnPa49vfZ7xzhGa5gJjTsBf8qkpevCdDsovHaSKhEjKpyUxThWuQja7oDjgwq7HiByrS9Y5hNey4YExGadBWpHtnByiUyo8bPfwiyLibEksvMLCfHkGCgTMb5oafs7sj81F3zKB9tenGSAg8Hcn3Vnw6F64EXGUFNvkUTYwZzcADK8zJHeH5KgAJ4345NRfveCqGKtxEYMhj6hj1CbRFeAd2o66YTeMaoBLVXh8ZsAHfVyfJ9vMek9PMb7Bt45J1X8Pa3eMGeuHyNhtWUDtQAiiU6ztLXqdLd5Y9pEkuPyeA8UwziuPd45JZvd3t11RaDZN4JRgPJiEaAjBuw4R12dpnB53hkFGsrGfuk43XVR2xdkb6Cr94krKbbuuRQgosruQd8mRKSCCNi3DNrWFH1gvSPTDgSRMdot5poTVBQPtAqpAJxQPjZzHvAqJSYjhAREVxLSCXz8cTyaG2RmvEfrdoDmxc8nYN5AAW1sa1W99mieucgsymTdpK22cA9rr3VNjT7hKuHq8VbUnoKCwh8AMq336GLMsGHvpxpYKGpj3D99zJWrYxo2ZxiSQ6zFxLFgPuuBZkWbUdv8STbGJWWhN7Ph4EvbWkmWbFM7U5P5HJ6fjKaCtNLMpG54awnkaHT9fUjvRqHPrWcsw8Z5VRehte5XJJ5GzEtS3GTjDZU8hQ2y8jkXJBiuhd3YYnGmK6N3NWNEswR3zJFH5CxDw5mwHge3grd9wtuLGeATT3Wy3DTms8ErD4mobUkBXiopsd7NRwjDdS3ztu12YGQcGE5nNfCLqo43Nm2AiA8wFYWrpVrr4gNDtKS677762MJDeU5eUHKY4PCBjK26cWeia9qEoYQm5kRunyW5PkBpKYHvqMwBxunZnr6yRUbQib5VwcYgymM7WqqmEvQf6iTg5etuiQs9vX6rsvqRiMApLhj9GriH6ABjyj6Miy2uwg67fXyyMBuUP1Fvi1vuqpyYRVMCacMcEdGYZJheYN8MoDeYWC8F4xSmsx6nMi5WE6Abvdk3D4v83eYuXkUnq2LzvgNE1PQtQekmfGWxu8xDvbtsSobUdiqjThqwnRLYTJeXpttiiT4mMJM2KN2euYboRWBn"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. cardano.addresses.RWTRepo in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Dogecoin events (4.0.1-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjvQnMGDW2wMmgiKipm8uZLyaTHNwCKDHn4aRcBAnPBvq3xcALyYZc3mbW6DWdcqn4xNjX4yVQtKRcKRoXoAvYcuxTVuuHN21CnFk45DkhJb4FcRfPCjzkfd6FLQdhajzKySxxedxAsj17wymSff9roN5i9jQBMfGtWxsi9CHkyQfcny9J6GNrhDKqVQpNYYavqsZUBxTfvv65Xx9iGQQ9mJZE6ZMzpBijfieJynjEF8UP6M4LhutDM1ncSBShSmD25Xa55ufWsH2Ez1hGtT5gSfxaE65QQJLWFSGygYJvzfiXfCogxdArQobGQodb4QUhWY6k3ihC9cveKjeJCNxdAW1Adi3pbtqkCoRF25G332h29av5g4DMaPKKq5kdR4TSa7CV1SwpthkBwsYvQfoMHQ2ST2bWBEAGTvZhfYK4wtzkj3Ty7m4i8oUy1pFTHaWhEKCdJx5sqgys5iyw8vnbKujMZt3DaVg9oFzKphtKVyxFpCFA9fFhJWz3X9YEoAi1osKheCh73ZrAZ6vz63PhuLS1LVVcQ9M3Jjhky9wKBEDTEsSZCbwmxBPEbsBd6aHXY8L2dC7fmfMFLQTXXXfxfU6ghMm1YVxn4xq5pHe6WeZvhfpRNDKeWeFNxb63RVwS1ax5992EKs9Q2FXhumiDe7VVBqmpRY6MUhr4yzyThiyvbXQvHiuCi4xjroSRvcZ9QrBw1VnbxASsXwzQASGiqjAXrzDFZAw6n5GFqag5zP3KUjgCmm9um7iTff1rNf94p8sRCaS9REE1qhdkPdvdKBTRvqrMyrWnibRDLpmWCco6gaJjfspe6fwnQ8w3MssL8WXiM6Z6jVpsVSU5ZS6nZYrMCG1Jmq2ev12W3orNvW4zoRjc28ACTjxnroFHjD3bpEUSHdLSmvwRGqwbrSs4mEoKhuV8ivYq5UThKvgL8rEpPJXCgxydpQhpCSoc5B9YaeKF7Wd7g76hMgfwFuEFboWaQeL9GJWe8XoEdMiyUnzxKnKVQ4W4TZ2rRHi6GdK9mhQhPdcFsuUNUa17qagdvxktCNyMRsnPQrbiigvjJytGqbb8oWtBwLNnCiF3X3RK3wmG8XFFt46aUnWdaV5sy51T9DadnXNQCSnzjFCqJHEUa6FAnQAESubN98Jzkkrh1wgpUguDcDC1xNpsxFdn8y7u2KeFss24Cr2aQbut5HYLuhGHsdKyX2Kq5KWttajyKZKM2oJDcf2G1Vd8HZY"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. doge.addresses.RWTRepo in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Dogecoin events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjvBDWyLfD8geCzo1GRqMaqJxSNReQJgeW9cwAJAjqPmqQ3VNRsYHNg1o5np57FrnLPKM2fbEp8uvtJf6LDumSVNLAcTuUKsav1fcWisZ67ZLsxSGcDyq6VEfVYmuG5NYNpcBFwaSq9hq4XHnTBFxVCnreU9e1qufp1A4d9WcUdRoRdzdhn3fnvEbzyk2X3uZFXLQ2Xxf1dEAm6hdTiSececyjjziXxKrCJJQp4YhDnfPwzzEfKu7Gsfo9CuSzg132AuUgustBn3gXuF2kHgjLGPZ7oBjT2YfsqjDuwnUknXcxZ3bW7DRsUaLygasyeco8wQ9479jW6HoZ1X7zEHFMPD65pmHBNDTDBvVYrHQZRh7L4TqvdiKB4pxSjh6uhgFscPEEE1SWFMPjtckFnmvzvmHabysRgkdsJPbf8Zs2dzoFNTybEMwn14exAcEfxvHU1bMGjLRmnTm2Zk61EkBDB8LU7NDU7zNA8nAVQZL5Pk55TaTmiREWg7Gu4qcZz7UL7z433rqS1ERWb5nyq9HtUEqvvBVQ2jtY5d4yKozVQSgnJ7WUximeAmxqBTwdtWMRfARHXSGnsHu5AzerHAyDtJ9TCs3qhksJwJ9TmioGeK2s8Fent5tXS4xZCB4BqxCMMYKEMJ8wuVuNj3ZL2ENNsuG4cUZbfhupYNHAp74tFCxadHnPJWPZs81khze77HKK3Xjn2Q8HGpFLYpDcAnfBMLSXyYZtCavUNNddQPtxiofabs6BaaTNigkWZKtNULfAX8Z5dqJ3T3NnZq9uxNrWu2Uqc2aKdynEwwusBxHZ82zSHy91uwLHP3c9G85ZWWq67pC3PwkyLgah1CDoxjawTAT7dYy6h2rH2YV5C7a6qs48kJyv8sLx6eoXKY3feEkpkcX6SbQA3iAU3HjEMophtCHgWXhW6VVBkN8CDJhfVUGsv7XLksiwXcvHUHGXNb4EnCmpET6ZEyZCL8LyqjU7gj7CG7LJUe3nrqqGgvt7rsnxatqsuW1r3ZbbfHxn1YCMQu5nMBWetaVVzDF3xfSjTPG9MUvedtsU55U8X2dvU81vPrQXnJWy3wSZZmrgtyn25P8ULaKRVYXDweWUZ7rFNPkBWMCaDwozWKYYHzsDSk2kC4nfAw2tgfVfTCVbLh1eThXUqMvXE8ii6rx6bGsAb5vR2G7WAPnNKCW2t2c1yB2Mg2uL87EZjJiGHu8Hk68P4FwmStfr1gmoqa1S9L2"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. doge.addresses.RWTRepo in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Dogecoin events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjrTZUFcQdd7ThrenvzHF8Qk8LKsExMvVCbUyHNdQXRr5zchS1udkw5Hki9cWiW1mYjiDfTwMJAxSWvBvoW6vbTd6FDjWqZ6Y3cxmotWeiPR5AEUfAszPatsU3gZwhSW9FU6iRnEnjUhZRAxT6hCNP1Ln2ScyzKDDUJdD91rFfjKwkr6vjd2pjCJHUx1NqiSBzrKzGtmHX9GkPVATrko6Gyu8cUu1zjAwog92HYxnNTmgdkySRCxdYZwK9nrYU4yDUryn3a4nd67bs2pxnhmaCasCCThkF8KnBxYWhoFctVDo19xDAN5Y9je71VyHtYg9sKHkNQsX9EL87FRUAuJk9kkK9hdUoi3F93MowbzAZwV8p9MUsN6J95QFT3gDdfSsGee1GxxUAyuzzVD1yPM6Vd9R88GsyjPoPFfgayrP6WCu9X44XRnwGsZHJboawqdusESpSLsY8f6nPGqFwYGLWTtBJHzbaoLtpkuEXpq8U8tfnnSZ4cUNGvd81oUMrLMUvGVbTcJVQ3dWTQ4RkoGCyvfRApAAsz2uWpozGKJBjsXd1jisoNUCP4AK3R4t764Sntn5WJkvhuPtfCUd4xhiwnuYzEWqzhmGRUoBD5iLc4bEVE7hutAonMp6vk1YZz31xAmmjAvTtaDYu24kBrh7S7uuJPoPHW8KsmtzBMSnWNkDH9eU53uqATab3jvRxHsnZqro5rvFYkb5xNrjpuV7igvZFebqEgi52T3bncQSXy3fjtMg4mWvDa4Su99bfDKywddjp8MchJty21ekJtmfwr1hMT2oNeUZyQfDYJzB3uCm33PdF65fsz8s5RZFsAUYZMLzhHWpW3fpyHSsEqDo6Ca95dbkqW3AYC3LDTgmLTBsr9Uu8zMZ8ZFBKrL8bo3WszyunQFZksALeKiarAmfLVeDcWJJVQ1cyrfc6ANKPu54HmAUShu25PkuSWEt6r1oNUKWs4t21nEuXDNUfCcsRHU8awVt9YT8WK54XK3B6i7XTRtz3Qehu6uPnURKoZP8Hxjc8oJ4u7c4PJBC7Ga6T3khQBHucDARBD5Vb3WaLRKxsdY9PF69qD2gvETPxS3mE7GebFLnYkE81Tgwp6tvrkv2nZDD8Vqa3z3PYjsyVGCA7CVs7VnNnyJuaAzru2whBLgf2wUVLzXxWix6MmJ5dn9vjussxddzNLXCjvEQ1HgKMXGbJP3K3ZZ55qmqjvXwz3CPJQmos75uNeKqbFmE"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. doge.addresses.RWTRepo in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Ergo events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjrYW3jnuz2mPwr5M9k3deBwdc8UnAv6JETTQMUYMZnWJ3cCFYPTBt8xToufqWUWoC3NUdJ3tEsgkv1Gn9in2YmLbYwMiB5BYRVyKyP6MgGbJn4zDp71X1RzMB8V2VCSFjdrtNCPmddPGrriyExYbbV3fgQwR3E6QvtyKRnVLRj678NxEnhCcfz9C4q9KU4DKSgF9bHaT6sYdwSSxYpoedGmSHHu3Zediy2BDGnhS1Haeb17rNerVs2bhYPFWDbcxQwoFSws2pWWHqyupFaiYWPtKrkScGdkNXiXXeorGwrSubQp2DcDtVAzq6kNfYpZZCTpT3mqB1kYmoZ6X6pLZoQtx6rbEbYKqYXcir5GgPp7hkR8fgQQRS2gotb38UpFcz95VLFU9Wi3rtS7xcmn6YrDSq2Nq8u1t1tihm4MALBxt5oeXXsBjCTjzpXBJKbuKaRPwHpVByBzt3jWUExsaaFJSARWDB7UaYmFW31XKTv7WQbd84QgNiuhsefYrm89e721mRWVdnVaru7kyuAvdRw79Kvgi83WjzD88K3cQyXKruyH2tZ7YKdgJkWeHiN85KxJXximwV1BJdeJGsGg5CXRfCJPsi41v2fw9F7nr75hycfa11yFrHpYmSHSCnfapMrKcH2ALH93yPymVwZPkn11UbDsUodhvjTRBcu2SWVjFqjFUSkpyhc3XLXWEBY6sEEDi5FJL8LU6DLpnuYgW94L8isvUWF5Ayrnxtx6YQErW2D7VbghNBU3GRHoADPQ1GmLi4CTRNfkv7FewrJCY6NTGzNZHTUUjEhnu5GsfWRyGTobmE1n6JbkyA1iT4K3X45HjMkFFd3H2fpW6wj5YD4TcMHXDBwcg5cLaWREWDAi9PhCndnuHMWadTNVCTfD8CSaNh58q8zXQLYwDFCtF1QEtqqu5u26G5wA8FBJT5bwDnKPtb5TsTFJBHyH9NXxqxPFp6fvj87N1GpKiDYedZ1dQvGS5yrrWRp89r2FFAf5664iMz2YYAExrkNb55HyTaTnQtXaudHChb2KtLYaH4GjaN3S1SUvDxgGXyaBP7cemrGmWuj9r2Uzzdk2ZPvjtXmMRW6EB36n5zfgE8mBFVmRW2cGdDpK6PPm4YV1yFKeKoJZmWgnTXzke8GU9SJAoHUoR2j98vKV1RiNXpXZro6nQijxkkoqdkvE2W2bFQfyCmeVnzS1u2TBEaV1hCyA9fQh5qv5NYjPz4skX9nC6"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.RWTRepo in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Ergo events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7Vfjwf3acZhCz2M86obPPg1Nuoq6vztBhMXrCpmZuZMsJwU7osdqxUy7WkZHgAfWwMPap9Jk2h4HRJ4ttamyAEe5KnNxGQMc9JfKn4saYXGMUo1wcqbVKYWmiTEwMzD4cEysykLmWK1uvaT83d4Kj5Vfq2vWGQ3N5rL8SXxYUCxCmn4Fi88dxoDEjbCBt6zGAG32CDroLdr5GzY6mouztmFsKEbWmpZ1ks8GgFcLdHhnXymTBLbHorT8qSeu3RwYVt3WePzJT9etRCjDGxH8sJnaABqQzfBiTykXwERFfpz73Vh3eJYanzJbyxdVfHfMViLFpVpaxY9aGPh4w3wZfY12ZopoRge1sRtcm8wpsF2gpJiNQWmBBdYftrAj7eCwyDTkUzu4g3DmY9m2xNsQ7GaYFP7FhM3CrA95beG7XjZxfYiY56aPTdvdeg9pNqUNUc4TYT4shWTUoLuPkfmwtgoLw1ctbF3JXcNWuuGMiLV5kUAPo2dqbc6oRBQRxN8DekzDZTsCndEKBGy8cSw5bpjrcoJrqLB6mFFNd4LYDkgi7V3Zp2BqfBETZXsDgLgsFPb1WUDG6GUVm6WqHg9HbFkQzNZMcDDFoVxWZxcfeXBQwH4akRJbHRhYvYeMHrt7LXk4KQQpsb6FgTPgVdjxcWLYTFQmfWEjFRC5PA6ineb3B4Q4KrQ1BHwaq5hngPcGajrPpdfG5x1GfFx4JTpLzuLnDrqx9SFF3Wefzoh8njVu4D4k1xv8jfC6aC1nLUG3AcLzV3pL1RWXsPZKEqTwSReeTKLk7AC7q7MFAMtFvgdBJC91Snr3Q2CdL1GhTPyVHSrJdt9aT3S8ZXy1NWN5iM4nCqrQFvMcAUqopzWyGF8pwowRcu3wdKFrTPmNHAsJhk8mffsiZbhQg2i3HepY61eA5pgAgUS3EetDA2QsVNJfDSRWggJkBwC9CW17tWschs9rYZYPCstUe3mgB3N5tpvY6AwxrXfesGJFV9scXLMh7amjoGy3rDGNJRwg3ZGwCNLKCEv2KjpsUoyYyhbGqo7jYaiH4UFyCUUEvxiqAzvENsAn3V5PtcYf9Diof66B8Dj412gW71YV1if6gMKVb1Sb61ewXrh9Knx5EXDSaxRCcSHRQQ8yyibaBXukCjo613yC2tg9EZNouJuiRineqt8u4CpADvK8Lgp55kvf8V3nebNBtCs6bR5U23qeGaU8FjJPgF32NRWt8woW1ZcVJQr"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.RWTRepo in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Ergo events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjrFCCUbum1rX4cVhE2wg3cwTnThjenGgXZtxEUG6nuXgqXn944xe8PHX1C4NRNEBqjAWwb18aqg6Z32fg2iyybUe2cF4KdHRNk8LD2VyFtgA9A8jc94GGF2DKveQLrXFF2FiWk9BqiFxykxfM7SHRgPmXQZGvmQNLE3hMKXt3jx9HwGpvrHPtSeDhG9NgHyfV6WJBS1ims4R7x4dNnQnyBXmau7ybSkZwjMqcC4pPZYDjsNnMY9ywzp3y67384rvrmqnrqsFLZeD6E3JPdQgM5P6K3qZ5KpAE7ZUcL9BWKwet3j4AKY84K8kPUTVMmpRs56oZcMbYEA87d6MyXxhs4G8XUe9DGxzjbTQhtsqEzyBWriUNyXiuhW3VHVP6D9JSe6myp8Ewa1amuWf9P3tMLHK36Nu9FiJdcqrWMHFY7JyEx5Q6kTw9rhDYm38JkUnN7uHxdEhsva5BQo1GzYZbGHWMErPaBS7vU667q18ms5d6dZZPKXxX4vcZwvtj1TRPPqb92m7iSSGEU47UPzj5SXj2rsbNbbqoprfBfttTQ5sDriBhSEc7QdG2PBnWuXsVT761PaFjkp6bzAS3LHsBFZr5geg4URNRuHBC1TNoJLcVf65yAEuqnuC28Q9b6UsC2d7sfUVBoR891xW5cSRuL3zicjfwWE4KrHVEVePKqxGDSriKHa6E1sJ7SfSpXtSw2XFdpFYiWNC7hqK7y7PCjTJcxDw3oedvEeFwkwroau6MntWBR4tQMTKNT7XoXS4YFwmsH64PS419oF2qcjtbgWEfKHfR7wCHTXzZcYkimNirXCqVgfJbf3LdEvi1DYLnUurQiaXh61APvrnWmfhJpfjDPy39U8rXA9W3GTr3RrnwTDDdGpuahGTdTYrUTE9i1PznFRV1qCFzZ4ARwpE2i9gu7WqJiiXyBjjzusyxHfvBZCA7uvJkrYT3Zk2yBCTfv22U4FrvZpbsm3z21aau5NJDshK12sz3cdL68tx1SVbAgjRUBxLTSLTs1cEwZCayTmkLQmtagLLgm4MKnu57ye5ju6sR9Cp7XMFpV6iW9bkm6YtAEe3BjhndTnAQmWG1KQ9Ra32MiExWjQa2hdiPsXTWUvLoon3ci5S22sz5ECXB9bPZLdmUNRifLjccNwP2f8iVspmkyf8jqZnfu1wVm8AmY7odcmEnZC5k763krgyxCHzefg8pdGXV8bF9oc58J4B2bxCiPVi8Wq7ATLb"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.RWTRepo in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Ethereum events (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjubcLArFq3qwfTFsMrnnGtHHa6L5zLG188sCQGmD6jUsTXAtnFxJDKVCbxZK6GZpE48uyuAvuRdkNGgxLDrpSdz8A9qpCjtDRihMbtti4dfodHvakq3tCGE1DyWCCcA8YK1souA1r411yuCgrK2Zd284PmQxAQBQNzE7wMchwYVJst6aCZ6RJAVtFXuz4bGcPTrEL7TH6vcFmMUjASJuVSqcHhPWi9ygKNveJHVRkutPCaXYmW2mHtjbKCAzZFzyem44p373TAALFmPuhQWAwrW6d7JyQjG9pB5WRkyAtAyNBeu1NVkRFjyqiHpRzM8bV3MQKK52cqyUR18pbGHZxaQbZYDBMoso1kNbpw69ojfTM8bU94SrJJcWGZsM9GiBHNjTtAg6MJEUudrSQZq66yU89jwfY68DjMGgwbo8MDiL7tKqQoDcWiAtGMM2RZnvnPrGftheNVyn5PrGNd3i6NFR3QQMEmZwjopJYyXdGDN6ma8VGJRx42NpzE3xCUayjPrStzk6H81zUGXLuUvDL7JBfnmZpcDXJYEri4twyjq9uHLtsbBXaVSy1F88btVNBXxLTdEtSHYUHen52eY4Kivz8JgiHBdw9uMPBHEGY8vPKNgSWkoGYrV8feVKYtqyudrJazjuFaLC5rQBWrRhCKhjRjANezHqKhLQfZCYbnZ6v28SCvhZ4kZr98Pk6LFnHoxpjwGg6DkmRbbvFcfTuC7CAqEoFVXmseQw4BqaT2uekPSEeVhEjHmJs6AziAmNS7RiEf1wb145g2oBraSzreEt4zBiXczrgWAyzRt9jVucdj2GGKSUqiJFQ4Knx97EkKgm5bocJ92RoSoWWC7ngGb3uSAycARJsN1aYGyjmYsTFhj16fnPs5YZJLNwB3KmR9rCb9inQqHVtF2ovqjd3XvSGT18K9SksYXTZVVoSNpJKAppjoTZXkBaGjPXMD3cQVdV5K4E3hSjNFdXKnzeoRnzD3jUneASfQ75g2bif5gExhEZmKqBZZTiT2iy6pD1iroZBLnLGD9VnY1bGwzKXM3rYcbtQ6SNfLjL7eYo9okSbfkKbWCLjgahBybK62ZZkAKvGtJcEds3BbKgNs6tKJbwnENoDrBoBsWcihB3uLNfuqoGuANUFSGJhn63SvgSUrPrqnkMxFKMxNbYrcZD5pPP3FnVgYY7Sg7gp8i4UGLEDxwri3YV7kLDVYkidHkFqKw1dyYKtmwfZGwTmafM"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ethereum.addresses.RWTRepo in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Ethereum events (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjocUQ9dYC7T8jWD2zN17445nfFyKCwCJvJhbdjBL5vuL6otxH7kb1tozq4idoZjGnUyJnxMvVpbAY67BPPbnvxKcnDnRkTeVZupDHtnHoK3eNEw7Kq4iu7fscWaZ2mLAAvGZ9xHBSCfiMF4QA2tttMbU9xDf1j8oYWapT9wG8bkxMyihvak3ZURKRPYoMpFnDn94yUPiQeJcX9anWs8ahYZrwCeaJu2MgpVQQywHJjZ5FMnTHWG79NQV7YX3dvhsbaVx7qH1U1UeMCfZp4R635frSkuHcNodXeAHYSK8nNcgnQ9CsJ81xCs8U2w1ru1JvGUE34na5d6HRD9roQMc9e3EZjTt5oi5fkS5YoTSz8nA6VBWwHh3yYvCzcoZ9M4s4xtmjyuhaP8v22hKReM4YNb2RR72FzBbbHGsTXHz5kB5X2RHWpKErmxQKpUqpRuPEWh4CiKBLyvuqfZZLrYBNu5nHHzHJ3qyXNr22GDcBWvQDmiG9fPECjhnSpB8AZ88RAe3ZnRCVyUmEp8av7d2vctiL3We9cAKzLAF2GJJcP1pJWbEQ8doXXQ1tQDJj4WUTYnke71zyfUx3yySyxexZgPUuapRetWjMMngJy1Sdzp42Ahv62cSXP5QmYu2e6tBhkYn2j5us9LoYJVok3guNKP33By7QndZ7FRp3qi2b1QZaV8P2vrwbXFpJydhgcAhkmygzMafLWdZ5qqbsv7xRdnANAVsuWex1jAPbeUR5qQB96948CQ9dzA18kRvjT6EJ9Vb8vxvV2RtThCoSHHcA9GKN54wMzJNEv8Yk2dQK7XstYqRy899BwjhzuPmi8MEk48AiaHB2x1BQ3vSvq6CFSKynHzfBbchMETZhosmyUQ7kht3SGX7zv8fyzWr9JcbCy9FjQpK8sL8QJ9Dd7DPjNH1NFwLMPwmuHPzwZ5hjfEQ3nPsjEnM2in1rGzAwSVPE9biAeTYrHH2hH177UQvD4VmWxExKfYiNYU2njxQMnNe61wf7oMXR7vTuy7yA9GboD4vscfmQzR6NsCktR4xobDt8UXj7CeXaPG9H6im94ww5jgei5AQmJDT2htyjmYCkQE3AxyakoNTeTqqw8pBBH1xJg3rmHABnG3nGK21f1JKqEPyfbZP2DZG7E8VCJ7ZG6Lki7WdWzLVLpDPF8A1A3fmmpMcr436YLnDfsLWFewQ7xNdqZhPpai9J9b4PJ8WK7iZSFUcxF283dfwDe85"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ethereum.addresses.RWTRepo in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Ethereum events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjvJrAdtYZ4LSuHwHtJQkZHeBh79ESZRHZr4j3ksX9eqos5rystqLdHC9SU3Fxtu3P5guc47eVxw1FN1yDfwgqPoH6Szoh4VeVKpLNwPgBkzdFe5mPsnQeUeR8uonxtiWZM12trS8foEpNHEFXwBni4pLRdWtvtmbfdhUAj9UbEobyGB7Hm82xMGjYEcJ73UtW2NcET6z6FJC7bC3R4JX8sGx7Kw6v1bMx5cyH9DvhUywwcbKgnigkoZprGqTTf2dGKEr2Ng8vB6MhWgeXjd48GpjH7szWuAy1htvUt7wD7BnHwFiCQMiR1YD6Kqug7esjTjo3cuvR7nSvvivutjKtf6Mb8BTiEFPh1EnXZ9HNtcPMAPeo6ZjydhfQRaiVFJcozNfEKko8H1TAxjoc4A4kbWHrmZyyyMKQcmzQqmEFx7kAGSMmUfZ4xU6Gsp5htiEUa91VeaSNB8cHNeaz1Ev2cUQzVcVKVciEnocc8uyi4hY4Hz7tSjnNoGPaSnKp53LFXFuKgAt9fT5z9JDxUZ2tXiTrkx6VwicEnXa7bD2LxgZCD2DMyD7P7Lij4WCL2UVmGZ7j4rM2fv8owt7y3C9QsQ6WuZ4gwZHvbKv6AEV1DNbsEX1MASenme5jeFKnfqX8QbwwJPRXkaN5wSKwUuPohFmH4ZGxeve5jp4WUVjGr65cHF7r2Y5XDakq73xr7KGX9Z22sjmPPmKi17y2GExjbp9ez5kGGchmFdg8ZtkKuEUGw46qd8vgeJUfkSa8waGXGih9PbSfS8RmAZjuqrCv8dPjozs1DemQosnjsxZtZzgWC85a6QZFEzYNKbUUA9DtRsbfsJQtKVsvAoM85QjR3UmoDZ4NNHYkE8n2EjWK43TSzzVca2kQqjMsMrqVSdCrwd63XJCZYuekfQ4Pj1MnR3wd7qJawfvpAoEBhEFMLtrP6kbGzPZCtKjuPd8rdhDFhB3Cm9ekaBSxHELZgbTdN2BEaZzNmHC6F2RTcBtr2vW29bYscrqDXKkfHv2JJKxa5LJDj4yp8k2YTBJmoK5mzNUARdmub5AhPawNDuNhg998GRuGQVwWfJSfuZJoghzUWLunixJ5UUT91F8KuFwbVPxYscKoR4FSURJFprZVdrzxEbQbpRSwuef59fLnYDKq88pXDua3MXduhS7FEP8tMcxFJoU8xZM1A8HeLxdbj8x7rKepohe7T72B2GMDZrE93sZJ7xAnNBEWpp24bbz"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ethereum.addresses.RWTRepo in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Firo events (7.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjwhkmjkzGy9tn3QeW2jeiad8dASLj1HMBsmigxMjzhzRzswz2vNmdxwHpk2Lh5S93Yp2VWGCWXWeujwpAZozn4CT3pUJ2o4mY7eMoemf67GTQvBxrkcN2r2Ht4qrarU35iArmBHb1TZYH3KjRLQhwGw68Y423MwGuwiwNR4D7UEXFWiTbeKtfDPT2xjLv7DRC5VJRajz13m9SL6MwDvufWAncvHrEfAu7HRPQVSpZ2EVz6WEnNyhhLJ4hmsGRhf3rRLkcWo9p8jGLU3qZeZukcwtAXRcj75F5MLrkj8mGEsCCRYVfXGpQTiRSwqrb8y23qYCkDfa1o9nT9EeqDXYRuaqXuipaP1qm4PMrk95QsgD2qGtvGW4oYpCecdfZy79XJbmD8GWwaRbzVksbdp1fRWJ1Bwd5zyBzxUeU3MNe21uhryAz8rvi2yLfYwXnkBGhQtm5ZVZzsfae1Ag2nGnFAkvJWHafNNdqHBWNDrhYWidEANCwXoa96yfbWeKXNLuo756Jsjy26Fk8nurnUXLGLe6BmvQmU1kCQQRpThF2bWbT9iNT4MiaaDhZTHoeSkS1TevLD4LfQCbdicuQPnBVyzGVVvmDZmbE97E79Y2Bm8iurstothqP7TkExbTET8TXa3r1gTqZC32wwQCFCnKaHi3UEMK9yd7gXkeuMaXftDF4evvxnZsp4hehbLpdqY9Bn4o2qurWT1EeZA4C6uSzmBS8Tu6fvikAKPiyJq69zAgESy3AbtP2Whw19AA4CctQFcLdtHaefxwgDxXqEDN2hvHRidr7hF8QcZrRHn5SMojSSCULftwbod66qseMrf4cZy6QqgAvhbnqkdNkyNnszJnJSTqBG12v4Xi11bRVHxMDvLMnySrNS3CSPcXv2uU9KnhcpdndfUazRzNbuaFvanZTqL3WuJXjFoUqTjhREogLmGYbc7Ny43SzJZNpQ9uaXuuNq95TRpmnaCJz64fGWMWzK4fXuNhKDtdzo9NUXAP5RT2YEjMbBSCGLiZFcYkKeJnSsnspjpSRXPZsDBwWWP32URNMXr9VUakUtEAQdgbe5M9DxVM7CjixGuBrhB3jmQwpctxfoQK23eNeFV5wZi7uL97CzooPfW877DTfoDNMkgh5VJS55zJWJDC4wtjvwXPUNAuL3FReLMX2zWspzEFEJqMft7ggYt8Y5nrwsDQ3oePkGnjxGZLFKJieDC4ajq1Uzes39gjPbb42EHo"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. firo.addresses.RWTRepo in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Firo events (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjqtWH639DeJ4YnrwG9LrEpNWXBpdcJyNvZgPxFfj9aTvCzaxJ97igftx79ZuXvDGWTJgJe33dyK118mYFAARTdzkbANbRhZoAaRfBrexjW7JLSdA5jYaz1nisFpb8xYCGhQPauW6FUguWZhHqwCy5jBUszgCQ8vHb8jQn8WgVRgoSo2BQHW5iZiUVWM1DDU1hSanuiJFsKFaBR4CqJMGkPFNWVxukg8TN7jeyj51FyKT5wHU1qQ4PpraMHuaWWnD4gGxVgtbmk9GjkrPWZN11L6qMYaVYvB4HZEHoqAxkotnWAM5yjRfTE8ffpvsWxWZqxKuzJ8upCtBKCHCPdw37Ho15cdNtTEdkRgSD3WR6PKG56w88q33m7QgWhgn4XQW8VFiZDqENFwHin7h3UVTd6DyaRtUnC1a1gde6YBkiid9cqWhE6Ymd2T2DogWWW8p5rb4JuYQkxPf7dxU4PZNBRrKNBYd351w4sWnaK9y1Z7Ku2ofVLvEeKES2uHkui7epwwfRnE4V1rpLAtADFVqEbQbvc1CLWMyRhjuyV8rUvSph5sRaXHyaVBKfCmupExKS55VXwvQ4jfj5YCHYiz3FEo12uqqPtHvkRhtqC6hC4o7XsfeWz1M97Ad4nGXViYDbas1tStHmVBR8u4uzkPyAWPmQgQWx1E7vwyBNBANERoCczFfcDFs67KucCj8zxghBdgmy9ZAHZ9pZsYEpFQ9yvdZHj8s6we4efZeVkWjuvRJhu1AZD9Xi9PvHXHcHB3tyNY7th5zZphi8SKbVfsgNLZgK6rojURWgok7TS2hdqMsNL1j6AoqdoL6iDmvx9LdaL7gmZFMLU3jmcsswdLPCR9XG5rFBCrSKjeXSaYwq6C23GSZWaC5mjQfyj6orUUs5q3SPSuQfVSxZZ3tH4gRuTyKkZdoVP7naMZNWXSDTrCHSPbEXHoQbngHx8szhHTzNyYKMKNggTtSnsooFt4RwJ8a9JcK2ezBte5gjuEEheepMC7XqF2cPGtY5hY4dnBkEh74EEoJuLEDGwP58tVum6KTjcMEgNm1psSry54gfbN5W4Vac2y521o9FWc3Xncp1rCJCEqUSKSboYeYMY1YSMBuLdNLP5nXmkZy7W7WiYj8phKs4JxiFUyLFFYLYS3yffPRWgCTX1jTj14NW28111jFdjmdT4PBMT3v3PZhhtcjXfWTXwKsDFm51bZDDiXTSCMF2Sq81h4uosQ6LCGe"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. firo.addresses.RWTRepo in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora RWT Repo, Handshake events (7.1.1-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "NY4PEzZ7VfjwPeRTBJ6yQhB4LUXiZZbU7PJURZYhNmQpbqP9LEw4FWJKwEatCZ3D9fnUgHYeFgjfqt8Xi6uQdqXdCvoF331a7z8Bch4Y1URdRefkZ4yydoLwrsBnnM1M1hQsA3DPoaY8NG1qy5AhvgmNcvR6jxpuUA5JignJVg9KCXR7ziBVtLy8whA2FYamK3PEPrhrdBGiQaNB1Ehi2P5z5URN2Eq2MgfnfQLGNdis4GePuk8Ae7wtGqG2bD1aCFmbGQBCXMwdJzPMJuCnWGbXynBJodd2JqT2EqZ9eqxHrYVYvtwqUQtTyGgqwBFXwvB1HviX4dq3drsBKAo1eZ32mfgjGksbhCzmhk6aXKHHqyzttMrgekfKztL6tQDfiAe9S8MDjb3zU1yCXHLTENsvHHENnW1quPHXzCzcbjKAZ8ZfwNdkXsjrqgSMYWY1RnZPkFhCHDq14DrUXDr8MMuxtSNoLBwCVhTh124S6C3ywCUSzZPAu7sNX3ckXfyn9qwZKi5JuQbCDF7cgCNiRjF9aZ6n4wHk28mrLbWyhq7jpu41ZN6yvEix7QSHSVABfWLYqydSUmuByeiawndHrmYJekpMLJad6QqmQ1CdTawGUA358hguG2F92HL6wdsiebHYMTpU1qshTHyuiHvchMNEYkGadsqGKa2MuLHw5n58ERdnRa6ib3zDfsC1n7NuYTqL5r2FNr2ZHaoufyrRYfayQinJJaKCYKse8fDBC6q6opWAK2vtvRXpF6K4jsrEcZuaSvGWVj359gvnpYppSp9RBaKJYeDQzSzqjkKY6VZVqSfFypdAg7t8ALG5trmR8DpRTYWVSDn3psNymvTvWYhxUZRPXnKx6qxt8y77d7sRPNuhFuYsccoCaBwDPTPvZxMNxjok5qiYRCDSxHPhaVAf41ehSzX95awmQCJ72xLVqNdikg1G7t9Wojttxsh1aobsHUazA3qbep4EgCzGcNxCLPWv3hJ7q1CemUZpaaohST2rq7seb53fCSwW4ib5sX76vddqqKv3QN6FGagDFtwUXAzmudw5AUnjasdoKkBYuhECVwD8txbz85kdGyW4SP2imx36haAFxYQY791NPmQLFGdexFdTvz7EkFzZ2Qzw2r23xqDcDDQkMFVg76TCkJfHK7ygp9dwRcUPDWc9f7zMCHF7vqypnpqpKdZ26RLgHYT5ouiMSbRhJVy2cLrU3WjhE3XrcqiC8PYkx1LdJXwrvu9hi8"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. handshake.addresses.RWTRepo in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Watcher Collateral (3.4.2-6.0.0)",
+      "kind": "contract",
+      "match": {
+        "address": "ChTbcUHgBNqNMVjzUp9HtAxHMFLTWkVzMDWgkptiyNxaQXzwfEjEoUjXkcL81JRowPLk6j7UFSdUWYqbnTXJUzT9tJmiESe4y4e4QqHwMesAzFMmT13oyrLA5QZa8c6ySKeyVQnVnDKDJp92qhSNWrDmeD6n9ca2JSrWFpdYhyzfiPh3zvJk58Mo61YNKiKoF5XPRfNabzZgsm8fU3sBg7ehYrGA4p385HQza768HbzFNTfuUVa8nuuEVKzWbNPfJPPyGaHy3fCqQRaUyRGQbjg7rk1c3eb1Fv3QY4BEJBEmBcGRTfLTbatnV36gmFGJagbjYfRpYvHoZqkEzgpF8JBtcE9Jx4DwnxD75smUqANfMwYctUakhgNdMBv6gJgL7SuKnWYgYE9ohptFf258UjLVfi5yN7nRhpSt3FXdrnXbAZkL485ATxViMeC4Mz4MjMTftuPFFE9fByY1VAPM6jLtevn8J6hGJWft9gMeBfaXAjs5iiVWQyRBDbdtpSAyu4vUPpEfekextUSwnb35dVr99ayKDpBPuViUfHsqxYMAxDhQAVFatHcjRW4dPT7oCLg5He9T2YTA56zx"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/6.0.0/contracts-pandora-6.0.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.WatcherCollateral in contracts-pandora-6.0.0.json."
+    },
+    {
+      "name": "Pandora Watcher Collateral (6.0.0-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "SiDFfCzE1MKdUevpzZ5z3VgC6QbA1CekqBS44kAsrVEJvwf9oRWyYaEzKryJNhZLyAZDYwGSQodqFo8sb5McspkiuTSz7XbEnqs9YkN2PdC2VkFFoPS2ci4ucouv4EaTH52mUYuAz3xGC3NFKrrERhPv1hrCcTGYw42MbcYLxgFEDJV5xEZLifVyB9tCan7crP3ZrmPpMrqp7XJk5WLHZiw3RgXiGrfU387gEHqQfAUrHQgdwyx5rCGeYXqz4ZAahFwVDATAG2zr5FvM6zJGKmx1dJ5d3CZCyryP9C5Zw3HUq96AqvDqAWKLGaPeffNxyLiWJ4KLjFa6Qh6c2EQrWpA7F7EAaFHic6T5CojvvVexsdhAyRAzeNi6bHPvVnZEhTuJ9rdoRocYD6z4TLnp8MpcmY7y78riCBV1VtdxtVa7rxm9EyDPg8QqYqokTwknp8bT2awZWGwg3L6QqkYSWVMK8fNUsW4SuGtnzStQRSyC1emXbGBDSoCmFrUmmJBxaM9MKt5ugXU63sZrdMx5yw3aPxc1WXpZmgsHiL4jVnbYz2zuK7wondHqZpsWRz2JFodvTxFjJT9QkgP9K9mRRfNU"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.WatcherCollateral in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Watcher Collateral (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "SiDFfCzE1MKdUevpzrmALnL6kWp8KofVrrL5fpVdSZR61vx1mtogWRH1RXRzDd2rU86cBVbHtWxuC6vp1UtFR3iYZQfJobmiLruZbTkTABhRGezjVtERcYjyGzSq3zc7TvAsy7Sd5h6476XNrPG586GBaiU3xWBu64muHgKGUR3TpWt5KG3dyQ7hj97Ca1WViBVZPSgsNaw3yUim5zZUomVxH5De5SKiQ2PwkRmLchNTNsr35wCUce8TiyRBDkv54ZkV9qQC8gcjyQcdUk6GNdWtXrtA7n3ykCuea9J4StN2k8vHpTEmvs191nEvMzWfGdL3JVQ2kaTnfLhaikS3VMsVLBg7L8Qm9wnEToEJzQ8iuvigexJXCwZt7igXVJFpmUmnBoaD1VbCvcnWyFM7ybuq8QQJwVWCAz4ABLp3UAcoSHvk9ei3pHU3tVx57FxMcZT3r6mt7oDJpsnaAYLqUhgytNRbvL8xgVKs8VKqhMsRLy79UacAKmEq15pDLBVwe2d4RpsucJ9aBKbUw5uNtTRHQPffuywMdCt3Ea98vfMi7V6zRt7RfdMLWpivgtFW8UzSQ2rr8Vt3FTzz89A8X2m8"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.WatcherCollateral in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Lock (3.4.2-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "nB3L2PD3L6537eX5AD1cyBwCejh2jt8nMhuonRWUSfpS43fakUpHT1uZyioPnVQ5EJdVPPskaWygfdxiDqbv3js6LR4TDkJXpRdKDm3Kk2x1cUmvy1ma9cD9H8tap7rRNWcMnJD75fptM"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.lock in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Lock (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "nB3L2PD3HF2fLkC2pB9VBTRa9ymfG6DgJhbn248bnk4HPBnkn8GxBZ2vmLaJxvnUV8s2e92bzTYzB4iGCCXx5ho91rxKWNvvvns6TfzFd8ev2URsN27rnQV8LwroQaPVHkkvw2btrxyUp"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.lock in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Repo Config (3.4.2-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "prufxZid3SJMyUVhBMkLFHpReSPj7knVLihVSxxh55yh3X39NhP6cKMVYZYf6cFuP7267DEtkrWxFSbYqfX6zj2qY57ZBCNkFEQnJVGxvyjXnNJ1Nrj5YiymeX2SAb66uYfHxZJQTv9R7S6PE4vvnUp5oC4LbGaC4bo8HkGCUzpvpSLm9qeSzwFXdznsJketE6n6HLGLqNXQ3KZXNaG8"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.RepoConfig in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Repo Config (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "prufxZid3SJMyUVh9zC9omBSWF6zeZQG6oNrp7axFF7kVhY5abguBDyL3qYHmGnxKgdgDC287Kow53MhdmrckHTT1x52vo3e9GvsuMtqSptzAemhixMBfCuzBnN2n5FWMPHJXZXNTivnaus4cx4iHjQtnTgsEotWExak8TCPmtT8QpcAKPisAGG5LrBUtiSURWZuNiME7SDcCaeVoLGt"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.RepoConfig in contracts-pandora-7.2.0.json."
+    },
+    {
+      "name": "Pandora Emission (3.4.2-7.1.0)",
+      "kind": "contract",
+      "match": {
+        "address": "USNVj4qoyg7U7C6EpdFHwp4gDEQspyo6e45QvK8DvLKfC5hAEWiXHetXbQpBc8tR3AfrMTopaNY9dwWEjLus3W2fgpcuMp1Y1QtpSYsSRS36FvBuRytsXyGMkqd4P7LSKKasKAUhf5Kfc1eD6DKEuwYNPZd9d6TAKU7tSCbFgr2DcsvR5aRDUaTwRGXBZKkUYDHfDppS9oKuMs8Nzvmx2hvqHh4EnFsvkgjv5r5fKJ1erUg6AzaagiNdyre1CCjXS7KmPGN8fs9cymUF6TLobuy5Qczp34s3no7qokznLsnGuHo92EBY6ebKad2h9xX9V8cYVG9GUzwFY65KHoxHu2M1Tn2s4pQyosB9EiKzw29AxmKxHM8NcE8aG1N4VmyT3y6baZWVrsHDt79EoF2ZnZxdSkpW9vnBZL87JH2LumMAS9aF9WyV871iTFAKWc8W5x73zJQM86NAvfoyGGJranjPZnQLveTkzhLPWnD3"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.1.0/contracts-pandora-7.1.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.Emission in contracts-pandora-7.1.0.json."
+    },
+    {
+      "name": "Pandora Emission (7.1.0-7.2.0)",
+      "kind": "contract",
+      "match": {
+        "address": "USNVj4qoyg7U7C6EpdFFc3AA2CyA1KTAxMAdsnvbAigiBBiwijhzLuTPnfQqVhgF27jS8DAVuJ1SBgk4ghWCbYsArVHvLFk62TeqxGTPczjNgmEpLcjeXvYu77EyygA3bEYrDJJ95bNuLPKUCQEmEjAebbaeMUqUrH7G4U7Sr84mmmQtAmqqJDjpDodDarJdcq53xD5c85qVdw3ceer47Q1BS4ci2F45cz4h4cUvtCLQhMjryPTGEt5mUJEKQndvhgq3sCmnhxKVJDc4pqYdDJwuFVfYvgdFxdTsS25v1rMFmBzdjn8sEpFwo4zPw97e478QeHnpx44dR96spsvqJwfzjYASXSww3jo4HDtKjQwE3JBiQUuQwLW6GqGb8bKNieh4T9dTfsBbkc2MzYPm8AvWankE7gVPLoZifNowyhA2ycs8B5EGAxosGZLFiiHVfbyvDUfvCHCbW1N8ZKzKcZFCx5RXRvmBF9i9AJy1"
+      },
+      "source": "https://github.com/rosen-bridge/contract/releases/download/7.2.0/contracts-pandora-7.2.0.json",
+      "note": "Rosen's own test install on Ergo mainnet. ergo.addresses.Emission in contracts-pandora-7.2.0.json."
+    }
+  ]
+}
