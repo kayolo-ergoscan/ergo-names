@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/project.schema.json",
+  "id": "valun",
+  "name": "Valun",
+  "url": "https://valun.tech",
+  "repo": "https://github.com/fitzss/valun-core",
+  "category": "protocol",
+  "by": "ergoscan",
+  "note": "A clearing bank whose bills hide their amounts, and a Bitcoin SPV header relay. Its agent-credit side records IOUs with a Basis-style tracker; these contracts are Valun's own. On mainnet the author's own test of 0.07 ERG (14-15 Dec 2026). Matched by template.",
+  "contracts": [
+    {
+      "name": "Valun V15 ZK solvency vault",
+      "kind": "contract",
+      "match": {
+        "template": "1a34941ae24afa66bc5caa1818aaf7a977d970db0f66a204cad0ef0c4ea0d5cf"
+      },
+      "source": "https://github.com/fitzss/valun-core/blob/c9465af6c26327e41a82f68e946d52277ac68acc/contracts/v15_zk_solvency_vault.es",
+      "note": "Bank vault: one hidden total of all its bills (Pedersen commitment in R6); proves on chain that its ERG cover them. Holds NFT df41443f. Tree = COMPILED_MANIFEST.json at c9465af6c2."
+    },
+    {
+      "name": "Valun V16 clearing bank (first build)",
+      "kind": "contract",
+      "match": {
+        "template": "053f99d586baa86a45f669610ac30cf18be28e69e405aa3dcbd87059ea7b39e5"
+      },
+      "source": "https://github.com/fitzss/valun-core/blob/02dad23ac1650e704bd9c4e1d903790c62cdca44/contracts/V16_MAINNET_LIFECYCLE_PROOFS.json",
+      "note": "First V16 build (1084 B), not in the repo: holds vault NFT df41443f; the author lists its tx d6959c14 (V15 to V16) and its address in TREASURY_PAYOUT_LOG.jsonl. Replaced by V16.1."
+    },
+    {
+      "name": "Valun V16.1 dark-pool clearing bank",
+      "kind": "contract",
+      "match": {
+        "template": "1490f3db18a926411c9a1bdd0067e38ba6fb097f0c548f392987754f993aec90"
+      },
+      "source": "https://github.com/fitzss/valun-core/blob/c9465af6c26327e41a82f68e946d52277ac68acc/contracts/v16_dark_pool_clearing_bank.es",
+      "note": "Bank vault V16.1: issues and retires hidden bills, sweeps surplus to the treasury key. Tree = COMPILED_MANIFEST.json at c9465af6c2."
+    },
+    {
+      "name": "Valun V17 BTC-SPV batch bank",
+      "kind": "contract",
+      "match": {
+        "template": "be61c250728a6ef45349be88ecffabb5480a26a403a68b78eb8ca5369b4810fd"
+      },
+      "source": "https://github.com/fitzss/valun-core/blob/c9465af6c26327e41a82f68e946d52277ac68acc/contracts/v17_btc_spv_batch_dark_bank.es",
+      "note": "Bank vault V17: bills in batches; action 5 settles a Bitcoin-settled bill proven against the header relay. Live box holds NFT df41443f. Tree = COMPILED_MANIFEST.json at c9465af6c2."
+    },
+    {
+      "name": "Valun V15 shielded bill",
+      "kind": "contract",
+      "match": {
+        "template": "cf028fa9e67a925ef0419d8be1d2ad72b258216b63e11f2a149a9882febcb249"
+      },
+      "source": "https://github.com/fitzss/valun-core/blob/c9465af6c26327e41a82f68e946d52277ac68acc/contracts/v15_zk_dark_pool_bill.es",
+      "note": "Bill with a hidden amount: split, open, pass on (1 of 4 ring keys signs), viewing-key audit. Tree = COMPILED_MANIFEST.json at c9465af6c2."
+    },
+    {
+      "name": "Valun V17 batchable shielded bill",
+      "kind": "contract",
+      "match": {
+        "template": "67282f6799a9af2ae18bfabeab3e2038f1000e2d8bac83c1a51fea3a6cddaf0c"
+      },
+      "source": "https://github.com/fitzss/valun-core/blob/c9465af6c26327e41a82f68e946d52277ac68acc/contracts/v17_batchable_dark_pool_bill.es",
+      "note": "Hidden-amount bill issued and retired in batches by the V17 bank. Tree = COMPILED_MANIFEST.json at c9465af6c2."
+    },
+    {
+      "name": "Valun V12 bank vault",
+      "kind": "contract",
+      "match": {
+        "template": "f13767bc6b8d4de9bb0b74637293b49ed586e91bfe9955c78e32757cdcc4fdc8"
+      },
+      "source": "https://github.com/fitzss/valun-core/blob/c9465af6c26327e41a82f68e946d52277ac68acc/contracts/v12_autonomous_bank_vault.es",
+      "note": "Two-key treasury vault (cold key moves capital, hot key runs bounded deals); anchors an AVL book root in R8. Holds NFT b1f74927. Tree = COMPILED_MANIFEST.json at c9465af6c2."
+    },
+    {
+      "name": "Valun Bitcoin header relay",
+      "kind": "contract",
+      "match": {
+        "template": "d4f7674fd254a4e79623aff3eae7b744e2a8e09a2c58215c10b900b8bf287ae4"
+      },
+      "source": "https://github.com/fitzss/valun-core/blob/c9465af6c26327e41a82f68e946d52277ac68acc/contracts/v14_bitcoin_header_relay.es",
+      "note": "Bitcoin header relay: checks proof of work, difficulty retarget and median time; headers in an AVL tree. Anyone may add headers. Holds NFT 18ebfc47. Tree = COMPILED_MANIFEST.json at c9465af6c2."
+    },
+    {
+      "name": "Valun Bitcoin-settled bill",
+      "kind": "contract",
+      "match": {
+        "template": "6985df4de759ea7062e43e0872ebb90384c24c96f893082599f22295eca66aca"
+      },
+      "source": "https://github.com/fitzss/valun-core/blob/c9465af6c26327e41a82f68e946d52277ac68acc/contracts/v14_btc_settled_real_bill.es",
+      "note": "ERG locked until a Bitcoin payment to a set script is proven against the relay (SPV), else refunded after a deadline. Tree = COMPILED_MANIFEST.json at c9465af6c2."
+    },
+    {
+      "name": "Valun relay tip bounty",
+      "kind": "contract",
+      "match": {
+        "template": "dd5eee7adaa88636b79bb14bb5d2dcb0908aac6c8cc67473870cc784c49d8da4"
+      },
+      "source": "https://github.com/fitzss/valun-core/blob/c9465af6c26327e41a82f68e946d52277ac68acc/contracts/v14b_relay_tip_bounty.es",
+      "note": "Pays whoever advances the Bitcoin relay: 0.00035 ERG a header, at most 6 a tx. Tree = COMPILED_MANIFEST.json at c9465af6c2."
+    },
+    {
+      "name": "Valun relay tip bounty v0.9.4",
+      "kind": "contract",
+      "match": {
+        "template": "78c52aa634cfc3ba0e1cffa89a7112cdc2b2e0c6c75ce63c9cb54802ba3acd55"
+      },
+      "source": "https://github.com/fitzss/valun-core/blob/6e78a56331d9ba236cde0caa3dfecd986ec43fe7/contracts/v14b_relay_tip_bounty.es",
+      "note": "Relay bounty, version v0.9.4 (1087 B); the bounty moved here on 15 Dec 2026. Tree = COMPILED_MANIFEST.json at 6e78a56331."
+    },
+    {
+      "name": "Valun mainnet tracker",
+      "kind": "wallet",
+      "match": {
+        "address": "9gFVoSfmFMtiXPG7aR8xoRwwkDCjKVYt3oqMiJtuD2nZFhFxnxn"
+      },
+      "source": "https://github.com/fitzss/valun-open/blob/6331270e901fd4e8231b3999710b0d7df41ee62a/server/lib/pilot/mainnet-proofs.mjs",
+      "note": "Wallet. Valun's own tracker address (tracker NFT 84a9d858, Basis-style tracker box) and the owner's cold key that deployed the Valun contracts (owner_cold_address in valun-core)."
+    }
+  ]
+}
