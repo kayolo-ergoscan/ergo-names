@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Turn a "Suggest a name" issue into a project file change. Issue text is data only: never run.
 // Reads the event from GITHUB_EVENT_PATH (or argv[2]), writes projects/<id>.json, prints a JSON summary.
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = new URL("..", import.meta.url).pathname;
@@ -44,6 +44,18 @@ export function splitProject(raw) {
   return { name, url };
 }
 
+const sameLink = (v) => String(v ?? "").toLowerCase().replace(/^https:\/\/(www\.)?/, "").replace(/(\.git)?\/*$/, "");
+
+/** Only a link in the project field: the project that already lists it as its site or repo (the team's own file first). */
+export function projectNameByLink(url, dir = join(ROOT, "projects")) {
+  if (!url) return "";
+  const docs = readdirSync(dir)
+    .filter((f) => f.endsWith(".json"))
+    .map((f) => JSON.parse(readFileSync(join(dir, f), "utf8")))
+    .filter((d) => [d.url, d.repo].some((u) => u && sameLink(u) === sameLink(url)));
+  return (docs.find((d) => d.by === "project") ?? docs[0])?.name ?? "";
+}
+
 async function classify(value) {
   const v = value.trim();
   if (B58.test(v)) {
@@ -72,8 +84,9 @@ export async function draftEntry(issue) {
   const name = (form[LABELS.name] ?? "").trim();
   const evidence = (form[LABELS.evidence] ?? "").trim();
   const project = splitProject(form[LABELS.project] ?? "");
+  if (!project.name) project.name = projectNameByLink(project.url);
   if (!name) throw new Error("the proposed name is empty");
-  if (!project.name) throw new Error("the project name is empty");
+  if (!project.name) throw new Error("the project field has a link but no project name (write it as: Duckpools, https://duckpools.io)");
   if (!/^https:\/\/\S+$/.test(evidence)) throw new Error("the evidence must be one https link");
   const team = /^Part of the project team/i.test(form[LABELS.who] ?? "");
   const { match, kind } = await classify(form[LABELS.value] ?? "");
